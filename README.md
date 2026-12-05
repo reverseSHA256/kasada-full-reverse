@@ -1,15 +1,24 @@
-# kasada-full-reverse
+# Kasada Solver in Go: full reverse engineering of the Kasada SDK (`x-kpsdk-ct`, `x-kpsdk-cd`)
 
-A pure-Go reimplementation of the Kasada bot-defence SDK (`p.js` and the live
-`ips.js` challenge). It contains the bytecode VM, the browser fingerprint, the
-cipher, the proof of work and the transport layer. From one `/fp` response it
-builds the `/tl` body and the four request headers:
+[![CI](https://github.com/reverseSHA256/kasada-full-reverse/actions/workflows/ci.yml/badge.svg)](https://github.com/reverseSHA256/kasada-full-reverse/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/reverseSHA256/kasada-full-reverse)](https://github.com/reverseSHA256/kasada-full-reverse/releases/latest)
+[![Go](https://img.shields.io/github/go-mod/go-version/reverseSHA256/kasada-full-reverse)](go.mod)
+[![License: BSD-3-Clause](https://img.shields.io/badge/license-BSD--3--Clause-blue.svg)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/reverseSHA256/kasada-full-reverse?style=social)](https://github.com/reverseSHA256/kasada-full-reverse/stargazers)
+
+**kasada-full-reverse** is an open-source **Kasada solver** written in pure Go.
+It reimplements the whole Kasada bot-protection SDK: the `p.js` loader, the live
+`ips.js` challenge, the **bytecode VM**, the **browser fingerprint**, the cipher
+and the **proof of work (PoW)**. From one `/fp` response it builds the `/tl`
+body and all four Kasada request headers:
 
 ```
 x-kpsdk-ct   x-kpsdk-cd   x-kpsdk-v   x-kpsdk-h
 ```
 
-It runs without a browser and without Node, and it does not use CDP.
+It needs no browser, no Puppeteer or Playwright, no Node.js and no CDP. A
+network-free HTTP API answers in about 0.4 s. **[Download a prebuilt binary](https://github.com/reverseSHA256/kasada-full-reverse/releases/latest)**
+for Windows, macOS or Linux, or run it in Docker.
 
 > **Research and education only.** This repository documents how a commercial
 > anti-bot system works. Use it only against systems you own or are authorised
@@ -22,6 +31,7 @@ It runs without a browser and without Node, and it does not use CDP.
 
 - [Features](#features)
 - [How it works](#how-it-works)
+- [Download](#download)
 - [Quick start](#quick-start)
 - [The default flow (you fetch, the API computes)](#the-default-flow)
 - [Other ways to run](#other-ways-to-run)
@@ -29,6 +39,7 @@ It runs without a browser and without Node, and it does not use CDP.
 - [Repository layout](#repository-layout)
 - [Development](#development)
 - [Documentation](#documentation)
+- [FAQ](#faq)
 - [License](#license)
 
 ---
@@ -86,6 +97,25 @@ It runs without a browser and without Node, and it does not use CDP.
 
 Verdict codes (first byte of `x-kpsdk-r`): `7` pass, `0` challenge again,
 `1` reject. See [docs/USAGE.md §5](docs/USAGE.md).
+
+## Download
+
+Prebuilt one-file binaries are on the
+**[Releases page](https://github.com/reverseSHA256/kasada-full-reverse/releases/latest)**.
+The VM child is built in, so there is nothing else to install:
+
+| platform | file |
+| --- | --- |
+| Windows x64 | `solve-api-windows-amd64.exe` |
+| macOS Apple Silicon | `solve-api-darwin-arm64` |
+| macOS Intel | `solve-api-darwin-amd64` |
+| Linux x64 | `solve-api-linux-amd64` |
+| Linux ARM64 | `solve-api-linux-arm64` |
+
+Check the download against `SHA256SUMS.txt`, start the binary, then call
+`http://127.0.0.1:8088`. The full guide is in [docs/EXE.md](docs/EXE.md).
+On macOS and Linux, run `chmod +x` on the file first. On macOS, clear the
+quarantine flag: `xattr -d com.apple.quarantine solve-api-darwin-*`.
 
 ## Quick start
 
@@ -258,7 +288,40 @@ gofmt -l cmd vm api
 ## Documentation
 
 - [docs/USAGE.md](docs/USAGE.md): API reference: flow, endpoints, verdict codes, every error.
-- [docs/EXE.md](docs/EXE.md): the one-file exe for Windows / macOS.
+- [docs/EXE.md](docs/EXE.md): the one-file exe for Windows / macOS / Linux.
+
+## FAQ
+
+**What is Kasada?**
+Kasada is a commercial bot-detection service. A protected page loads `p.js`.
+That loads an obfuscated bytecode program (`ips.js`), which fingerprints the
+browser and posts the result to `/tl`. Later requests must carry the
+`x-kpsdk-*` headers.
+
+**What are `x-kpsdk-ct`, `x-kpsdk-cd`, `x-kpsdk-v` and `x-kpsdk-h`?**
+- `ct` is the session token from `/tl`.
+- `cd` is a single-use proof-of-work answer, built from the `/mfc` settings.
+- `v` is the SDK build, for example `j-1.2.1020`.
+- `h` is the value from `/mfc` that goes back with the `cd`.
+
+This project builds all four headers.
+
+**How do I know a solve passed?**
+The `/tl` reply body is `{"reload":true}` and the first byte of `x-kpsdk-r`
+is `7`. Code `0` means challenge again, and `1` means reject.
+
+**Does it need a headless browser?**
+No. The VM, fingerprint, cipher and PoW are pure Go. TLS and HTTP/2 use
+`tls-client` with a Chrome profile.
+
+**Which sites does it work on?**
+In the default flow you pass the site's `/fp` URL and body. The challenge is
+read out of that body, so no per-site code is needed.
+
+**What happens when Kasada rotates `ips.js`?**
+The decoder profile, handler layout and cipher module are derived from each
+delivery at run time, so normal rotations need no code change. A new Chrome
+version only needs the user-agent strings updated.
 
 ## License
 
