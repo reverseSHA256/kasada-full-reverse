@@ -365,13 +365,15 @@ it's an easy way to keep your workflows moving without delays.
 
 ---
 
-<a href="https://vaultproxies.com"><img src="docs/img/sponsor-vaultproxies.gif" alt="VaultProxies.com, $1/GB" width="400"></a>
+<a href="https://vaultproxies.net/"><img src="docs/img/sponsor-vaultproxies.gif" alt="VaultProxies.com, $1/GB" width="400"></a>
 
 | Service | Pricing | Features |
 | --- | --- | --- |
 | 🔮 VaultProxies | $1.00/GB residential | Residential · IPv6 · Residential Unlimited · Datacenter |
 | 🌑 NullProxies | $0.75/GB residential | Residential · Residential Unlimited · DC Unlimited · Mobile Proxies |
 | ⚡ StrikeProxy | $0.75/GB residential | Residential · Residential Unlimited · DC Unlimited · Mobile Proxies |
+
+**Get proxies: [vaultproxies.net](https://vaultproxies.net/)**
 
 ## License
 
