@@ -20,6 +20,8 @@ It needs no browser, no Puppeteer or Playwright, no Node.js and no CDP. A
 network-free HTTP API answers in about 0.4 s. **[Download a prebuilt binary](https://github.com/reverseSHA256/kasada-full-reverse/releases/latest)**
 for Windows, macOS or Linux, or run it in Docker.
 
+**Questions? Telegram: [@Azurecap](https://t.me/Azurecap)**
+
 > [!WARNING]
 > **Research and education only.** This repository documents how a commercial
 > anti-bot system works. Use it only against systems you own or are authorised
@@ -41,6 +43,7 @@ for Windows, macOS or Linux, or run it in Docker.
 - [Development](#development)
 - [Documentation](#documentation)
 - [FAQ](#faq)
+- [Questions and support](#questions-and-support)
 - [License](#license)
 
 ---
@@ -249,10 +252,6 @@ Shape:
   The solver rewrites `sess-<id>` / `session-<id>` fields per solve.
 - Never commit proxy credentials. `config/proxies*.txt` is git-ignored.
 
-> [!CAUTION]
-> Do not hammer one IP. About 1,000 solves an hour from one address got that
-> address refused (`429`, empty body) for hours.
-
 ## Repository layout
 
 ```
@@ -335,6 +334,19 @@ read out of that body, so no per-site code is needed.
 The decoder profile, handler layout and cipher module are derived from each
 delivery at run time, so normal rotations need no code change. A new Chrome
 version only needs the user-agent strings updated.
+
+## Questions and support
+
+**Questions? Telegram: [@Azurecap](https://t.me/Azurecap)**
+
+**Like the work, or want to say thanks?** Tips are welcome:
+
+| coin | address |
+| --- | --- |
+| Bitcoin (BTC) | `128KFeCCAFy3umezUrgRLWyTjC4TAmHFdF` |
+| Ethereum (ERC-20) | `0x15833f285f0f79aba39a19b42fb63ff282fc26f0` |
+| Solana (SOL) | `7ohjp3Cb4NYVG5bNMsojuCUeEnXZgQsEa4AsQHoM4WJc` |
+| Litecoin (LTC) | `LYmn6RE6tTUsbZU1PDANd41QVkiZyPh1bK` |
 
 ## License
 
