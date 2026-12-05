@@ -44,6 +44,7 @@ for Windows, macOS or Linux, or run it in Docker.
 - [Documentation](#documentation)
 - [FAQ](#faq)
 - [Questions and support](#questions-and-support)
+- [Sponsors](#sponsors)
 - [License](#license)
 
 ---
@@ -347,6 +348,30 @@ version only needs the user-agent strings updated.
 | Ethereum (ERC-20) | `0x15833f285f0f79aba39a19b42fb63ff282fc26f0` |
 | Solana (SOL) | `7ohjp3Cb4NYVG5bNMsojuCUeEnXZgQsEa4AsQHoM4WJc` |
 | Litecoin (LTC) | `LYmn6RE6tTUsbZU1PDANd41QVkiZyPh1bK` |
+
+## Sponsors
+
+<a href="https://t.me/azuresolvess_bot"><img src="docs/img/sponsor-captcha.jpg" alt="Sponsor logo" width="120"></a>
+
+**Solve reCAPTCHA in less than 2 seconds**
+
+[@azuresolvess_bot](https://t.me/azuresolvess_bot) delivers fast, reliable
+CAPTCHA solving built for automation at scale.
+
+With simple API integration, consistent performance, and competitive pricing,
+it's an easy way to keep your workflows moving without delays.
+
+**Telegram bot: [@azuresolvess_bot](https://t.me/azuresolvess_bot)**
+
+---
+
+<a href="https://vaultproxies.com"><img src="docs/img/sponsor-vaultproxies.gif" alt="VaultProxies.com, $1/GB" width="400"></a>
+
+| Service | Pricing | Features |
+| --- | --- | --- |
+| 🔮 VaultProxies | $1.00/GB residential | Residential · IPv6 · Residential Unlimited · Datacenter |
+| 🌑 NullProxies | $0.75/GB residential | Residential · Residential Unlimited · DC Unlimited · Mobile Proxies |
+| ⚡ StrikeProxy | $0.75/GB residential | Residential · Residential Unlimited · DC Unlimited · Mobile Proxies |
 
 ## License
 
