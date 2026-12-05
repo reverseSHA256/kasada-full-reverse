@@ -351,7 +351,7 @@ version only needs the user-agent strings updated.
 
 ## Sponsors
 
-<a href="https://t.me/azuresolvess_bot"><img src="docs/img/sponsor-captcha.jpg" alt="Azuresolver" width="120"></a>
+<a href="https://t.me/azuresolvess_bot"><img src="docs/img/sponsor-azuresolver.png" alt="Azuresolver" width="120"></a>
 
 **Solve reCAPTCHA in less than 2 seconds**
 
