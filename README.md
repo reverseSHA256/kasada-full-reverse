@@ -351,11 +351,11 @@ version only needs the user-agent strings updated.
 
 ## Sponsors
 
-<a href="https://t.me/azuresolvess_bot"><img src="docs/img/sponsor-captcha.jpg" alt="Sponsor logo" width="120"></a>
+<a href="https://t.me/azuresolvess_bot"><img src="docs/img/sponsor-captcha.jpg" alt="Azuresolver" width="120"></a>
 
 **Solve reCAPTCHA in less than 2 seconds**
 
-[@azuresolvess_bot](https://t.me/azuresolvess_bot) delivers fast, reliable
+**Azuresolver** delivers fast, reliable
 CAPTCHA solving built for automation at scale.
 
 With simple API integration, consistent performance, and competitive pricing,
