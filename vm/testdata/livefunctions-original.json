@@ -1,0 +1,2941 @@
+{
+  "expected_results_runtime": "Node; exact function own-property variants for goja/QJS retained separately",
+  "handlers": [
+    {
+      "cases": [
+        {
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "store:function",
+            "vm-run"
+          ],
+          "frames": [
+            {
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ],
+              "callee": true,
+              "fresh": true,
+              "parent": true,
+              "pc": "number:100",
+              "receiver": "global"
+            }
+          ],
+          "metadata_self": true,
+          "mode": "direct",
+          "opcode": 82,
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "length",
+              "value": "number:2",
+              "writable": false
+            },
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "name",
+              "value": "string:named",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "arguments",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "caller",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "prototype",
+              "value": "prototype-object",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "metadata",
+              "value": "metadata-object",
+              "writable": true
+            }
+          ],
+          "prototype": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "constructor",
+              "value": "function-self",
+              "writable": true
+            }
+          ],
+          "result": "number:42"
+        },
+        {
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "store:function",
+            "vm-run"
+          ],
+          "frames": [
+            {
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ],
+              "callee": true,
+              "fresh": true,
+              "parent": true,
+              "pc": "number:100",
+              "receiver": "global"
+            }
+          ],
+          "metadata_self": true,
+          "mode": "call-null",
+          "opcode": 82,
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "length",
+              "value": "number:2",
+              "writable": false
+            },
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "name",
+              "value": "string:named",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "arguments",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "caller",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "prototype",
+              "value": "prototype-object",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "metadata",
+              "value": "metadata-object",
+              "writable": true
+            }
+          ],
+          "prototype": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "constructor",
+              "value": "function-self",
+              "writable": true
+            }
+          ],
+          "result": "number:42"
+        },
+        {
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "store:function",
+            "vm-run"
+          ],
+          "frames": [
+            {
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ],
+              "callee": true,
+              "fresh": true,
+              "parent": true,
+              "pc": "number:100",
+              "receiver": "global"
+            }
+          ],
+          "metadata_self": true,
+          "mode": "call-undefined",
+          "opcode": 82,
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "length",
+              "value": "number:2",
+              "writable": false
+            },
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "name",
+              "value": "string:named",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "arguments",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "caller",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "prototype",
+              "value": "prototype-object",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "metadata",
+              "value": "metadata-object",
+              "writable": true
+            }
+          ],
+          "prototype": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "constructor",
+              "value": "function-self",
+              "writable": true
+            }
+          ],
+          "result": "number:42"
+        },
+        {
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "store:function",
+            "vm-run"
+          ],
+          "frames": [
+            {
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ],
+              "callee": true,
+              "fresh": true,
+              "parent": true,
+              "pc": "number:100",
+              "receiver": "subject"
+            }
+          ],
+          "metadata_self": true,
+          "mode": "call-subject",
+          "opcode": 82,
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "length",
+              "value": "number:2",
+              "writable": false
+            },
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "name",
+              "value": "string:named",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "arguments",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "caller",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "prototype",
+              "value": "prototype-object",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "metadata",
+              "value": "metadata-object",
+              "writable": true
+            }
+          ],
+          "prototype": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "constructor",
+              "value": "function-self",
+              "writable": true
+            }
+          ],
+          "result": "number:42"
+        },
+        {
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "store:function",
+            "vm-run"
+          ],
+          "frames": [
+            {
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ],
+              "callee": true,
+              "fresh": true,
+              "parent": true,
+              "pc": "number:100",
+              "receiver": "instance"
+            }
+          ],
+          "metadata_self": true,
+          "mode": "construct-primitive",
+          "opcode": 82,
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "length",
+              "value": "number:2",
+              "writable": false
+            },
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "name",
+              "value": "string:named",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "arguments",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "caller",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "prototype",
+              "value": "prototype-object",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "metadata",
+              "value": "metadata-object",
+              "writable": true
+            }
+          ],
+          "prototype": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "constructor",
+              "value": "function-self",
+              "writable": true
+            }
+          ],
+          "result": "instance"
+        },
+        {
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "store:function",
+            "vm-run"
+          ],
+          "frames": [
+            {
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ],
+              "callee": true,
+              "fresh": true,
+              "parent": true,
+              "pc": "number:100",
+              "receiver": "instance"
+            }
+          ],
+          "metadata_self": true,
+          "mode": "construct-object",
+          "opcode": 82,
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "length",
+              "value": "number:2",
+              "writable": false
+            },
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "name",
+              "value": "string:named",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "arguments",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "caller",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "prototype",
+              "value": "prototype-object",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "metadata",
+              "value": "metadata-object",
+              "writable": true
+            }
+          ],
+          "prototype": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "constructor",
+              "value": "function-self",
+              "writable": true
+            }
+          ],
+          "result": "returned-object"
+        },
+        {
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "store:function",
+            "vm-run"
+          ],
+          "frames": [
+            {
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ],
+              "callee": true,
+              "fresh": true,
+              "parent": true,
+              "pc": "number:100",
+              "receiver": "global"
+            }
+          ],
+          "metadata_self": true,
+          "mode": "return-object",
+          "opcode": 82,
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "length",
+              "value": "number:2",
+              "writable": false
+            },
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "name",
+              "value": "string:named",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "arguments",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "caller",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "prototype",
+              "value": "prototype-object",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "metadata",
+              "value": "metadata-object",
+              "writable": true
+            }
+          ],
+          "prototype": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "constructor",
+              "value": "function-self",
+              "writable": true
+            }
+          ],
+          "result": "returned-object"
+        },
+        {
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "store:function",
+            "vm-run"
+          ],
+          "frames": [
+            {
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ],
+              "callee": true,
+              "fresh": true,
+              "parent": true,
+              "pc": "number:100",
+              "receiver": "global"
+            }
+          ],
+          "metadata_self": true,
+          "mode": "throw",
+          "opcode": 82,
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "length",
+              "value": "number:2",
+              "writable": false
+            },
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "name",
+              "value": "string:named",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "arguments",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "caller",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "prototype",
+              "value": "prototype-object",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "metadata",
+              "value": "metadata-object",
+              "writable": true
+            }
+          ],
+          "prototype": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "constructor",
+              "value": "function-self",
+              "writable": true
+            }
+          ],
+          "result": "undefined"
+        },
+        {
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "store:function",
+            "vm-run"
+          ],
+          "frames": [
+            {
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ],
+              "callee": true,
+              "fresh": true,
+              "parent": true,
+              "pc": "number:100",
+              "receiver": "instance"
+            }
+          ],
+          "metadata_self": true,
+          "mode": "replace-prototype-object",
+          "opcode": 82,
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "length",
+              "value": "number:2",
+              "writable": false
+            },
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "name",
+              "value": "string:named",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "arguments",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "caller",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "prototype",
+              "value": "prototype-object",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "metadata",
+              "value": "metadata-object",
+              "writable": true
+            }
+          ],
+          "prototype": [],
+          "result": "instance"
+        },
+        {
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "store:function",
+            "vm-run"
+          ],
+          "frames": [
+            {
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ],
+              "callee": true,
+              "fresh": true,
+              "parent": true,
+              "pc": "number:100",
+              "receiver": "object-prototype"
+            }
+          ],
+          "metadata_self": true,
+          "mode": "replace-prototype-primitive",
+          "opcode": 82,
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "length",
+              "value": "number:2",
+              "writable": false
+            },
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "name",
+              "value": "string:named",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "arguments",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "caller",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "prototype",
+              "value": "number:5",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "metadata",
+              "value": "metadata-object",
+              "writable": true
+            }
+          ],
+          "prototype": null,
+          "result": "object-prototype"
+        },
+        {
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "store:function",
+            "vm-run",
+            "first:number:42",
+            "vm-run"
+          ],
+          "frames": [
+            {
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ],
+              "callee": true,
+              "fresh": true,
+              "parent": true,
+              "pc": "number:100",
+              "receiver": "global"
+            },
+            {
+              "argument_count": 1,
+              "arguments": [
+                "number:11"
+              ],
+              "callee": true,
+              "fresh": true,
+              "parent": true,
+              "pc": "number:100",
+              "receiver": "subject"
+            }
+          ],
+          "metadata_self": true,
+          "mode": "repeat",
+          "opcode": 82,
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "length",
+              "value": "number:2",
+              "writable": false
+            },
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "name",
+              "value": "string:named",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "arguments",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "caller",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "prototype",
+              "value": "prototype-object",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "metadata",
+              "value": "metadata-object",
+              "writable": true
+            }
+          ],
+          "prototype": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "constructor",
+              "value": "function-self",
+              "writable": true
+            }
+          ],
+          "result": "number:42"
+        },
+        {
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "store:function",
+            "vm-run",
+            "vm-run",
+            "nested:number:42"
+          ],
+          "frames": [
+            {
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ],
+              "callee": true,
+              "fresh": true,
+              "parent": true,
+              "pc": "number:100",
+              "receiver": "global"
+            },
+            {
+              "argument_count": 1,
+              "arguments": [
+                "number:11"
+              ],
+              "callee": true,
+              "fresh": true,
+              "parent": true,
+              "pc": "number:100",
+              "receiver": "subject"
+            }
+          ],
+          "metadata_self": true,
+          "mode": "reenter",
+          "opcode": 82,
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "length",
+              "value": "number:2",
+              "writable": false
+            },
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "name",
+              "value": "string:named",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "arguments",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "caller",
+              "value": "null",
+              "writable": false
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "prototype",
+              "value": "prototype-object",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "metadata",
+              "value": "metadata-object",
+              "writable": true
+            }
+          ],
+          "prototype": [
+            {
+              "configurable": true,
+              "enumerable": false,
+              "key": "constructor",
+              "value": "function-self",
+              "writable": true
+            }
+          ],
+          "result": "number:42"
+        }
+      ],
+      "opcode": 82,
+      "source": "function(n,e,a,v,i,o){var r,l=e(n),u=e(n),_=e(n),h=v(n),t=o[2],b=o[3],d=o[4],p=function(){var f=t();f.R[3]=arguments;for(var s=0;s\u003carguments.length;s++)f.R[s+4]=arguments[s];return f.R[1]={_:this,R:[0],v:[],O:h,T:p,I:h==null?void 0:h.I},f.R[0]=l,b(f),f.R[2]};try{Object.defineProperty(p,\"length\",{value:_}),Object.defineProperty(p,\"name\",{value:u})}catch(w){}p[d]={X:l,O:h,u:p,I:(h==null?void 0:h.I)!==void 0?new Map(Array.from((r=n.s)!==null\u0026\u0026r!==void 0?r:[],function(w){return w.reverse()})).get(h==null?void 0:h.I):void 0},a(n,p)}"
+    }
+  ],
+  "limitation": "Unchanged closure handler plus native function call/construction and own descriptors. Node baseline; exact goja/QJS own-property differences are retained. Nested VM runner is a stub. No actual bytecode loop, complete realm, legacy active caller introspection or application run.",
+  "original_runtimes": [
+    "Node",
+    "goja",
+    "Frida QJS (non-strict Function context)"
+  ],
+  "reference_sha256": "2273a255ca6d48407b53a138b76380e9b0ac9ceeeb4208570194dce5fea6d2f0",
+  "runtime_exceptions": [
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "direct",
+      "observed_own": [
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "goja.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "call-null",
+      "observed_own": [
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "goja.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "call-undefined",
+      "observed_own": [
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "goja.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "call-subject",
+      "observed_own": [
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "goja.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "construct-primitive",
+      "observed_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "goja.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "construct-object",
+      "observed_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "goja.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "return-object",
+      "observed_own": [
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "goja.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "throw",
+      "observed_own": [
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "goja.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "replace-prototype-object",
+      "observed_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "goja.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "number:5",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "replace-prototype-primitive",
+      "observed_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "number:5",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "goja.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "repeat",
+      "observed_own": [
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "goja.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "reenter",
+      "observed_own": [
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "goja.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "direct",
+      "observed_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "frida.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "call-null",
+      "observed_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "frida.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "call-undefined",
+      "observed_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "frida.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "call-subject",
+      "observed_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "frida.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "construct-primitive",
+      "observed_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "frida.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "construct-object",
+      "observed_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "frida.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "return-object",
+      "observed_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "frida.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "throw",
+      "observed_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "frida.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "replace-prototype-object",
+      "observed_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "frida.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "number:5",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "replace-prototype-primitive",
+      "observed_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "number:5",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "frida.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "repeat",
+      "observed_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "frida.json"
+    },
+    {
+      "baseline_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "arguments",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "caller",
+          "value": "null",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "mode": "reenter",
+      "observed_own": [
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "length",
+          "value": "number:2",
+          "writable": false
+        },
+        {
+          "configurable": true,
+          "enumerable": false,
+          "key": "name",
+          "value": "string:named",
+          "writable": false
+        },
+        {
+          "configurable": false,
+          "enumerable": false,
+          "key": "prototype",
+          "value": "prototype-object",
+          "writable": true
+        },
+        {
+          "configurable": true,
+          "enumerable": true,
+          "key": "metadata",
+          "value": "metadata-object",
+          "writable": true
+        }
+      ],
+      "opcode": 82,
+      "reason": "Node exposes legacy arguments/caller own properties; QJS omits them; goja also changes prototype property creation order. Only these exact descriptor arrays differ.",
+      "runtime": "frida.json"
+    }
+  ],
+  "runtime_sha256": {
+    "frida.json": "473bf33391ca4f2cea6d2d6800c49ea66172d1ccf94f98af86ab9a2dd0ae1886",
+    "goja.json": "1110012f631bdc2c889ffaa37d3b9a535a337f334ed6bde8119617437ebdeaf9",
+    "node.json": "57a718e4362cf09123a5c4ecfcb8690ed21268bd5bae39f3a3adcf7ce53c29d1"
+  },
+  "script_sha256": "aedf1dfb7cd1e101b9a0b40867a5dde4d5df609fd811d1abc9cc4b4b05343da1",
+  "source_sha256": "9fd92d127eed8bbef45722d431f6d50306b5300ba0c4fefd75cde4f9bae9e88f"
+}

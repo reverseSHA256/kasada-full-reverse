@@ -1,0 +1,161 @@
+{
+  "baseline": "node",
+  "build": "j-1.2.904",
+  "engine_differences": [
+    {
+      "case": "142/set-refused",
+      "engine": "frida",
+      "node": {
+        "consumed": 2,
+        "error": "",
+        "events": [
+          "read",
+          "read",
+          "set:realm3:k:number:23",
+          "store:realm3"
+        ],
+        "mode": "set-refused",
+        "opcode": 142,
+        "outputs": [
+          "realm3"
+        ],
+        "provided": 2,
+        "target_keys": [],
+        "target_present": false,
+        "target_value": "undefined"
+      },
+      "observed": {
+        "consumed": 2,
+        "error": "TypeError: proxy: cannot set property",
+        "events": [
+          "read",
+          "read",
+          "set:realm3:k:number:23"
+        ],
+        "mode": "set-refused",
+        "opcode": 142,
+        "outputs": [],
+        "provided": 2,
+        "target_keys": [],
+        "target_present": false,
+        "target_value": "undefined"
+      }
+    }
+  ],
+  "goja_sha256": "ef3d8d95a430a5c24e4236e0ce7e1ecabf6ee56321c278f187eddd21c146ee10",
+  "handlers": [
+    {
+      "cases": [
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read",
+            "read",
+            "set:realm3:k:number:23",
+            "store:realm3"
+          ],
+          "mode": "normal",
+          "opcode": 142,
+          "outputs": [
+            "realm3"
+          ],
+          "provided": 2,
+          "target_keys": [
+            "k"
+          ],
+          "target_present": true,
+          "target_value": "number:23"
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read",
+            "read",
+            "set:realm3:7:number:23",
+            "store:realm3"
+          ],
+          "mode": "numeric-key",
+          "opcode": 142,
+          "outputs": [
+            "realm3"
+          ],
+          "provided": 2,
+          "target_keys": [
+            "7"
+          ],
+          "target_present": true,
+          "target_value": "number:23"
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read",
+            "read",
+            "set:realm3:k:undefined",
+            "store:realm3"
+          ],
+          "mode": "undefined-value",
+          "opcode": 142,
+          "outputs": [
+            "realm3"
+          ],
+          "provided": 2,
+          "target_keys": [
+            "k"
+          ],
+          "target_present": true,
+          "target_value": "undefined"
+        },
+        {
+          "consumed": 2,
+          "error": "setter-failure",
+          "events": [
+            "read",
+            "read",
+            "set:realm3:k:number:23"
+          ],
+          "mode": "set-throw",
+          "opcode": 142,
+          "outputs": [],
+          "provided": 2,
+          "target_keys": [],
+          "target_present": false,
+          "target_value": "undefined"
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read",
+            "read",
+            "set:realm3:k:number:23",
+            "store:realm3"
+          ],
+          "mode": "set-refused",
+          "opcode": 142,
+          "outputs": [
+            "realm3"
+          ],
+          "provided": 2,
+          "target_keys": [],
+          "target_present": false,
+          "target_value": "undefined"
+        }
+      ],
+      "opcode": 142,
+      "source": "function(n,e,a,v,i,o){i[3][e(n)]=e(n),a(n,i[3])}"
+    }
+  ],
+  "modes": [
+    "normal",
+    "numeric-key",
+    "undefined-value",
+    "set-throw",
+    "set-refused"
+  ],
+  "node_sha256": "ef3d8d95a430a5c24e4236e0ce7e1ecabf6ee56321c278f187eddd21c146ee10",
+  "reference_sha256": "2aaf53212a476123bb997a5bb62f20e8ddd9f273828e3bf1a581c548844839c7"
+}

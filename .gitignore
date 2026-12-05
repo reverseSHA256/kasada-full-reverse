@@ -1,0 +1,26 @@
+# binaries
+/kasada
+/api/solve-api
+/api/example/example
+/cmd/kasada/kasada
+/api/dist/
+/api/bundle/
+*.exe
+*.test
+*.out
+*.prof
+
+# local data: never commit
+/config/proxies*.txt
+/config/devices/
+/config/perf-specs/
+/evidence/
+.env
+*.local.json
+
+# editors / OS
+.DS_Store
+.idea/
+.vscode/
+.claude/
+.proftmp/

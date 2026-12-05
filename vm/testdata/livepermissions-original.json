@@ -1,0 +1,1 @@
+[["toString","function anonymous(\n) {\nnavigator.permissions.query().catch(e => e.stack);\n}"],["length","0"],["no-permissions","throw:TypeError:Cannot read properties of undefined (reading 'query')"],["with-query","undefined"],["log","query:0:true|catch:function:1:\"\":e => e.stack:S:false"]]

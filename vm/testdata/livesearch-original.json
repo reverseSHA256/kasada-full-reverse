@@ -1,0 +1,197 @@
+{
+  "baseline": "node",
+  "engine_differences": [],
+  "goja_sha256": "5b8f46b1896556d4ab65dd60a58a75454bb78b9991e72fba0eb0668c0c77532a",
+  "node_sha256": "5b8f46b1896556d4ab65dd60a58a75454bb78b9991e72fba0eb0668c0c77532a",
+  "results": [
+    {
+      "error": "",
+      "last": {
+        "kind": "number",
+        "number": "0"
+      },
+      "name": "regexp-hit",
+      "result": {
+        "kind": "number",
+        "number": "0"
+      }
+    },
+    {
+      "error": "",
+      "last": {
+        "kind": "number",
+        "number": "0"
+      },
+      "name": "regexp-miss",
+      "result": {
+        "kind": "number",
+        "number": "-1"
+      }
+    },
+    {
+      "error": "",
+      "last": {
+        "kind": "number",
+        "number": "2"
+      },
+      "name": "regexp-global-lastindex",
+      "result": {
+        "kind": "number",
+        "number": "0"
+      }
+    },
+    {
+      "error": "",
+      "last": {
+        "kind": "number",
+        "number": "1"
+      },
+      "name": "regexp-sticky",
+      "result": {
+        "kind": "number",
+        "number": "-1"
+      }
+    },
+    {
+      "error": "",
+      "last": null,
+      "name": "string-arg",
+      "result": {
+        "kind": "number",
+        "number": "0"
+      }
+    },
+    {
+      "error": "",
+      "last": null,
+      "name": "string-arg-regexp-syntax",
+      "result": {
+        "kind": "number",
+        "number": "0"
+      }
+    },
+    {
+      "error": "",
+      "last": null,
+      "name": "no-arg",
+      "result": {
+        "kind": "number",
+        "number": "0"
+      }
+    },
+    {
+      "error": "",
+      "last": null,
+      "name": "null-arg",
+      "result": {
+        "kind": "number",
+        "number": "-1"
+      }
+    },
+    {
+      "error": "",
+      "last": null,
+      "name": "empty-receiver",
+      "result": {
+        "kind": "number",
+        "number": "0"
+      }
+    },
+    {
+      "error": "",
+      "last": null,
+      "name": "empty-pattern",
+      "result": {
+        "kind": "number",
+        "number": "0"
+      }
+    },
+    {
+      "error": "",
+      "last": null,
+      "name": "number-receiver",
+      "result": {
+        "kind": "number",
+        "number": "2"
+      }
+    },
+    {
+      "error": "error:TypeError",
+      "last": null,
+      "name": "nullish-receiver",
+      "result": null
+    },
+    {
+      "error": "error:TypeError",
+      "last": null,
+      "name": "symbol-arg",
+      "result": null
+    },
+    {
+      "error": "",
+      "last": null,
+      "name": "custom-search",
+      "result": {
+        "kind": "string",
+        "text": "custom:abc"
+      }
+    },
+    {
+      "error": "string:search-failure",
+      "last": null,
+      "name": "custom-search-throws",
+      "result": null
+    },
+    {
+      "error": "",
+      "last": {
+        "kind": "number",
+        "number": "0"
+      },
+      "name": "custom-exec",
+      "result": {
+        "kind": "number",
+        "number": "7"
+      }
+    },
+    {
+      "error": "",
+      "last": {
+        "kind": "number",
+        "number": "0"
+      },
+      "name": "custom-exec-null",
+      "result": {
+        "kind": "number",
+        "number": "-1"
+      }
+    },
+    {
+      "error": "",
+      "last": {
+        "kind": "number",
+        "number": "0"
+      },
+      "name": "regexp-proto-search-direct",
+      "result": {
+        "kind": "number",
+        "number": "1"
+      }
+    },
+    {
+      "error": "error:TypeError",
+      "last": null,
+      "name": "regexp-proto-search-nonobject",
+      "result": null
+    },
+    {
+      "error": "",
+      "last": null,
+      "name": "length-and-name",
+      "result": {
+        "kind": "string",
+        "text": "1:search:function"
+      }
+    }
+  ]
+}

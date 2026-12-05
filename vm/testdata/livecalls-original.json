@@ -1,0 +1,2706 @@
+{
+  "expected_results_runtime": "Node (agrees with non-strict Frida QJS for these compiled cases)",
+  "handlers": [
+    {
+      "cases": [
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:register",
+            "read:register",
+            "has:target:x",
+            "store:boolean:true"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "normal",
+          "opcode": 27,
+          "original_result": "string:old-result",
+          "output_details": [
+            null
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:register",
+            "read:register",
+            "has:target:absent",
+            "store:boolean:false"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "absent",
+          "opcode": 27,
+          "original_result": "string:old-result",
+          "output_details": [
+            null
+          ],
+          "outputs": [
+            "boolean:false"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "number:53",
+          "events": [
+            "read:register",
+            "read:register",
+            "has:target:x"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "has-throw",
+          "opcode": 27,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        }
+      ],
+      "opcode": 27,
+      "source": "function(n,e,a,v,i,o){var r=o[5];a(n,r(n)in r(n))}"
+    },
+    {
+      "cases": [
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "scope",
+            "has:child:5",
+            "has:parent:5",
+            "set:parent:5:number:31",
+            "read:register",
+            "read:value",
+            "store:boolean:true",
+            "read:value",
+            "read:value"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "normal",
+          "opcode": 34,
+          "original_result": "string:old-result",
+          "output_details": [
+            null
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "scope",
+            "has:child:5",
+            "has:parent:5",
+            "set:parent:5:number:31",
+            "read:register",
+            "read:value",
+            "store:boolean:true",
+            "read:value",
+            "read:value"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "truthy",
+          "opcode": 34,
+          "original_result": "string:old-result",
+          "output_details": [
+            null
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "string:ball",
+          "events": [
+            "read:value",
+            "read:value",
+            "scope",
+            "has:child:5",
+            "has:parent:5"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "missing-scope",
+          "opcode": 34,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        }
+      ],
+      "opcode": 34,
+      "source": "function(n,e,a,v,i,o){for(var r=e(n),l=e(n),u=v(n);u;u=u.O)if(r in u.v){u.v[r]=l;var _=o[5],h=_(n),t=e(n);a(n,h!==t),e(n)?e(n):n.R[0]=e(n);return}throw 'ball'}"
+    },
+    {
+      "cases": [
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "fetch:string:/favicon.ico:global",
+            "read:value",
+            "proxy-call:undefined",
+            "native-call:undefined:number:7,fetch-result,number:11",
+            "store:number:42"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "normal",
+          "opcode": 50,
+          "original_result": "string:old-result",
+          "output_details": [
+            null
+          ],
+          "outputs": [
+            "number:42"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "fetch:string:/favicon.ico:global"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "fetch-throw",
+          "opcode": 50,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "fetch:string:/favicon.ico:global",
+            "read:value"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "read-throw",
+          "opcode": 50,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "fetch:string:/favicon.ico:global",
+            "read:value",
+            "proxy-call:undefined",
+            "native-call:undefined:number:7,fetch-result,number:11"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "call-throw",
+          "opcode": 50,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        }
+      ],
+      "opcode": 50,
+      "source": "function(n,e,a,v,i,o){var v=e(n),i=e(n),o=fetch(\"/favicon.ico\"),r=e(n);a(n,v(i,o,r))}"
+    },
+    {
+      "cases": [
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "set:target:x:number:23",
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:apply",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "proxy-call:number:7",
+            "native-call:number:7:number:31,number:37"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "number:42",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "normal",
+          "opcode": 51,
+          "original_result": "number:42",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "new",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "set:target:x:number:23",
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "map-get:number:123",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:length",
+            "get:arguments:1",
+            "get:arguments:length"
+          ],
+          "frame": {
+            "argument_count": 2,
+            "arguments": [
+              "number:31",
+              "number:37"
+            ],
+            "callee": "target-function",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:100",
+            "result": "undefined",
+            "this_value": "number:7"
+          },
+          "invocations": [],
+          "mode": "vm",
+          "opcode": 51,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "new",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "set:target:x:number:23",
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "map-get:number:123",
+            "get:arguments:length",
+            "get:arguments:length"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "target-function",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:100",
+            "result": "undefined",
+            "this_value": "number:7"
+          },
+          "invocations": [],
+          "mode": "vm-empty",
+          "opcode": 51,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "new",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "set:target:x:number:23",
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "map-get:number:123",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:length",
+            "get:arguments:1",
+            "get:arguments:length"
+          ],
+          "frame": {
+            "argument_count": 2,
+            "arguments": [
+              "number:31",
+              "number:37"
+            ],
+            "callee": "target-function",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:100",
+            "result": "undefined",
+            "this_value": "number:7"
+          },
+          "invocations": [],
+          "mode": "vm-mapping",
+          "opcode": 51,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "set:target:x:number:23",
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:apply",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "proxy-call:number:7",
+            "native-call:number:7:number:31,number:37"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "number:42",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "metadata-flips",
+          "opcode": 51,
+          "original_result": "number:42",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "set:target:x:number:23",
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:apply",
+            "custom-apply:target-function:number:7"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "number:43",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "custom-apply",
+          "opcode": 51,
+          "original_result": "number:43",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "set:target:x:number:23",
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:apply",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "proxy-call:number:7",
+            "native-call:number:7:number:31,number:37"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "call-throw",
+          "opcode": 51,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "swapped",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "set:target:x:number:23",
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:apply",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "proxy-call:number:7",
+            "native-call:number:7:number:31,number:37"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:999",
+            "result": "string:swapped-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "reenter-swap",
+          "opcode": 51,
+          "original_result": "number:42",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        }
+      ],
+      "opcode": 51,
+      "source": "function(n,e,a,v,i,o){e(n)[e(n)]=e(n);var r=e(n),l=e(n),u=e(n),_=o[4];if(l[_]\u0026\u0026l[_].u===l){var h;n.R=[l[_].X,{_:r,T:l,R:n.R,v:[],O:l[_].O,I:(h=n.s)===null||h===void 0?void 0:h.get(l[_].I)},void 0,function(){return arguments}.apply(void 0,u)];for(var t=0;t\u003cu.length;t++)n.R.push(u[t])}else n.R[2]=l.apply(r,u)}"
+    },
+    {
+      "cases": [
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "proxy-call:undefined",
+            "native-call:undefined:number:7",
+            "store:number:42"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "normal",
+          "opcode": 64,
+          "original_result": "string:old-result",
+          "output_details": [
+            null
+          ],
+          "outputs": [
+            "number:42"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "proxy-call:undefined",
+            "native-call:undefined:number:7"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "call-throw",
+          "opcode": 64,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        }
+      ],
+      "opcode": 64,
+      "source": "function(n,e,a,v,i,o){var v=e(n),i=e(n);a(n,v(i))}"
+    },
+    {
+      "cases": [
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "get:target:x",
+            "store:number:7",
+            "read:value",
+            "read:value",
+            "get:target:x",
+            "store:number:7"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "normal",
+          "opcode": 72,
+          "original_result": "string:old-result",
+          "output_details": [
+            null,
+            null
+          ],
+          "outputs": [
+            "number:7",
+            "number:7"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "get:target:x"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "get-throw",
+          "opcode": 72,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        }
+      ],
+      "opcode": 72,
+      "source": "function(n,e,a,v,i,o){a(n,i[0][e(n)]),a(n,e(n)[e(n)])}"
+    },
+    {
+      "cases": [
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "new-array:number:3",
+            "store:object",
+            "read:value",
+            "scope",
+            "has:child:5",
+            "has:parent:5",
+            "get:parent:5",
+            "store:number:11",
+            "read:value",
+            "read:value",
+            "read:value",
+            "set:target:x:number:23",
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:apply",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "proxy-call:number:7",
+            "native-call:number:7:number:31,number:37"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "number:42",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "normal",
+          "opcode": 83,
+          "original_result": "number:42",
+          "output_details": [
+            {
+              "elements": [
+                "hole",
+                "hole",
+                "hole"
+              ],
+              "length": 3
+            },
+            null
+          ],
+          "outputs": [
+            "object",
+            "number:11"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "new",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "new-array:number:3",
+            "store:object",
+            "read:value",
+            "scope",
+            "has:child:5",
+            "has:parent:5",
+            "get:parent:5",
+            "store:number:11",
+            "read:value",
+            "read:value",
+            "read:value",
+            "set:target:x:number:23",
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "map-get:number:123",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:length",
+            "get:arguments:1",
+            "get:arguments:length"
+          ],
+          "frame": {
+            "argument_count": 2,
+            "arguments": [
+              "number:31",
+              "number:37"
+            ],
+            "callee": "target-function",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:100",
+            "result": "undefined",
+            "this_value": "number:7"
+          },
+          "invocations": [],
+          "mode": "vm",
+          "opcode": 83,
+          "original_result": "string:old-result",
+          "output_details": [
+            {
+              "elements": [
+                "hole",
+                "hole",
+                "hole"
+              ],
+              "length": 3
+            },
+            null
+          ],
+          "outputs": [
+            "object",
+            "number:11"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "string:ball",
+          "events": [
+            "read:value",
+            "new-array:number:3",
+            "store:object",
+            "read:value",
+            "scope",
+            "has:child:5",
+            "has:parent:5"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "missing-scope",
+          "opcode": 83,
+          "original_result": "string:old-result",
+          "output_details": [
+            {
+              "elements": [
+                "hole",
+                "hole",
+                "hole"
+              ],
+              "length": 3
+            }
+          ],
+          "outputs": [
+            "object"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "new-array:number:3",
+            "store:object",
+            "read:value",
+            "scope",
+            "has:child:5",
+            "has:parent:5",
+            "get:parent:5",
+            "store:number:11",
+            "read:value",
+            "read:value",
+            "read:value",
+            "set:target:x:number:23",
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:apply",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "proxy-call:number:7",
+            "native-call:number:7:number:31,number:37"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "call-throw",
+          "opcode": 83,
+          "original_result": "string:old-result",
+          "output_details": [
+            {
+              "elements": [
+                "hole",
+                "hole",
+                "hole"
+              ],
+              "length": 3
+            },
+            null
+          ],
+          "outputs": [
+            "object",
+            "number:11"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        }
+      ],
+      "opcode": 83,
+      "source": "function(n,e,a,v,i,o){a(n,new Array(e(n)));for(var r=e(n),l=v(n);l;l=l.O)if(r in l.v){a(n,l.v[r]),e(n)[e(n)]=e(n);var u=e(n),_=e(n),h=e(n),t=o[4];if(_[t]\u0026\u0026_[t].u===_){var b;n.R=[_[t].X,{_:u,T:_,R:n.R,v:[],O:_[t].O,I:(b=n.s)===null||b===void 0?void 0:b.get(_[t].I)},void 0,function(){return arguments}.apply(void 0,h)];for(var d=0;d\u003ch.length;d++)n.R.push(h[d])}else n.R[2]=_.apply(u,h);return}throw 'ball'}"
+    },
+    {
+      "cases": [
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "new-array:number:3",
+            "store:object",
+            "read:value",
+            "read:value",
+            "read:value",
+            "set:target:x:number:23",
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:apply",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "proxy-call:number:7",
+            "native-call:number:7:number:31,number:37"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "number:42",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "normal",
+          "opcode": 89,
+          "original_result": "number:42",
+          "output_details": [
+            {
+              "elements": [
+                "hole",
+                "hole",
+                "hole"
+              ],
+              "length": 3
+            }
+          ],
+          "outputs": [
+            "object"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "new",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "new-array:number:3",
+            "store:object",
+            "read:value",
+            "read:value",
+            "read:value",
+            "set:target:x:number:23",
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "map-get:number:123",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:length",
+            "get:arguments:1",
+            "get:arguments:length"
+          ],
+          "frame": {
+            "argument_count": 2,
+            "arguments": [
+              "number:31",
+              "number:37"
+            ],
+            "callee": "target-function",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:100",
+            "result": "undefined",
+            "this_value": "number:7"
+          },
+          "invocations": [],
+          "mode": "vm",
+          "opcode": 89,
+          "original_result": "string:old-result",
+          "output_details": [
+            {
+              "elements": [
+                "hole",
+                "hole",
+                "hole"
+              ],
+              "length": 3
+            }
+          ],
+          "outputs": [
+            "object"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "new-array:number:3",
+            "store:object",
+            "read:value",
+            "read:value",
+            "read:value",
+            "set:target:x:number:23",
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:apply",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "proxy-call:number:7",
+            "native-call:number:7:number:31,number:37"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "call-throw",
+          "opcode": 89,
+          "original_result": "string:old-result",
+          "output_details": [
+            {
+              "elements": [
+                "hole",
+                "hole",
+                "hole"
+              ],
+              "length": 3
+            }
+          ],
+          "outputs": [
+            "object"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        }
+      ],
+      "opcode": 89,
+      "source": "function(n,e,a,v,i,o){a(n,new Array(e(n))),e(n)[e(n)]=e(n);var r=e(n),l=e(n),u=e(n),_=o[4];if(l[_]\u0026\u0026l[_].u===l){var h;n.R=[l[_].X,{_:r,T:l,R:n.R,v:[],O:l[_].O,I:(h=n.s)===null||h===void 0?void 0:h.get(l[_].I)},void 0,function(){return arguments}.apply(void 0,u)];for(var t=0;t\u003cu.length;t++)n.R.push(u[t])}else n.R[2]=l.apply(r,u)}"
+    },
+    {
+      "cases": [
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "proxy-call:undefined",
+            "native-call:undefined:number:7,number:9",
+            "store:number:42"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "normal",
+          "opcode": 97,
+          "original_result": "string:old-result",
+          "output_details": [
+            null
+          ],
+          "outputs": [
+            "number:42"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "proxy-call:undefined",
+            "native-call:undefined:number:7,number:9"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "call-throw",
+          "opcode": 97,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        }
+      ],
+      "opcode": 97,
+      "source": "function(n,e,a,v,i,o){var v=e(n),i=e(n),o=e(n);a(n,v(i,o))}"
+    },
+    {
+      "cases": [
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:register",
+            "read:register",
+            "get:constructor:Symbol(Symbol.hasInstance)",
+            "get:constructor:prototype",
+            "store:boolean:true"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "normal",
+          "opcode": 103,
+          "original_result": "string:old-result",
+          "output_details": [
+            null
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:register",
+            "read:register",
+            "get:constructor:Symbol(Symbol.hasInstance)",
+            "has-instance:instance-constructor:instance",
+            "store:boolean:true"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "custom-has-instance",
+          "opcode": 103,
+          "original_result": "string:old-result",
+          "output_details": [
+            null
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "number:53",
+          "events": [
+            "read:register",
+            "read:register",
+            "get:constructor:Symbol(Symbol.hasInstance)"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "has-instance-throw",
+          "opcode": 103,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        }
+      ],
+      "opcode": 103,
+      "source": "function(n,e,a,v,i,o){var r=o[5];a(n,r(n)instanceof r(n))}"
+    },
+    {
+      "cases": [
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "construct:number:7:number:9:true",
+            "store:object"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "normal",
+          "opcode": 116,
+          "original_result": "string:old-result",
+          "output_details": [
+            {
+              "sum": "number:16"
+            }
+          ],
+          "outputs": [
+            "object"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "construct:number:7:number:9:true",
+            "store:constructed-return"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "construct-return",
+          "opcode": 116,
+          "original_result": "string:old-result",
+          "output_details": [
+            {
+              "sum": "number:16"
+            }
+          ],
+          "outputs": [
+            "constructed-return"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "construct:number:7:number:9:true"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "construct-throw",
+          "opcode": 116,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "custom-slice",
+            "construct:number:11:number:13:true",
+            "store:object"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "custom-slice",
+          "opcode": 116,
+          "original_result": "string:old-result",
+          "output_details": [
+            {
+              "sum": "number:24"
+            }
+          ],
+          "outputs": [
+            "object"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        }
+      ],
+      "opcode": 116,
+      "source": "function(n,e,a,v,i,o){var v=e(n),i=e(n).slice();i.unshift(void 0),a(n,new(Function.bind.apply(v,i)))}"
+    },
+    {
+      "cases": [
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "new-regexp:string:A:string:gi",
+            "store:regexp:/A/gi"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "normal",
+          "opcode": 122,
+          "original_result": "string:old-result",
+          "output_details": [
+            null
+          ],
+          "outputs": [
+            "regexp:/A/gi"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "error:SyntaxError",
+          "events": [
+            "read:value",
+            "read:value",
+            "new-regexp:string:A:string:gg"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "invalid-flags",
+          "opcode": 122,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "new-regexp:string:A:string:gi",
+            "store:regexp:/A/gi"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "reader-replaces-regexp",
+          "opcode": 122,
+          "original_result": "string:old-result",
+          "output_details": [
+            null
+          ],
+          "outputs": [
+            "regexp:/A/gi"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        }
+      ],
+      "opcode": 122,
+      "source": "function(n,e,a,v,i,o){a(n,new RegExp(e(n),e(n)))}"
+    },
+    {
+      "cases": [
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "delete:target:x",
+            "store:boolean:true"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "normal",
+          "opcode": 151,
+          "original_result": "string:old-result",
+          "output_details": [
+            null
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "property_present": false,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "delete:target:x",
+            "store:boolean:false"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "delete-locked",
+          "opcode": 151,
+          "original_result": "string:old-result",
+          "output_details": [
+            null
+          ],
+          "outputs": [
+            "boolean:false"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "delete:target:x"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "delete-throw",
+          "opcode": 151,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        }
+      ],
+      "opcode": 151,
+      "source": "function(n,e,a,v,i,o){var v=e(n),i=e(n);a(n,delete v[i])}"
+    },
+    {
+      "cases": [
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:register",
+            "has:target:x",
+            "store:boolean:true"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "normal",
+          "opcode": 155,
+          "original_result": "string:old-result",
+          "output_details": [
+            null
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:register",
+            "has:target:absent",
+            "store:boolean:false"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "absent",
+          "opcode": 155,
+          "original_result": "string:old-result",
+          "output_details": [
+            null
+          ],
+          "outputs": [
+            "boolean:false"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:register",
+            "has:target:x"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "has-throw",
+          "opcode": 155,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        }
+      ],
+      "opcode": 155,
+      "source": "function(n,e,a,v,i,o){var r=o[5];a(n,e(n)in r(n))}"
+    },
+    {
+      "cases": [
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "get:target:x",
+            "store:number:7"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "normal",
+          "opcode": 156,
+          "original_result": "string:old-result",
+          "output_details": [
+            null
+          ],
+          "outputs": [
+            "number:7"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "get:target:x"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "get-throw",
+          "opcode": 156,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        }
+      ],
+      "opcode": 156,
+      "source": "function(n,e,a,v,i,o){a(n,i[0][e(n)])}"
+    },
+    {
+      "cases": [
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "proxy-call:undefined",
+            "native-call:undefined:number:7,number:9,number:11",
+            "store:number:42"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "normal",
+          "opcode": 163,
+          "original_result": "string:old-result",
+          "output_details": [
+            null
+          ],
+          "outputs": [
+            "number:42"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "proxy-call:undefined",
+            "native-call:undefined:number:7,number:9,number:11"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "call-throw",
+          "opcode": 163,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        }
+      ],
+      "opcode": 163,
+      "source": "function(n,e,a,v,i,o){var v=e(n),i=e(n),o=e(n),r=e(n);a(n,v(i,o,r))}"
+    },
+    {
+      "cases": [
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:apply",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "proxy-call:number:7",
+            "native-call:number:7:number:31,number:37"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "number:42",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "normal",
+          "opcode": 167,
+          "original_result": "number:42",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "new",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "map-get:number:123",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:length",
+            "get:arguments:1",
+            "get:arguments:length"
+          ],
+          "frame": {
+            "argument_count": 2,
+            "arguments": [
+              "number:31",
+              "number:37"
+            ],
+            "callee": "target-function",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:100",
+            "result": "undefined",
+            "this_value": "number:7"
+          },
+          "invocations": [],
+          "mode": "vm",
+          "opcode": 167,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "new",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "map-get:number:123",
+            "get:arguments:length",
+            "get:arguments:length"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "target-function",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:100",
+            "result": "undefined",
+            "this_value": "number:7"
+          },
+          "invocations": [],
+          "mode": "vm-empty",
+          "opcode": 167,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:apply",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "proxy-call:number:7",
+            "native-call:number:7:number:31,number:37"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "number:42",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "metadata-flips",
+          "opcode": 167,
+          "original_result": "number:42",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:apply",
+            "custom-apply:target-function:number:7"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "number:43",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "custom-apply",
+          "opcode": 167,
+          "original_result": "number:43",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:apply",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "proxy-call:number:7",
+            "native-call:number:7:number:31,number:37"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "call-throw",
+          "opcode": 167,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "swapped",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:apply",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "proxy-call:number:7",
+            "native-call:number:7:number:31,number:37"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:999",
+            "result": "string:swapped-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "reenter-swap",
+          "opcode": 167,
+          "original_result": "number:42",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        }
+      ],
+      "opcode": 167,
+      "source": "function(n,e,a,v,i,o){var r=e(n),l=e(n),u=e(n),_=o[4];if(l[_]\u0026\u0026l[_].u===l){var h;n.R=[l[_].X,{_:r,T:l,R:n.R,v:[],O:l[_].O,I:(h=n.s)===null||h===void 0?void 0:h.get(l[_].I)},void 0,function(){return arguments}.apply(void 0,u)];for(var t=0;t\u003cu.length;t++)n.R.push(u[t])}else n.R[2]=l.apply(r,u)}"
+    },
+    {
+      "cases": [
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "get:target:x",
+            "store:number:7",
+            "read:value",
+            "new-array:number:3",
+            "store:object",
+            "read:value",
+            "scope",
+            "has:child:5",
+            "has:parent:5",
+            "get:parent:5",
+            "store:number:11",
+            "read:value",
+            "read:value",
+            "read:value",
+            "set:target:x:number:23",
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:apply",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "proxy-call:number:7",
+            "native-call:number:7:number:31,number:37"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "number:42",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "normal",
+          "opcode": 173,
+          "original_result": "number:42",
+          "output_details": [
+            null,
+            {
+              "elements": [
+                "hole",
+                "hole",
+                "hole"
+              ],
+              "length": 3
+            },
+            null
+          ],
+          "outputs": [
+            "number:7",
+            "object",
+            "number:11"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "new",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "get:target:x",
+            "store:number:7",
+            "read:value",
+            "new-array:number:3",
+            "store:object",
+            "read:value",
+            "scope",
+            "has:child:5",
+            "has:parent:5",
+            "get:parent:5",
+            "store:number:11",
+            "read:value",
+            "read:value",
+            "read:value",
+            "set:target:x:number:23",
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "get:function:metadata",
+            "map-get:number:123",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:length",
+            "get:arguments:1",
+            "get:arguments:length"
+          ],
+          "frame": {
+            "argument_count": 2,
+            "arguments": [
+              "number:31",
+              "number:37"
+            ],
+            "callee": "target-function",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:100",
+            "result": "undefined",
+            "this_value": "number:7"
+          },
+          "invocations": [],
+          "mode": "vm",
+          "opcode": 173,
+          "original_result": "string:old-result",
+          "output_details": [
+            null,
+            {
+              "elements": [
+                "hole",
+                "hole",
+                "hole"
+              ],
+              "length": 3
+            },
+            null
+          ],
+          "outputs": [
+            "number:7",
+            "object",
+            "number:11"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "string:ball",
+          "events": [
+            "read:value",
+            "read:value",
+            "get:target:x",
+            "store:number:7",
+            "read:value",
+            "new-array:number:3",
+            "store:object",
+            "read:value",
+            "scope",
+            "has:child:5",
+            "has:parent:5"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "missing-scope",
+          "opcode": 173,
+          "original_result": "string:old-result",
+          "output_details": [
+            null,
+            {
+              "elements": [
+                "hole",
+                "hole",
+                "hole"
+              ],
+              "length": 3
+            }
+          ],
+          "outputs": [
+            "number:7",
+            "object"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "get:target:x",
+            "store:number:7",
+            "read:value",
+            "new-array:number:3",
+            "store:object",
+            "read:value",
+            "scope",
+            "has:child:5",
+            "has:parent:5",
+            "get:parent:5",
+            "store:number:11",
+            "read:value",
+            "read:value",
+            "read:value",
+            "set:target:x:number:23",
+            "read:value",
+            "read:value",
+            "read:value",
+            "get:function:metadata",
+            "get:function:apply",
+            "get:arguments:length",
+            "get:arguments:0",
+            "get:arguments:1",
+            "proxy-call:number:7",
+            "native-call:number:7:number:31,number:37"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "call-throw",
+          "opcode": 173,
+          "original_result": "string:old-result",
+          "output_details": [
+            null,
+            {
+              "elements": [
+                "hole",
+                "hole",
+                "hole"
+              ],
+              "length": 3
+            },
+            null
+          ],
+          "outputs": [
+            "number:7",
+            "object",
+            "number:11"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        }
+      ],
+      "opcode": 173,
+      "source": "function(n,e,a,v,i,o){a(n,e(n)[e(n)]),a(n,new Array(e(n)));for(var r=e(n),l=v(n);l;l=l.O)if(r in l.v){a(n,l.v[r]),e(n)[e(n)]=e(n);var u=e(n),_=e(n),h=e(n),t=o[4];if(_[t]\u0026\u0026_[t].u===_){var b;n.R=[_[t].X,{_:u,T:_,R:n.R,v:[],O:_[t].O,I:(b=n.s)===null||b===void 0?void 0:b.get(_[t].I)},void 0,function(){return arguments}.apply(void 0,h)];for(var d=0;d\u003ch.length;d++)n.R.push(h[d])}else n.R[2]=_.apply(u,h);return}throw 'ball'}"
+    },
+    {
+      "cases": [
+        {
+          "active": "original",
+          "closure": null,
+          "error": "",
+          "events": [
+            "read:value",
+            "proxy-call:undefined",
+            "native-call:undefined:",
+            "store:number:42"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "normal",
+          "opcode": 186,
+          "original_result": "string:old-result",
+          "output_details": [
+            null
+          ],
+          "outputs": [
+            "number:42"
+          ],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        },
+        {
+          "active": "original",
+          "closure": null,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "proxy-call:undefined",
+            "native-call:undefined:"
+          ],
+          "frame": {
+            "argument_count": 0,
+            "arguments": [],
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "parent_scope": "parent-scope",
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined"
+          },
+          "invocations": [],
+          "mode": "call-throw",
+          "opcode": 186,
+          "original_result": "string:old-result",
+          "output_details": [],
+          "outputs": [],
+          "property_present": true,
+          "returned": "undefined",
+          "slot_present": false
+        }
+      ],
+      "opcode": 186,
+      "source": "function(n,e,a,v,i,o){var v=e(n);a(n,v())}"
+    }
+  ],
+  "limitation": "Source-bound plans with controlled pure-Go callable/property/constructor hosts; goja disagrees on 103/normal as recorded in runtime_exceptions. Not complete browser APIs or independent application execution.",
+  "original_runtimes": [
+    "Node",
+    "goja",
+    "Frida QJS (non-strict Function context)"
+  ],
+  "reference_sha256": "2273a255ca6d48407b53a138b76380e9b0ac9ceeeb4208570194dce5fea6d2f0",
+  "runtime_exceptions": [
+    {
+      "baseline_fields": {
+        "error": "",
+        "events": [
+          "read:register",
+          "read:register",
+          "get:constructor:Symbol(Symbol.hasInstance)",
+          "get:constructor:prototype",
+          "store:boolean:true"
+        ],
+        "output_details": [
+          null
+        ],
+        "outputs": [
+          "boolean:true"
+        ]
+      },
+      "changed_fields": [
+        "error",
+        "events",
+        "output_details",
+        "outputs"
+      ],
+      "mode": "normal",
+      "observed_fields": {
+        "error": "error:TypeError",
+        "events": [
+          "read:register",
+          "read:register",
+          "get:constructor:Symbol(Symbol.hasInstance)",
+          "get:constructor:Symbol(Symbol.toPrimitive)",
+          "get:constructor:toString"
+        ],
+        "output_details": [],
+        "outputs": []
+      },
+      "opcode": 103,
+      "reason": "goja Proxy constructor instanceof path throws TypeError; Node and non-strict QJS agree",
+      "runtime": "goja.json"
+    }
+  ],
+  "runtime_sha256": {
+    "frida-function-constructor.json": "4f73b1dc3210ed6b41d3531713aa09d478a4c05e419adab8c92f3bcd0a0dc372",
+    "goja.json": "0c3df0559fe5f5a6fff910aae52cb9dec5014343829adb078d80ce07dac17601",
+    "node.json": "ae2b67d1834cff7be17fe31ce3f70471d32c25e15df7efb62660967ce95a8a5b"
+  },
+  "script_sha256": "2703176cfe12bc78ec489366fd0db1e5f2321ec1b4d45d5e53e125e912bb6e6c"
+}

@@ -1,0 +1,35 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache-dependency-path: |
+            go.sum
+            api/go.sum
+      - name: gofmt
+        run: test -z "$(gofmt -l cmd vm api)"
+      - name: vet
+        run: go vet ./... && (cd api && go vet ./...)
+      - name: test
+        run: go test ./... && (cd api && go test ./...)
+      - name: build
+        run: go build -o kasada ./cmd/kasada && (cd api && go build -o solve-api .)
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t kasada-solve-api .

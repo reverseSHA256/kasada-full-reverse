@@ -1,0 +1,13 @@
+{
+  "type": "kasada",
+  "url": "https://www.twitch.tv/",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+  "ua_version": 158,
+  "h_state": "01",
+  "recheck_mode": "browser",
+  "kasada_config": {
+    "p_js_path": "/149e9513-01fa-4fb0-aad4-566afd725d1b/2d206a39-8ed7-437e-a3be-862e0f06eea3/p.js",
+    "fp_host": "k.twitchcdn.net",
+    "tl_host": "k.twitchcdn.net"
+  }
+}

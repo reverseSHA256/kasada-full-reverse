@@ -1,0 +1,549 @@
+{
+  "baseline": "node",
+  "engine_differences": [
+    {
+      "case": "filter-not-callable",
+      "engine": "goja",
+      "node": {
+        "error": "error:TypeError:number 1 is not a function",
+        "name": "filter-not-callable",
+        "result": null
+      },
+      "observed": {
+        "error": "error:TypeError:1 is not a function",
+        "name": "filter-not-callable",
+        "result": null
+      }
+    },
+    {
+      "case": "filter-nullish-receiver",
+      "engine": "goja",
+      "node": {
+        "error": "error:TypeError:Array.prototype.filter called on null or undefined",
+        "name": "filter-nullish-receiver",
+        "result": null
+      },
+      "observed": {
+        "error": "error:TypeError:Cannot convert undefined or null to object",
+        "name": "filter-nullish-receiver",
+        "result": null
+      }
+    },
+    {
+      "case": "reduce-empty-no-initial",
+      "engine": "goja",
+      "node": {
+        "error": "error:TypeError:Reduce of empty array with no initial value",
+        "name": "reduce-empty-no-initial",
+        "result": null
+      },
+      "observed": {
+        "error": "error:TypeError:No initial value",
+        "name": "reduce-empty-no-initial",
+        "result": null
+      }
+    },
+    {
+      "case": "reduce-not-callable",
+      "engine": "goja",
+      "node": {
+        "error": "error:TypeError:number 1 is not a function",
+        "name": "reduce-not-callable",
+        "result": null
+      },
+      "observed": {
+        "error": "error:TypeError:1 is not a function",
+        "name": "reduce-not-callable",
+        "result": null
+      }
+    },
+    {
+      "case": "reduce-nullish-receiver",
+      "engine": "goja",
+      "node": {
+        "error": "error:TypeError:Array.prototype.reduce called on null or undefined",
+        "name": "reduce-nullish-receiver",
+        "result": null
+      },
+      "observed": {
+        "error": "error:TypeError:Cannot convert undefined or null to object",
+        "name": "reduce-nullish-receiver",
+        "result": null
+      }
+    },
+    {
+      "case": "tofixed-101",
+      "engine": "goja",
+      "node": {
+        "error": "error:RangeError:toFixed() digits argument must be between 0 and 100",
+        "name": "tofixed-101",
+        "result": null
+      },
+      "observed": {
+        "error": "error:RangeError:toFixed() precision must be between 0 and 100",
+        "name": "tofixed-101",
+        "result": null
+      }
+    },
+    {
+      "case": "tofixed-negative-digits",
+      "engine": "goja",
+      "node": {
+        "error": "error:RangeError:toFixed() digits argument must be between 0 and 100",
+        "name": "tofixed-negative-digits",
+        "result": null
+      },
+      "observed": {
+        "error": "error:RangeError:toFixed() precision must be between 0 and 100",
+        "name": "tofixed-negative-digits",
+        "result": null
+      }
+    },
+    {
+      "case": "tofixed-on-string",
+      "engine": "goja",
+      "node": {
+        "error": "error:TypeError:Number.prototype.toFixed requires that 'this' be a Number",
+        "name": "tofixed-on-string",
+        "result": null
+      },
+      "observed": {
+        "error": "error:TypeError:Value is not a number: 1.5",
+        "name": "tofixed-on-string",
+        "result": null
+      }
+    }
+  ],
+  "goja_sha256": "47284badcba6316a33f3be2c67cc8571a45523bae1822b6352bd003d4bbc3df3",
+  "node_sha256": "1b9559a028652bbe808673c8837cfb60ced20c5d49ce947a4b091c121d51e677",
+  "results": [
+    {
+      "error": "",
+      "name": "identity",
+      "result": {
+        "kind": "record",
+        "record": {
+          "filter": "function/1/filter",
+          "keys": "function/0/keys",
+          "reduce": "function/1/reduce",
+          "toFixed": "function/1/toFixed"
+        }
+      }
+    },
+    {
+      "error": "",
+      "name": "keys-basic",
+      "result": {
+        "items": [
+          "0",
+          "1",
+          "2"
+        ],
+        "kind": "array",
+        "length": 3
+      }
+    },
+    {
+      "error": "",
+      "name": "keys-empty",
+      "result": {
+        "items": [],
+        "kind": "array",
+        "length": 0
+      }
+    },
+    {
+      "error": "",
+      "name": "keys-holes",
+      "result": {
+        "items": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "kind": "array",
+        "length": 4
+      }
+    },
+    {
+      "error": "",
+      "name": "keys-tag",
+      "result": {
+        "kind": "string",
+        "text": "[object Array Iterator]"
+      }
+    },
+    {
+      "error": "",
+      "name": "keys-next",
+      "result": {
+        "kind": "string",
+        "text": "[{\"value\":0,\"done\":false},{\"done\":true}]"
+      }
+    },
+    {
+      "error": "",
+      "name": "keys-arraylike",
+      "result": {
+        "items": [
+          "0",
+          "1",
+          "2"
+        ],
+        "kind": "array",
+        "length": 3
+      }
+    },
+    {
+      "error": "",
+      "name": "keys-length-coercion",
+      "result": {
+        "items": [
+          "0",
+          "1"
+        ],
+        "kind": "array",
+        "length": 2
+      }
+    },
+    {
+      "error": "",
+      "name": "filter-basic",
+      "result": {
+        "items": [
+          "2",
+          "4"
+        ],
+        "kind": "array",
+        "length": 2
+      }
+    },
+    {
+      "error": "",
+      "name": "filter-args",
+      "result": {
+        "kind": "string",
+        "text": "9/0/2,8/1/2"
+      }
+    },
+    {
+      "error": "",
+      "name": "filter-thisarg",
+      "result": {
+        "items": [
+          "1",
+          "2"
+        ],
+        "kind": "array",
+        "length": 2
+      }
+    },
+    {
+      "error": "",
+      "name": "filter-holes",
+      "result": {
+        "kind": "string",
+        "text": "0,3"
+      }
+    },
+    {
+      "error": "",
+      "name": "filter-result-holes",
+      "result": {
+        "items": [
+          "1",
+          "4"
+        ],
+        "kind": "array",
+        "length": 2
+      }
+    },
+    {
+      "error": "error:TypeError:number 1 is not a function",
+      "name": "filter-not-callable",
+      "result": null
+    },
+    {
+      "error": "error:TypeError:Array.prototype.filter called on null or undefined",
+      "name": "filter-nullish-receiver",
+      "result": null
+    },
+    {
+      "error": "string:filter-failure",
+      "name": "filter-callback-throws",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "filter-arraylike",
+      "result": {
+        "items": [
+          "a",
+          "b"
+        ],
+        "kind": "array",
+        "length": 2
+      }
+    },
+    {
+      "error": "",
+      "name": "filter-grow-during",
+      "result": {
+        "kind": "string",
+        "text": "1,2"
+      }
+    },
+    {
+      "error": "",
+      "name": "reduce-no-initial",
+      "result": {
+        "kind": "number",
+        "text": "6"
+      }
+    },
+    {
+      "error": "",
+      "name": "reduce-initial",
+      "result": {
+        "kind": "number",
+        "text": "16"
+      }
+    },
+    {
+      "error": "",
+      "name": "reduce-args",
+      "result": {
+        "kind": "string",
+        "text": "0|9|0|2,9|8|1|2"
+      }
+    },
+    {
+      "error": "error:TypeError:Reduce of empty array with no initial value",
+      "name": "reduce-empty-no-initial",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "reduce-empty-initial",
+      "result": {
+        "kind": "number",
+        "text": "5"
+      }
+    },
+    {
+      "error": "",
+      "name": "reduce-holes",
+      "result": {
+        "kind": "string",
+        "text": "0,3"
+      }
+    },
+    {
+      "error": "",
+      "name": "reduce-holes-no-initial",
+      "result": {
+        "kind": "number",
+        "text": "16"
+      }
+    },
+    {
+      "error": "error:TypeError:number 1 is not a function",
+      "name": "reduce-not-callable",
+      "result": null
+    },
+    {
+      "error": "error:TypeError:Array.prototype.reduce called on null or undefined",
+      "name": "reduce-nullish-receiver",
+      "result": null
+    },
+    {
+      "error": "string:reduce-failure",
+      "name": "reduce-callback-throws",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "reduce-arraylike",
+      "result": {
+        "kind": "number",
+        "text": "3"
+      }
+    },
+    {
+      "error": "",
+      "name": "tofixed-default",
+      "result": {
+        "kind": "string",
+        "text": "1"
+      }
+    },
+    {
+      "error": "",
+      "name": "tofixed-0",
+      "result": {
+        "kind": "string",
+        "text": "2"
+      }
+    },
+    {
+      "error": "",
+      "name": "tofixed-0-neg",
+      "result": {
+        "kind": "string",
+        "text": "-2"
+      }
+    },
+    {
+      "error": "",
+      "name": "tofixed-2-half",
+      "result": {
+        "kind": "string",
+        "text": "1.00"
+      }
+    },
+    {
+      "error": "",
+      "name": "tofixed-2",
+      "result": {
+        "kind": "string",
+        "text": "2.35"
+      }
+    },
+    {
+      "error": "",
+      "name": "tofixed-round-25",
+      "result": {
+        "kind": "string",
+        "text": "3"
+      }
+    },
+    {
+      "error": "",
+      "name": "tofixed-round-145",
+      "result": {
+        "kind": "string",
+        "text": "1.4"
+      }
+    },
+    {
+      "error": "",
+      "name": "tofixed-zero",
+      "result": {
+        "kind": "string",
+        "text": "0.000"
+      }
+    },
+    {
+      "error": "",
+      "name": "tofixed-negzero",
+      "result": {
+        "kind": "string",
+        "text": "0.00"
+      }
+    },
+    {
+      "error": "",
+      "name": "tofixed-nan",
+      "result": {
+        "kind": "string",
+        "text": "NaN"
+      }
+    },
+    {
+      "error": "",
+      "name": "tofixed-inf",
+      "result": {
+        "kind": "string",
+        "text": "Infinity"
+      }
+    },
+    {
+      "error": "",
+      "name": "tofixed-neginf",
+      "result": {
+        "kind": "string",
+        "text": "-Infinity"
+      }
+    },
+    {
+      "error": "",
+      "name": "tofixed-big",
+      "result": {
+        "kind": "string",
+        "text": "1e+21"
+      }
+    },
+    {
+      "error": "",
+      "name": "tofixed-just-under-big",
+      "result": {
+        "kind": "string",
+        "text": "100000000000000000000.00"
+      }
+    },
+    {
+      "error": "",
+      "name": "tofixed-100",
+      "result": {
+        "kind": "string",
+        "text": "1.1000000000000000888178419700125232338905334472656250000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "error": "error:RangeError:toFixed() digits argument must be between 0 and 100",
+      "name": "tofixed-101",
+      "result": null
+    },
+    {
+      "error": "error:RangeError:toFixed() digits argument must be between 0 and 100",
+      "name": "tofixed-negative-digits",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "tofixed-undefined-digits",
+      "result": {
+        "kind": "string",
+        "text": "1"
+      }
+    },
+    {
+      "error": "",
+      "name": "tofixed-string-digits",
+      "result": {
+        "kind": "string",
+        "text": "1.10"
+      }
+    },
+    {
+      "error": "error:TypeError:Number.prototype.toFixed requires that 'this' be a Number",
+      "name": "tofixed-on-string",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "tofixed-on-boxed",
+      "result": {
+        "kind": "string",
+        "text": "1.5"
+      }
+    },
+    {
+      "error": "",
+      "name": "tofixed-small",
+      "result": {
+        "kind": "string",
+        "text": "0.000"
+      }
+    },
+    {
+      "error": "",
+      "name": "tofixed-precision",
+      "result": {
+        "kind": "string",
+        "text": "1234.568"
+      }
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "baseline": "node",
+  "engine_differences": [
+    {
+      "case": "weakmap-primitive-key-set",
+      "engine": "goja",
+      "node": {
+        "error": "error:TypeError:Invalid value used as weak map key",
+        "name": "weakmap-primitive-key-set",
+        "result": null
+      },
+      "observed": {
+        "error": "error:TypeError:Value is not an object: 1",
+        "name": "weakmap-primitive-key-set",
+        "result": null
+      }
+    },
+    {
+      "case": "weakset-primitive",
+      "engine": "goja",
+      "node": {
+        "error": "error:TypeError:Invalid value used in weak set",
+        "name": "weakset-primitive",
+        "result": null
+      },
+      "observed": {
+        "error": "error:TypeError:Value is not an object: 1",
+        "name": "weakset-primitive",
+        "result": null
+      }
+    }
+  ],
+  "goja_sha256": "b9d2493894c97b3d9689dca932b4db1d7d111136887e60c7a4ed5f1a169c25a9",
+  "node_sha256": "c09eea267c3fceb07f51de530eebe7dff965bf59953a966ea053ff46eb4bc610",
+  "results": [
+    {
+      "error": "",
+      "name": "identity",
+      "result": {
+        "kind": "record",
+        "record": {
+          "Map": "function/0/Map",
+          "Set": "function/0/Set",
+          "WeakMap": "function/0/WeakMap",
+          "WeakSet": "function/0/WeakSet",
+          "mapTag": "[object Map]",
+          "setTag": "[object Set]",
+          "weakMapTag": "[object WeakMap]",
+          "weakSetTag": "[object WeakSet]"
+        }
+      }
+    },
+    {
+      "error": "",
+      "name": "set-empty-size",
+      "result": {
+        "kind": "number",
+        "text": "0"
+      }
+    },
+    {
+      "error": "",
+      "name": "set-add-size",
+      "result": {
+        "kind": "number",
+        "text": "2"
+      }
+    },
+    {
+      "error": "",
+      "name": "set-add-returns-self",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "set-has",
+      "result": {
+        "items": [
+          "true",
+          "false"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "set-delete",
+      "result": {
+        "items": [
+          "true",
+          "false",
+          "0"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "set-samevaluezero",
+      "result": {
+        "kind": "number",
+        "text": "2"
+      }
+    },
+    {
+      "error": "",
+      "name": "set-object-identity",
+      "result": {
+        "items": [
+          "2",
+          "true",
+          "false"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "set-from-iterable",
+      "result": {
+        "kind": "number",
+        "text": "3"
+      }
+    },
+    {
+      "error": "",
+      "name": "set-order",
+      "result": {
+        "items": [
+          "3",
+          "1",
+          "2"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "set-clear",
+      "result": {
+        "kind": "number",
+        "text": "0"
+      }
+    },
+    {
+      "error": "error:TypeError:Constructor Set requires 'new'",
+      "name": "set-no-new",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "set-values-spread",
+      "result": {
+        "items": [
+          "5",
+          "6"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "map-basics",
+      "result": {
+        "items": [
+          "1",
+          "2",
+          "true",
+          "undefined"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "map-set-returns-self",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "map-object-key",
+      "result": {
+        "items": [
+          "v",
+          "undefined"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "map-samevaluezero",
+      "result": {
+        "items": [
+          "n",
+          "z",
+          "2"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "map-delete",
+      "result": {
+        "items": [
+          "true",
+          "false",
+          "0"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "map-from-entries",
+      "result": {
+        "items": [
+          "2",
+          "b"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "error:TypeError:Constructor Map requires 'new'",
+      "name": "map-no-new",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "weakmap-basics",
+      "result": {
+        "items": [
+          "7",
+          "true",
+          "false",
+          "undefined"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "weakmap-set-returns-self",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "error:TypeError:Invalid value used as weak map key",
+      "name": "weakmap-primitive-key-set",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "weakmap-primitive-key-get",
+      "result": {
+        "kind": "undefined"
+      }
+    },
+    {
+      "error": "",
+      "name": "weakmap-primitive-key-has",
+      "result": {
+        "boolean": false,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "weakmap-delete",
+      "result": {
+        "items": [
+          "true",
+          "false"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "weakmap-no-size",
+      "result": {
+        "kind": "string",
+        "text": "undefined"
+      }
+    },
+    {
+      "error": "",
+      "name": "weakmap-function-key",
+      "result": {
+        "kind": "string",
+        "text": "fn"
+      }
+    },
+    {
+      "error": "error:TypeError:Constructor WeakMap requires 'new'",
+      "name": "weakmap-no-new",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "weakset-basics",
+      "result": {
+        "items": [
+          "true",
+          "false"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "error:TypeError:Invalid value used in weak set",
+      "name": "weakset-primitive",
+      "result": null
+    },
+    {
+      "error": "error:TypeError:Constructor WeakSet requires 'new'",
+      "name": "weakset-no-new",
+      "result": null
+    }
+  ]
+}

@@ -1,0 +1,715 @@
+{
+  "baseline": "node",
+  "engine_differences": [
+    {
+      "case": "bind-undefined",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "Bind must be called on a function",
+        "name": "bind-undefined",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Value is not an object: undefined",
+        "name": "bind-undefined",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "bind-null",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "Bind must be called on a function",
+        "name": "bind-null",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Value is not an object: null",
+        "name": "bind-null",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "bind-object",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "Bind must be called on a function",
+        "name": "bind-object",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Value is not callable: [object Object]",
+        "name": "bind-object",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "bind-string",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "Bind must be called on a function",
+        "name": "bind-string",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Value is not an object: x",
+        "name": "bind-string",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "bind-number",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "Bind must be called on a function",
+        "name": "bind-number",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Value is not an object: 1",
+        "name": "bind-number",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "call-undefined-property",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "o.missing is not a function",
+        "name": "call-undefined-property",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Object has no member 'missing'",
+        "name": "call-undefined-property",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "read-of-undefined",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "Cannot read properties of undefined (reading 'x')",
+        "name": "read-of-undefined",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Cannot read property 'x' of undefined",
+        "name": "read-of-undefined",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "read-of-null",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "Cannot read properties of null (reading 'x')",
+        "name": "read-of-null",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Cannot read property 'x' of undefined",
+        "name": "read-of-null",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "call-nonfunction",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "o.x is not a function",
+        "name": "call-nonfunction",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Value is not an object: 1",
+        "name": "call-nonfunction",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "new-nonconstructor",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "(intermediate value).bind(...).call is not a constructor",
+        "name": "new-nonconstructor",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Value is not a constructor",
+        "name": "new-nonconstructor",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "join-on-plain-array",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "Method %TypedArray%.prototype.join called on incompatible receiver [object Array]",
+        "name": "join-on-plain-array",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Method TypedArray.prototype.join called on incompatible receiver",
+        "name": "join-on-plain-array",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "search-nullish-receiver",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "String.prototype.search called on null or undefined",
+        "name": "search-nullish-receiver",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Value is not object coercible",
+        "name": "search-nullish-receiver",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "regexp-search-nonobject",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "Method RegExp.prototype.@@search called on incompatible receiver x",
+        "name": "regexp-search-nonobject",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Value is not an object: x",
+        "name": "regexp-search-nonobject",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "json-circular",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "Converting circular structure to JSON\n    --\u003e starting at object with constructor 'Object'\n    --- property 'a' closes the circle",
+        "name": "json-circular",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Converting circular structure to JSON",
+        "name": "json-circular",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "iterate-noniterable",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "{} is not iterable",
+        "name": "iterate-noniterable",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "object is not iterable",
+        "name": "iterate-noniterable",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "spread-noniterable",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "Spread syntax requires ...iterable[Symbol.iterator] to be a function",
+        "name": "spread-noniterable",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "object is not iterable",
+        "name": "spread-noniterable",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "frozen-write-strict",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "Cannot assign to read only property 'x' of object '#\u003cObject\u003e'",
+        "name": "frozen-write-strict",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Cannot assign to read only property 'x'",
+        "name": "frozen-write-strict",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "regexp-bad-pattern",
+      "engine": "goja",
+      "node": {
+        "errorName": "SyntaxError",
+        "message": "Invalid regular expression: /(/: Unterminated group",
+        "name": "regexp-bad-pattern",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "SyntaxError",
+        "message": "Unterminated group",
+        "name": "regexp-bad-pattern",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "string-tostring-on-number",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "String.prototype.toString requires that 'this' be a String",
+        "name": "string-tostring-on-number",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "String.prototype.toString is called on incompatible receiver",
+        "name": "string-tostring-on-number",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "string-valueof-on-number",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "String.prototype.valueOf requires that 'this' be a String",
+        "name": "string-valueof-on-number",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "String.prototype.valueOf is called on incompatible receiver",
+        "name": "string-valueof-on-number",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "number-tostring-on-string",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "Number.prototype.toString requires that 'this' be a Number",
+        "name": "number-tostring-on-string",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Value is not a number",
+        "name": "number-tostring-on-string",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "number-valueof-on-string",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "Number.prototype.valueOf requires that 'this' be a Number",
+        "name": "number-valueof-on-string",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Value is not a number: x",
+        "name": "number-valueof-on-string",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "boolean-tostring-on-number",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "Boolean.prototype.toString requires that 'this' be a Boolean",
+        "name": "boolean-tostring-on-number",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Method Boolean.prototype.toString is called on incompatible receiver",
+        "name": "boolean-tostring-on-number",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "boolean-valueof-on-number",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "Boolean.prototype.valueOf requires that 'this' be a Boolean",
+        "name": "boolean-valueof-on-number",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Method Boolean.prototype.valueOf is called on incompatible receiver",
+        "name": "boolean-valueof-on-number",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "symbol-tostring-on-number",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "Symbol.prototype.toString requires that 'this' be a Symbol",
+        "name": "symbol-tostring-on-number",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Method Symbol.prototype.toString is called on incompatible receiver",
+        "name": "symbol-tostring-on-number",
+        "returned": null,
+        "threw": true
+      }
+    },
+    {
+      "case": "symbol-description-on-number",
+      "engine": "goja",
+      "node": {
+        "errorName": "TypeError",
+        "message": "Symbol.prototype.description requires that 'this' be a Symbol",
+        "name": "symbol-description-on-number",
+        "returned": null,
+        "threw": true
+      },
+      "observed": {
+        "errorName": "TypeError",
+        "message": "Value is not a Symbol",
+        "name": "symbol-description-on-number",
+        "returned": null,
+        "threw": true
+      }
+    }
+  ],
+  "goja_sha256": "f2e00e6baf016f2bfaba1e87ae0f2bac55f67f3f2884377e1fbfb7f7d26c0f4b",
+  "node_sha256": "1a409ea79867efcef5e4d2f5cd4f2dd0a57c5a52998983ab528b1238e6a91443",
+  "results": [
+    {
+      "errorName": "TypeError",
+      "message": "Bind must be called on a function",
+      "name": "bind-undefined",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Bind must be called on a function",
+      "name": "bind-null",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Bind must be called on a function",
+      "name": "bind-object",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Bind must be called on a function",
+      "name": "bind-string",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Bind must be called on a function",
+      "name": "bind-number",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "o.missing is not a function",
+      "name": "call-undefined-property",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Cannot read properties of undefined (reading 'x')",
+      "name": "read-of-undefined",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Cannot read properties of null (reading 'x')",
+      "name": "read-of-null",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "o.x is not a function",
+      "name": "call-nonfunction",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "(intermediate value).bind(...).call is not a constructor",
+      "name": "new-nonconstructor",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Method %TypedArray%.prototype.join called on incompatible receiver [object Array]",
+      "name": "join-on-plain-array",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Cannot convert undefined or null to object",
+      "name": "tostring-on-null",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "String.prototype.search called on null or undefined",
+      "name": "search-nullish-receiver",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Cannot convert a Symbol value to a string",
+      "name": "search-symbol-arg",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Method RegExp.prototype.@@search called on incompatible receiver x",
+      "name": "regexp-search-nonobject",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Cannot convert a Symbol value to a string",
+      "name": "symbol-to-string",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Cannot convert a Symbol value to a number",
+      "name": "symbol-to-number",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Converting circular structure to JSON\n    --\u003e starting at object with constructor 'Object'\n    --- property 'a' closes the circle",
+      "name": "json-circular",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "{} is not iterable",
+      "name": "iterate-noniterable",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Spread syntax requires ...iterable[Symbol.iterator] to be a function",
+      "name": "spread-noniterable",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Cannot redefine property: x",
+      "name": "define-nonconfigurable",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Cannot assign to read only property 'x' of object '#\u003cObject\u003e'",
+      "name": "frozen-write-strict",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "SyntaxError",
+      "message": "Invalid flags supplied to RegExp constructor 'q'",
+      "name": "regexp-bad-flags",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "SyntaxError",
+      "message": "Invalid regular expression: /(/: Unterminated group",
+      "name": "regexp-bad-pattern",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "RangeError",
+      "message": "Invalid array length",
+      "name": "array-invalid-length",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": null,
+      "message": null,
+      "name": "tostring-tag-call",
+      "returned": "[object Undefined]",
+      "threw": false
+    },
+    {
+      "errorName": "TypeError",
+      "message": "String.prototype.toString requires that 'this' be a String",
+      "name": "string-tostring-on-number",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "String.prototype.valueOf requires that 'this' be a String",
+      "name": "string-valueof-on-number",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Number.prototype.toString requires that 'this' be a Number",
+      "name": "number-tostring-on-string",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Number.prototype.valueOf requires that 'this' be a Number",
+      "name": "number-valueof-on-string",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Boolean.prototype.toString requires that 'this' be a Boolean",
+      "name": "boolean-tostring-on-number",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Boolean.prototype.valueOf requires that 'this' be a Boolean",
+      "name": "boolean-valueof-on-number",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Symbol.prototype.toString requires that 'this' be a Symbol",
+      "name": "symbol-tostring-on-number",
+      "returned": null,
+      "threw": true
+    },
+    {
+      "errorName": "TypeError",
+      "message": "Symbol.prototype.description requires that 'this' be a Symbol",
+      "name": "symbol-description-on-number",
+      "returned": null,
+      "threw": true
+    }
+  ]
+}

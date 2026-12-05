@@ -1,0 +1,389 @@
+[
+  {
+    "runtime": "goja.json",
+    "baseline": {
+      "opcode": 52,
+      "mode": "normal",
+      "events": [
+        "read:value",
+        "own-keys",
+        "get-prototype",
+        "descriptor:2",
+        "descriptor:b",
+        "descriptor:a",
+        "descriptor:inherited",
+        "get-prototype",
+        "store:object"
+      ],
+      "outputs": [
+        "object"
+      ],
+      "output_details": [
+        {
+          "length": 4,
+          "elements": [
+            "string:2",
+            "string:b",
+            "string:a",
+            "string:inherited"
+          ]
+        }
+      ],
+      "error": "",
+      "returned": "undefined",
+      "active": "original",
+      "frame": {
+        "pc": "number:17",
+        "result": "string:old-result",
+        "this_value": "undefined",
+        "parent_scope": "parent-scope",
+        "callee": "undefined",
+        "dispatch_key": "string:alpha",
+        "argument_count": 0,
+        "arguments": []
+      },
+      "original_result": "string:old-result",
+      "closure": null,
+      "invocations": [],
+      "slot_present": false,
+      "property_present": true
+    },
+    "observed": {
+      "opcode": 52,
+      "mode": "normal",
+      "events": [
+        "read:value",
+        "own-keys",
+        "descriptor:2",
+        "descriptor:b",
+        "descriptor:a",
+        "get-prototype",
+        "store:object"
+      ],
+      "outputs": [
+        "object"
+      ],
+      "output_details": [
+        {
+          "length": 4,
+          "elements": [
+            "string:2",
+            "string:b",
+            "string:a",
+            "string:inherited"
+          ]
+        }
+      ],
+      "error": "",
+      "returned": "undefined",
+      "active": "original",
+      "frame": {
+        "pc": "number:17",
+        "result": "string:old-result",
+        "this_value": "undefined",
+        "parent_scope": "parent-scope",
+        "callee": "undefined",
+        "dispatch_key": "string:alpha",
+        "argument_count": 0,
+        "arguments": []
+      },
+      "original_result": "string:old-result",
+      "closure": null,
+      "invocations": [],
+      "slot_present": false,
+      "property_present": true
+    }
+  },
+  {
+    "runtime": "goja.json",
+    "baseline": {
+      "opcode": 52,
+      "mode": "descriptor-throw",
+      "events": [
+        "read:value",
+        "own-keys",
+        "get-prototype",
+        "descriptor:2"
+      ],
+      "outputs": [],
+      "output_details": [],
+      "error": "number:53",
+      "returned": "undefined",
+      "active": "original",
+      "frame": {
+        "pc": "number:17",
+        "result": "string:old-result",
+        "this_value": "undefined",
+        "parent_scope": "parent-scope",
+        "callee": "undefined",
+        "dispatch_key": "string:alpha",
+        "argument_count": 0,
+        "arguments": []
+      },
+      "original_result": "string:old-result",
+      "closure": null,
+      "invocations": [],
+      "slot_present": false,
+      "property_present": true
+    },
+    "observed": {
+      "opcode": 52,
+      "mode": "descriptor-throw",
+      "events": [
+        "read:value",
+        "own-keys",
+        "descriptor:2"
+      ],
+      "outputs": [],
+      "output_details": [],
+      "error": "number:53",
+      "returned": "undefined",
+      "active": "original",
+      "frame": {
+        "pc": "number:17",
+        "result": "string:old-result",
+        "this_value": "undefined",
+        "parent_scope": "parent-scope",
+        "callee": "undefined",
+        "dispatch_key": "string:alpha",
+        "argument_count": 0,
+        "arguments": []
+      },
+      "original_result": "string:old-result",
+      "closure": null,
+      "invocations": [],
+      "slot_present": false,
+      "property_present": true
+    }
+  },
+  {
+    "runtime": "goja.json",
+    "baseline": {
+      "opcode": 103,
+      "mode": "normal",
+      "events": [
+        "read:register",
+        "read:register",
+        "get:constructor:Symbol(Symbol.hasInstance)",
+        "get:constructor:prototype",
+        "store:boolean:true"
+      ],
+      "outputs": [
+        "boolean:true"
+      ],
+      "output_details": [
+        null
+      ],
+      "error": "",
+      "returned": "undefined",
+      "active": "original",
+      "frame": {
+        "pc": "number:17",
+        "result": "string:old-result",
+        "this_value": "undefined",
+        "parent_scope": "parent-scope",
+        "callee": "undefined",
+        "dispatch_key": "string:alpha",
+        "argument_count": 0,
+        "arguments": []
+      },
+      "original_result": "string:old-result",
+      "closure": null,
+      "invocations": [],
+      "slot_present": false,
+      "property_present": true
+    },
+    "observed": {
+      "opcode": 103,
+      "mode": "normal",
+      "events": [
+        "read:register",
+        "read:register",
+        "get:constructor:Symbol(Symbol.hasInstance)",
+        "get:constructor:Symbol(Symbol.toPrimitive)",
+        "get:constructor:toString"
+      ],
+      "outputs": [],
+      "output_details": [],
+      "error": "error:TypeError",
+      "returned": "undefined",
+      "active": "original",
+      "frame": {
+        "pc": "number:17",
+        "result": "string:old-result",
+        "this_value": "undefined",
+        "parent_scope": "parent-scope",
+        "callee": "undefined",
+        "dispatch_key": "string:alpha",
+        "argument_count": 0,
+        "arguments": []
+      },
+      "original_result": "string:old-result",
+      "closure": null,
+      "invocations": [],
+      "slot_present": false,
+      "property_present": true
+    }
+  },
+  {
+    "runtime": "frida-function-constructor.json",
+    "baseline": {
+      "opcode": 52,
+      "mode": "normal",
+      "events": [
+        "read:value",
+        "own-keys",
+        "get-prototype",
+        "descriptor:2",
+        "descriptor:b",
+        "descriptor:a",
+        "descriptor:inherited",
+        "get-prototype",
+        "store:object"
+      ],
+      "outputs": [
+        "object"
+      ],
+      "output_details": [
+        {
+          "length": 4,
+          "elements": [
+            "string:2",
+            "string:b",
+            "string:a",
+            "string:inherited"
+          ]
+        }
+      ],
+      "error": "",
+      "returned": "undefined",
+      "active": "original",
+      "frame": {
+        "pc": "number:17",
+        "result": "string:old-result",
+        "this_value": "undefined",
+        "parent_scope": "parent-scope",
+        "callee": "undefined",
+        "dispatch_key": "string:alpha",
+        "argument_count": 0,
+        "arguments": []
+      },
+      "original_result": "string:old-result",
+      "closure": null,
+      "invocations": [],
+      "slot_present": false,
+      "property_present": true
+    },
+    "observed": {
+      "opcode": 52,
+      "mode": "normal",
+      "events": [
+        "read:value",
+        "own-keys",
+        "descriptor:2",
+        "descriptor:b",
+        "descriptor:a",
+        "descriptor:2",
+        "descriptor:b",
+        "descriptor:a",
+        "get-prototype",
+        "get-prototype",
+        "store:object"
+      ],
+      "outputs": [
+        "object"
+      ],
+      "output_details": [
+        {
+          "length": 4,
+          "elements": [
+            "string:2",
+            "string:b",
+            "string:a",
+            "string:inherited"
+          ]
+        }
+      ],
+      "error": "",
+      "returned": "undefined",
+      "active": "original",
+      "frame": {
+        "pc": "number:17",
+        "result": "string:old-result",
+        "this_value": "undefined",
+        "parent_scope": "parent-scope",
+        "callee": "undefined",
+        "dispatch_key": "string:alpha",
+        "argument_count": 0,
+        "arguments": []
+      },
+      "original_result": "string:old-result",
+      "closure": null,
+      "invocations": [],
+      "slot_present": false,
+      "property_present": true
+    }
+  },
+  {
+    "runtime": "frida-function-constructor.json",
+    "baseline": {
+      "opcode": 52,
+      "mode": "descriptor-throw",
+      "events": [
+        "read:value",
+        "own-keys",
+        "get-prototype",
+        "descriptor:2"
+      ],
+      "outputs": [],
+      "output_details": [],
+      "error": "number:53",
+      "returned": "undefined",
+      "active": "original",
+      "frame": {
+        "pc": "number:17",
+        "result": "string:old-result",
+        "this_value": "undefined",
+        "parent_scope": "parent-scope",
+        "callee": "undefined",
+        "dispatch_key": "string:alpha",
+        "argument_count": 0,
+        "arguments": []
+      },
+      "original_result": "string:old-result",
+      "closure": null,
+      "invocations": [],
+      "slot_present": false,
+      "property_present": true
+    },
+    "observed": {
+      "opcode": 52,
+      "mode": "descriptor-throw",
+      "events": [
+        "read:value",
+        "own-keys",
+        "descriptor:2"
+      ],
+      "outputs": [],
+      "output_details": [],
+      "error": "number:53",
+      "returned": "undefined",
+      "active": "original",
+      "frame": {
+        "pc": "number:17",
+        "result": "string:old-result",
+        "this_value": "undefined",
+        "parent_scope": "parent-scope",
+        "callee": "undefined",
+        "dispatch_key": "string:alpha",
+        "argument_count": 0,
+        "arguments": []
+      },
+      "original_result": "string:old-result",
+      "closure": null,
+      "invocations": [],
+      "slot_present": false,
+      "property_present": true
+    }
+  }
+]

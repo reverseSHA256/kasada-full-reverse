@@ -1,0 +1,1307 @@
+{
+  "expected_results_runtime": "node.json",
+  "handlers": [
+    {
+      "cases": [
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "join-basic",
+          "opcode": 167,
+          "result": {
+            "kind": "string",
+            "units": [
+              97,
+              124,
+              124,
+              124,
+              51
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "join-default",
+          "opcode": 167,
+          "result": {
+            "kind": "string",
+            "units": [
+              97,
+              44,
+              44,
+              44,
+              51
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "join-holes-inherited",
+          "opcode": 167,
+          "result": {
+            "kind": "string",
+            "units": [
+              124,
+              120,
+              124,
+              80,
+              124
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "join-primitive",
+          "opcode": 167,
+          "result": {
+            "kind": "string",
+            "units": [
+              55357,
+              45,
+              56832
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "join-null",
+          "opcode": 167,
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "join-null-order",
+          "opcode": 167,
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "join-separator-symbol-empty",
+          "opcode": 167,
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "join-element-symbol",
+          "opcode": 167,
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "length:get",
+            "length:number",
+            "separator:string",
+            "index:0",
+            "index:1"
+          ],
+          "mode": "join-length-order",
+          "opcode": 167,
+          "result": {
+            "kind": "string",
+            "units": [
+              97,
+              124,
+              98
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "separator:string"
+          ],
+          "mode": "join-separator-mutation",
+          "opcode": 167,
+          "result": {
+            "kind": "string",
+            "units": [
+              97,
+              124,
+              124,
+              122
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "index:0"
+          ],
+          "mode": "join-getter-mutation",
+          "opcode": 167,
+          "result": {
+            "kind": "string",
+            "units": [
+              97,
+              124,
+              124,
+              122
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "join-cycle",
+          "opcode": 167,
+          "result": {
+            "kind": "string",
+            "units": [
+              97,
+              124,
+              124,
+              98
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "toString-basic",
+          "opcode": 167,
+          "result": {
+            "kind": "string",
+            "units": [
+              97,
+              44,
+              44,
+              44,
+              51
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "join:true:0"
+          ],
+          "mode": "toString-custom-join",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "value": 73
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "toString-invalid-join",
+          "opcode": 167,
+          "result": {
+            "kind": "string",
+            "units": [
+              91,
+              111,
+              98,
+              106,
+              101,
+              99,
+              116,
+              32,
+              79,
+              98,
+              106,
+              101,
+              99,
+              116,
+              93
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "toString-null",
+          "opcode": 167,
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "element:string",
+            "throw:string"
+          ],
+          "mode": "join-throw-element",
+          "opcode": 167,
+          "result": {
+            "kind": "undefined"
+          }
+        }
+      ],
+      "opcode": 167,
+      "source": "function(n,e,a,v,i,o){var r=e(n),l=e(n),u=e(n),_=o[4];if(l[_]\u0026\u0026l[_].u===l){var h;n.R=[l[_].X,{_:r,T:l,R:n.R,v:[],O:l[_].O,I:(h=n.s)===null||h===void 0?void 0:h.get(l[_].I)},void 0,function(){return arguments}.apply(void 0,u)];for(var t=0;t\u003cu.length;t++)n.R.push(u[t])}else n.R[2]=l.apply(r,u)}"
+    }
+  ],
+  "limitation": "Original native Array.join/toString through unchanged original apply handler; synthetic sparse/inherited elements, UTF-16, mutation, conversion and callback order, cycle and throws. Whole alternate runtime profiles retained. Not SDK/header completion or arbitrary exotic-object conformance.",
+  "original_runtimes": [
+    "Node",
+    "goja",
+    "Frida QJS (non-strict Function context)"
+  ],
+  "reference_sha256": "2273a255ca6d48407b53a138b76380e9b0ac9ceeeb4208570194dce5fea6d2f0",
+  "runtime_comparison": "Profiles are separate original observations. No equivalence across runtimes is asserted; Go compares every field with the explicit Node baseline.",
+  "runtime_profiles": {
+    "frida.json": [
+      {
+        "opcode": 167,
+        "mode": "join-basic",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            124,
+            124,
+            124,
+            51
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-default",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            44,
+            44,
+            44,
+            51
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-holes-inherited",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            124,
+            120,
+            124,
+            80,
+            124
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-primitive",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            55357,
+            45,
+            56832
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-null",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "join-null-order",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "join-separator-symbol-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "join-element-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "join-length-order",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:get",
+          "length:number",
+          "separator:string",
+          "index:0",
+          "index:1"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            124,
+            98
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-separator-mutation",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "separator:string"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            124,
+            124,
+            122
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-getter-mutation",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "index:0"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            124,
+            124,
+            122
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-cycle",
+        "unavailable": "Frida QJS host terminated without report in isolated diagnostic; no semantic result asserted"
+      },
+      {
+        "opcode": 167,
+        "mode": "toString-basic",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            44,
+            44,
+            44,
+            51
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "toString-custom-join",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "join:true:0"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "value": 73
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "toString-invalid-join",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            91,
+            111,
+            98,
+            106,
+            101,
+            99,
+            116,
+            32,
+            79,
+            98,
+            106,
+            101,
+            99,
+            116,
+            93
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "toString-null",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "join-throw-element",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "element:string",
+          "throw:string"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "number:53"
+      }
+    ],
+    "goja.json": [
+      {
+        "opcode": 167,
+        "mode": "join-basic",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            124,
+            124,
+            124,
+            51
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-default",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            44,
+            44,
+            44,
+            51
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-holes-inherited",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            124,
+            120,
+            124,
+            80,
+            124
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-primitive",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            55357,
+            45,
+            56832
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-null",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "join-null-order",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "join-separator-symbol-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "join-element-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "join-length-order",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:get",
+          "length:number",
+          "separator:string",
+          "index:0",
+          "index:1"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            124,
+            98
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-separator-mutation",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "separator:string"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            124,
+            124,
+            122
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-getter-mutation",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "index:0"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            124,
+            124,
+            122
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-cycle",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            124,
+            124,
+            98
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "toString-basic",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            44,
+            44,
+            44,
+            51
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "toString-custom-join",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "join:true:0"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "value": 73
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "toString-invalid-join",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            91,
+            111,
+            98,
+            106,
+            101,
+            99,
+            116,
+            32,
+            79,
+            98,
+            106,
+            101,
+            99,
+            116,
+            93
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "toString-null",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "join-throw-element",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "element:string",
+          "throw:string"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "number:53"
+      }
+    ],
+    "node.json": [
+      {
+        "opcode": 167,
+        "mode": "join-basic",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            124,
+            124,
+            124,
+            51
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-default",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            44,
+            44,
+            44,
+            51
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-holes-inherited",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            124,
+            120,
+            124,
+            80,
+            124
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-primitive",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            55357,
+            45,
+            56832
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-null",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "join-null-order",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "join-separator-symbol-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "join-element-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "join-length-order",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:get",
+          "length:number",
+          "separator:string",
+          "index:0",
+          "index:1"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            124,
+            98
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-separator-mutation",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "separator:string"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            124,
+            124,
+            122
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-getter-mutation",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "index:0"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            124,
+            124,
+            122
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "join-cycle",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            124,
+            124,
+            98
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "toString-basic",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            97,
+            44,
+            44,
+            44,
+            51
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "toString-custom-join",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "join:true:0"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "value": 73
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "toString-invalid-join",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            91,
+            111,
+            98,
+            106,
+            101,
+            99,
+            116,
+            32,
+            79,
+            98,
+            106,
+            101,
+            99,
+            116,
+            93
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "toString-null",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "join-throw-element",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "element:string",
+          "throw:string"
+        ],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "number:53"
+      }
+    ]
+  },
+  "runtime_sha256": {
+    "frida.json": "3c3022d96ccbd4069f89b2d6303d863d18d11f4b132f3af1ef107a36ce1e84f2",
+    "goja.json": "df84b698995f6109ed5263a643dd69d7fd868dcdc7fe241c3599f266680c5f00",
+    "node.json": "df84b698995f6109ed5263a643dd69d7fd868dcdc7fe241c3599f266680c5f00"
+  },
+  "script_sha256": "31a32c49a87515c117389e0cf2bea0afc501dcd00b457446f0037a4c0ae620ab",
+  "source_sha256": "9fd92d127eed8bbef45722d431f6d50306b5300ba0c4fefd75cde4f9bae9e88f"
+}

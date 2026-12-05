@@ -1,0 +1,1132 @@
+{
+  "expected_results_runtime": "Node; goja/QJS differ on readonly length object conversion as explicitly recorded",
+  "handlers": [
+    {
+      "cases": [
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "append",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:2",
+              "value": "number:23",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:3",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "sparse",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:5",
+              "value": "number:23",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:6",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "index-max",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:4294967294",
+              "value": "number:23",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:4294967295",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "index-not-array",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:4294967295",
+              "value": "number:23",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "index-leading-zero",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:01",
+              "value": "number:23",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "length-grow",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:5",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "length-shrink",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:1",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "length-locked-index",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "length-readonly",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": false
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "index-in-readonly-length",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:23",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": false
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "error:RangeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "length-fraction",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "error:RangeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "length-negative",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "error:RangeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "length-nan",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "error:RangeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "length-large",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "length-negative-zero",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:0",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "length:number:1",
+            "length:number:2"
+          ],
+          "mode": "length-object",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:1",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "error:RangeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "length:number:1",
+            "length:number:2"
+          ],
+          "mode": "length-object-flips",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "length:number:1"
+          ],
+          "mode": "length-object-throw",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "length-readonly-object",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": false
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "length:number:1",
+            "length:number:2"
+          ],
+          "mode": "length-coercion-freezes",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": false
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "length:number:1",
+            "length:number:2"
+          ],
+          "mode": "length-coercion-grows",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:1",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "setter:true:number:23"
+          ],
+          "mode": "inherited-index-setter",
+          "opcode": 121,
+          "outputs": [],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        }
+      ],
+      "opcode": 121,
+      "source": "function(n,e,a,v,i,o){e(n)[e(n)]=e(n)}"
+    },
+    {
+      "cases": [
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:number:2"
+          ],
+          "mode": "shrink-and-freeze",
+          "opcode": 134,
+          "outputs": [
+            "number:2"
+          ],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": false
+            }
+          ],
+          "returned": "undefined",
+          "setup": [
+            false
+          ]
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:number:2"
+          ],
+          "mode": "define-length-attributes",
+          "opcode": 134,
+          "outputs": [
+            "number:2"
+          ],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": [
+            false
+          ]
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:number:2"
+          ],
+          "mode": "array-prototype-cycle",
+          "opcode": 134,
+          "outputs": [
+            "number:2"
+          ],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": [
+            false
+          ]
+        }
+      ],
+      "opcode": 134,
+      "source": "function(n,e,a,v,i,o){a(n,e(n)[e(n)])}"
+    },
+    {
+      "cases": [
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:boolean:true"
+          ],
+          "mode": "delete-index",
+          "opcode": 151,
+          "outputs": [
+            "boolean:true"
+          ],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:boolean:false"
+          ],
+          "mode": "delete-length",
+          "opcode": 151,
+          "outputs": [
+            "boolean:false"
+          ],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:boolean:false"
+          ],
+          "mode": "delete-locked",
+          "opcode": 151,
+          "outputs": [
+            "boolean:false"
+          ],
+          "own": [
+            {
+              "configurable": true,
+              "enumerable": true,
+              "key": "string:0",
+              "value": "number:7",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": true,
+              "key": "string:1",
+              "value": "number:9",
+              "writable": true
+            },
+            {
+              "configurable": false,
+              "enumerable": false,
+              "key": "string:length",
+              "value": "number:2",
+              "writable": true
+            }
+          ],
+          "returned": "undefined",
+          "setup": []
+        }
+      ],
+      "opcode": 151,
+      "source": "function(n,e,a,v,i,o){var v=e(n),i=e(n);a(n,delete v[i])}"
+    }
+  ],
+  "limitation": "Original set/get/delete handlers on arrays, including native length definition/conversion and prototype setup. Node baseline; the readonly-length conversion disagreement with goja/QJS is recorded explicitly. Does not establish typed arrays, Proxies, every Array method, browser or application execution.",
+  "original_runtimes": [
+    "Node",
+    "goja",
+    "Frida QJS (non-strict Function context)"
+  ],
+  "reference_sha256": "2273a255ca6d48407b53a138b76380e9b0ac9ceeeb4208570194dce5fea6d2f0",
+  "runtime_exceptions": [
+    {
+      "baseline_events": [
+        "read:value",
+        "read:value",
+        "read:value"
+      ],
+      "mode": "length-readonly-object",
+      "observed_events": [
+        "read:value",
+        "read:value",
+        "read:value",
+        "length:number:1",
+        "length:number:2"
+      ],
+      "opcode": 121,
+      "reason": "Node omits object conversion for assignment to readonly length; goja and QJS convert twice. Every other recorded field agrees; no universal runtime claim.",
+      "runtime": "goja.json"
+    },
+    {
+      "baseline_events": [
+        "read:value",
+        "read:value",
+        "read:value"
+      ],
+      "mode": "length-readonly-object",
+      "observed_events": [
+        "read:value",
+        "read:value",
+        "read:value",
+        "length:number:1",
+        "length:number:2"
+      ],
+      "opcode": 121,
+      "reason": "Node omits object conversion for assignment to readonly length; goja and QJS convert twice. Every other recorded field agrees; no universal runtime claim.",
+      "runtime": "frida.json"
+    }
+  ],
+  "runtime_sha256": {
+    "frida.json": "bbc341d971830432c284e9d153e7f116241a4d7b7f530c90007a73e9a069183f",
+    "goja.json": "853db7bb75bee4d9f0e9f92bbc64bb3bb4dca39bfbbb72132836dc0711ca52c1",
+    "node.json": "8ff2cb262d36220aa3bc56fb1c4d64e0d9665b92aa129ffcd288e4ea3991a65b"
+  },
+  "script_sha256": "2e9fd081b3d07c23f828de35eaba3b4ecf4621616176cbbfa9b8b488fcd37139",
+  "source_sha256": "9fd92d127eed8bbef45722d431f6d50306b5300ba0c4fefd75cde4f9bae9e88f"
+}

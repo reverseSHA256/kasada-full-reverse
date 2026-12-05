@@ -1,0 +1,31 @@
+# sso on 8088, twitch on 8089. Ports are bound to localhost only.
+#   docker compose up -d --build
+#   curl 'http://127.0.0.1:8088/ct?device=mac'      (sso)
+#   curl 'http://127.0.0.1:8089/ct?device=mac'      (twitch)
+x-solve: &solve
+  build: .
+  image: kasada-solve-api
+  restart: unless-stopped
+  read_only: true
+  tmpfs: ["/tmp:exec,size=2g"]
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+services:
+  sso:
+    <<: *solve
+    environment:
+      CT_CONFIG: /app/config/sso.json
+      API_KEY: ${API_KEY:-}
+      CT_PROXY: ${CT_PROXY:-}
+      CT_MAX_CPM: ${CT_MAX_CPM:-}
+      TOKEN_KEY: ${TOKEN_KEY:-}
+    ports: ["127.0.0.1:8088:8088"]
+  twitch:
+    <<: *solve
+    environment:
+      CT_CONFIG: /app/config/twitch.json
+      API_KEY: ${API_KEY:-}
+      CT_PROXY: ${CT_PROXY:-}
+      CT_MAX_CPM: ${CT_MAX_CPM:-}
+      TOKEN_KEY: ${TOKEN_KEY:-}
+    ports: ["127.0.0.1:8089:8088"]

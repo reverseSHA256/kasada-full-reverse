@@ -1,0 +1,520 @@
+{
+  "baseline": "node",
+  "engine_differences": [
+    {
+      "case": "indexOf-nullish",
+      "engine": "goja",
+      "node": {
+        "error": "error:TypeError:Array.prototype.indexOf called on null or undefined",
+        "name": "indexOf-nullish",
+        "result": null
+      },
+      "observed": {
+        "error": "error:TypeError:Cannot convert undefined or null to object",
+        "name": "indexOf-nullish",
+        "result": null
+      }
+    },
+    {
+      "case": "every-not-callable",
+      "engine": "goja",
+      "node": {
+        "error": "error:TypeError:number 1 is not a function",
+        "name": "every-not-callable",
+        "result": null
+      },
+      "observed": {
+        "error": "error:TypeError:Value is not an object: 1",
+        "name": "every-not-callable",
+        "result": null
+      }
+    },
+    {
+      "case": "reduceRight-empty",
+      "engine": "goja",
+      "node": {
+        "error": "error:TypeError:Reduce of empty array with no initial value",
+        "name": "reduceRight-empty",
+        "result": null
+      },
+      "observed": {
+        "error": "error:TypeError:No initial value",
+        "name": "reduceRight-empty",
+        "result": null
+      }
+    }
+  ],
+  "goja_sha256": "92fcbdd4791c5612cc03eb3807f61c80a466714209ac79ac0ee3f6afcea65a0f",
+  "node_sha256": "1053e69f4297110c9e5c33e35be5af8716baa5fa70e5bc55119407ef0013d99a",
+  "results": [
+    {
+      "error": "",
+      "name": "identity",
+      "result": {
+        "kind": "record",
+        "record": {
+          "at": "function/1/at",
+          "entries": "function/0/entries",
+          "every": "function/1/every",
+          "fill": "function/1/fill",
+          "find": "function/1/find",
+          "findIndex": "function/1/findIndex",
+          "flat": "function/0/flat",
+          "includes": "function/1/includes",
+          "indexOf": "function/1/indexOf",
+          "lastIndexOf": "function/1/lastIndexOf",
+          "pop": "function/0/pop",
+          "reduceRight": "function/1/reduceRight",
+          "reverse": "function/0/reverse",
+          "shift": "function/0/shift",
+          "some": "function/1/some"
+        }
+      }
+    },
+    {
+      "error": "",
+      "name": "indexOf-hit",
+      "result": {
+        "kind": "number",
+        "text": "1"
+      }
+    },
+    {
+      "error": "",
+      "name": "indexOf-miss",
+      "result": {
+        "kind": "number",
+        "text": "-1"
+      }
+    },
+    {
+      "error": "",
+      "name": "indexOf-from",
+      "result": {
+        "kind": "number",
+        "text": "2"
+      }
+    },
+    {
+      "error": "",
+      "name": "indexOf-negative-from",
+      "result": {
+        "kind": "number",
+        "text": "2"
+      }
+    },
+    {
+      "error": "",
+      "name": "indexOf-from-beyond",
+      "result": {
+        "kind": "number",
+        "text": "-1"
+      }
+    },
+    {
+      "error": "",
+      "name": "indexOf-nan",
+      "result": {
+        "kind": "number",
+        "text": "-1"
+      }
+    },
+    {
+      "error": "",
+      "name": "indexOf-holes",
+      "result": {
+        "kind": "number",
+        "text": "-1"
+      }
+    },
+    {
+      "error": "",
+      "name": "indexOf-strict",
+      "result": {
+        "kind": "number",
+        "text": "-1"
+      }
+    },
+    {
+      "error": "",
+      "name": "indexOf-arraylike",
+      "result": {
+        "kind": "number",
+        "text": "1"
+      }
+    },
+    {
+      "error": "error:TypeError:Array.prototype.indexOf called on null or undefined",
+      "name": "indexOf-nullish",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "lastIndexOf-hit",
+      "result": {
+        "kind": "number",
+        "text": "2"
+      }
+    },
+    {
+      "error": "",
+      "name": "lastIndexOf-from",
+      "result": {
+        "kind": "number",
+        "text": "0"
+      }
+    },
+    {
+      "error": "",
+      "name": "lastIndexOf-negative",
+      "result": {
+        "kind": "number",
+        "text": "0"
+      }
+    },
+    {
+      "error": "",
+      "name": "includes-hit",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "includes-nan",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "includes-holes",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "includes-from",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "at-positive",
+      "result": {
+        "kind": "number",
+        "text": "2"
+      }
+    },
+    {
+      "error": "",
+      "name": "at-negative",
+      "result": {
+        "kind": "number",
+        "text": "3"
+      }
+    },
+    {
+      "error": "",
+      "name": "at-out-of-range",
+      "result": {
+        "kind": "undefined"
+      }
+    },
+    {
+      "error": "",
+      "name": "at-fractional",
+      "result": {
+        "kind": "number",
+        "text": "2"
+      }
+    },
+    {
+      "error": "",
+      "name": "pop-basic",
+      "result": {
+        "items": [
+          "2",
+          "1"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "pop-empty",
+      "result": {
+        "items": [
+          "undefined",
+          "0"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "pop-holes",
+      "result": {
+        "items": [
+          "4",
+          "3"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "shift-basic",
+      "result": {
+        "items": [
+          "1",
+          "1",
+          "2"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "shift-empty",
+      "result": {
+        "items": [
+          "undefined",
+          "0"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "reverse-basic",
+      "result": {
+        "items": [
+          "3",
+          "2",
+          "1"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "reverse-holes",
+      "result": {
+        "items": [
+          "4",
+          "4",
+          "1"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "every-true",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "every-false",
+      "result": {
+        "boolean": false,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "every-empty",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "every-holes",
+      "result": {
+        "kind": "string",
+        "text": "0,3"
+      }
+    },
+    {
+      "error": "error:TypeError:number 1 is not a function",
+      "name": "every-not-callable",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "some-true",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "some-false",
+      "result": {
+        "boolean": false,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "some-empty",
+      "result": {
+        "boolean": false,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "find-hit",
+      "result": {
+        "kind": "number",
+        "text": "2"
+      }
+    },
+    {
+      "error": "",
+      "name": "find-miss",
+      "result": {
+        "kind": "string",
+        "text": "undefined"
+      }
+    },
+    {
+      "error": "",
+      "name": "find-holes",
+      "result": {
+        "kind": "string",
+        "text": "0,1,2,3"
+      }
+    },
+    {
+      "error": "",
+      "name": "findIndex-hit",
+      "result": {
+        "kind": "number",
+        "text": "1"
+      }
+    },
+    {
+      "error": "",
+      "name": "findIndex-miss",
+      "result": {
+        "kind": "number",
+        "text": "-1"
+      }
+    },
+    {
+      "error": "",
+      "name": "fill-basic",
+      "result": {
+        "items": [
+          "0",
+          "0",
+          "0"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "fill-range",
+      "result": {
+        "items": [
+          "1",
+          "0",
+          "3"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "fill-negative",
+      "result": {
+        "items": [
+          "1",
+          "2",
+          "9"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "entries-basic",
+      "result": {
+        "kind": "string",
+        "text": "0:7,1:8"
+      }
+    },
+    {
+      "error": "",
+      "name": "reduceRight-basic",
+      "result": {
+        "kind": "string",
+        "text": "cba"
+      }
+    },
+    {
+      "error": "",
+      "name": "reduceRight-initial",
+      "result": {
+        "kind": "string",
+        "text": "zba"
+      }
+    },
+    {
+      "error": "error:TypeError:Reduce of empty array with no initial value",
+      "name": "reduceRight-empty",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "flat-basic",
+      "result": {
+        "items": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "flat-depth",
+      "result": {
+        "items": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "flat-holes",
+      "result": {
+        "items": [
+          "1",
+          "4"
+        ],
+        "kind": "array"
+      }
+    }
+  ]
+}
