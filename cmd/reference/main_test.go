@@ -16,7 +16,9 @@ func TestCLIOriginalRuntimeProbe(t *testing.T) {
 	if err != nil {
 		t.Skip("optional Node reference unavailable")
 	}
-	data, err := exec.Command(node, "-e", output.String()).CombinedOutput()
+	cmd := exec.Command(node, "-")
+	cmd.Stdin = bytes.NewReader(output.Bytes()) // stdin: Linux caps one argv string at 128 KiB
+	data, err := cmd.CombinedOutput()
 	if err != nil {
 		t.Fatalf("original probes failed: %v %s", err, data)
 	}
