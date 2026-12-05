@@ -1,0 +1,5 @@
+# Language stats (github-linguist): this is a Go project.
+# source/ is the vendor's SDK input kept for reference, not project code.
+source/** linguist-vendored
+vm/testdata/** linguist-vendored
+*.go linguist-language=Go
