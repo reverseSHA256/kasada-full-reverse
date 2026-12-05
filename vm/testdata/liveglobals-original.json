@@ -1,0 +1,6904 @@
+{
+  "expected_results_runtime": "node.json",
+  "handlers": [
+    {
+      "cases": [
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isFinite-00",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": false
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isFinite-01",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": false
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isFinite-02",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": false
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isFinite-03",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": true
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isFinite-04",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": true
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isFinite-05",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": true
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isFinite-06",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": true
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isFinite-07",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": false
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isFinite-08",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": true
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isFinite-09",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": false
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isFinite-10",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": true
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isFinite-11",
+          "opcode": 167,
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "convert:0:number"
+          ],
+          "mode": "isFinite-12",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": true
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "convert:0:number"
+          ],
+          "mode": "isFinite-13",
+          "opcode": 167,
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isNaN-00",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": true
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isNaN-01",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": false
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isNaN-02",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": false
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isNaN-03",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": false
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isNaN-04",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": false
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isNaN-05",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": false
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isNaN-06",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": false
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isNaN-07",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": true
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isNaN-08",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": false
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isNaN-09",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": true
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isNaN-10",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": false
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "isNaN-11",
+          "opcode": 167,
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "convert:0:number"
+          ],
+          "mode": "isNaN-12",
+          "opcode": 167,
+          "result": {
+            "kind": "boolean",
+            "value": false
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "convert:0:number"
+          ],
+          "mode": "isNaN-13",
+          "opcode": 167,
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-boolean",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-empty",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-null",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "convert:0:string"
+          ],
+          "mode": "parseFloat-object",
+          "opcode": 167,
+          "result": {
+            "bits": "4029000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-symbol",
+          "opcode": 167,
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-00",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-01",
+          "opcode": 167,
+          "result": {
+            "bits": "8000000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-02",
+          "opcode": 167,
+          "result": {
+            "bits": "4093480000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-03",
+          "opcode": 167,
+          "result": {
+            "bits": "3fe0000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-04",
+          "opcode": 167,
+          "result": {
+            "bits": "3ff0000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-05",
+          "opcode": 167,
+          "result": {
+            "bits": "fff0000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-06",
+          "opcode": 167,
+          "result": {
+            "bits": "7ff0000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-07",
+          "opcode": 167,
+          "result": {
+            "bits": "0000000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-08",
+          "opcode": 167,
+          "result": {
+            "bits": "0000000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-09",
+          "opcode": 167,
+          "result": {
+            "bits": "4020000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-10",
+          "opcode": 167,
+          "result": {
+            "bits": "3ff0000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-11",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-12",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-13",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-14",
+          "opcode": 167,
+          "result": {
+            "bits": "fff0000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-15",
+          "opcode": 167,
+          "result": {
+            "bits": "0000000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-16",
+          "opcode": 167,
+          "result": {
+            "bits": "43a9000000000001",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-17",
+          "opcode": 167,
+          "result": {
+            "bits": "480d064903ae06e0",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-18",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-19",
+          "opcode": 167,
+          "result": {
+            "bits": "4029000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-text-20",
+          "opcode": 167,
+          "result": {
+            "bits": "3ff3333333333333",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "convert:0:string"
+          ],
+          "mode": "parseFloat-throw",
+          "opcode": 167,
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseFloat-undefined",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-boolean",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-empty",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-null",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "convert:0:string"
+          ],
+          "mode": "parseInt-object",
+          "opcode": 167,
+          "result": {
+            "bits": "4028000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-radix-00",
+          "opcode": 167,
+          "result": {
+            "bits": "406fe00000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-radix-01",
+          "opcode": 167,
+          "result": {
+            "bits": "c02e000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-radix-02",
+          "opcode": 167,
+          "result": {
+            "bits": "0000000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-radix-03",
+          "opcode": 167,
+          "result": {
+            "bits": "4014000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-radix-04",
+          "opcode": 167,
+          "result": {
+            "bits": "4041800000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-radix-05",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-radix-06",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-radix-07",
+          "opcode": 167,
+          "result": {
+            "bits": "4024000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-radix-08",
+          "opcode": 167,
+          "result": {
+            "bits": "4008000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-radix-09",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-radix-10",
+          "opcode": 167,
+          "result": {
+            "bits": "8000000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-radix-11",
+          "opcode": 167,
+          "result": {
+            "bits": "47b0e425c56daffb",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-radix-12",
+          "opcode": 167,
+          "result": {
+            "bits": "4340000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "convert:0:string",
+            "convert:1:number"
+          ],
+          "mode": "parseInt-radix-object",
+          "opcode": 167,
+          "result": {
+            "bits": "4024000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "convert:0:string",
+            "convert:1:number"
+          ],
+          "mode": "parseInt-radix-throw",
+          "opcode": 167,
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-symbol",
+          "opcode": 167,
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-00",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-01",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-02",
+          "opcode": 167,
+          "result": {
+            "bits": "4028000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-03",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-04",
+          "opcode": 167,
+          "result": {
+            "bits": "3ff0000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-05",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-06",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-07",
+          "opcode": 167,
+          "result": {
+            "bits": "4030000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-08",
+          "opcode": 167,
+          "result": {
+            "bits": "0000000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-09",
+          "opcode": 167,
+          "result": {
+            "bits": "4020000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-10",
+          "opcode": 167,
+          "result": {
+            "bits": "3ff0000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-11",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-12",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-13",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-14",
+          "opcode": 167,
+          "result": {
+            "bits": "bff0000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-15",
+          "opcode": 167,
+          "result": {
+            "bits": "3ff0000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-16",
+          "opcode": 167,
+          "result": {
+            "bits": "43a9000000000001",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-17",
+          "opcode": 167,
+          "result": {
+            "bits": "480d064903ae06e0",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-18",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-19",
+          "opcode": 167,
+          "result": {
+            "bits": "4028000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-text-20",
+          "opcode": 167,
+          "result": {
+            "bits": "3ff0000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "convert:0:string"
+          ],
+          "mode": "parseInt-throw",
+          "opcode": 167,
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "parseInt-undefined",
+          "opcode": 167,
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        }
+      ],
+      "opcode": 167,
+      "source": "function(n,e,a,v,i,o){var r=e(n),l=e(n),u=e(n),_=o[4];if(l[_]\u0026\u0026l[_].u===l){var h;n.R=[l[_].X,{_:r,T:l,R:n.R,v:[],O:l[_].O,I:(h=n.s)===null||h===void 0?void 0:h.get(l[_].I)},void 0,function(){return arguments}.apply(void 0,u)];for(var t=0;t\u003cu.length;t++)n.R.push(u[t])}else n.R[2]=l.apply(r,u)}"
+    }
+  ],
+  "inputs": {
+    "isFinite-00": {
+      "method": "isFinite",
+      "args": [
+        {
+          "kind": "number",
+          "bits": "7ff8000000000001"
+        }
+      ]
+    },
+    "isFinite-01": {
+      "method": "isFinite",
+      "args": [
+        {
+          "kind": "number",
+          "bits": "7ff0000000000000"
+        }
+      ]
+    },
+    "isFinite-02": {
+      "method": "isFinite",
+      "args": [
+        {
+          "kind": "number",
+          "bits": "fff0000000000000"
+        }
+      ]
+    },
+    "isFinite-03": {
+      "method": "isFinite",
+      "args": [
+        {
+          "kind": "number",
+          "bits": "8000000000000000"
+        }
+      ]
+    },
+    "isFinite-04": {
+      "method": "isFinite",
+      "args": [
+        {
+          "kind": "number",
+          "bits": "4028000000000000"
+        }
+      ]
+    },
+    "isFinite-05": {
+      "method": "isFinite",
+      "args": [
+        {
+          "kind": "string"
+        }
+      ]
+    },
+    "isFinite-06": {
+      "method": "isFinite",
+      "args": [
+        {
+          "kind": "string",
+          "text": "12.5"
+        }
+      ]
+    },
+    "isFinite-07": {
+      "method": "isFinite",
+      "args": [
+        {
+          "kind": "string",
+          "text": "NaN"
+        }
+      ]
+    },
+    "isFinite-08": {
+      "method": "isFinite",
+      "args": [
+        {
+          "kind": "null"
+        }
+      ]
+    },
+    "isFinite-09": {
+      "method": "isFinite",
+      "args": [
+        {
+          "kind": "undefined"
+        }
+      ]
+    },
+    "isFinite-10": {
+      "method": "isFinite",
+      "args": [
+        {
+          "kind": "boolean"
+        }
+      ]
+    },
+    "isFinite-11": {
+      "method": "isFinite",
+      "args": [
+        {
+          "kind": "symbol"
+        }
+      ]
+    },
+    "isFinite-12": {
+      "method": "isFinite",
+      "args": [
+        {
+          "kind": "object-string",
+          "text": "12.5"
+        }
+      ]
+    },
+    "isFinite-13": {
+      "method": "isFinite",
+      "args": [
+        {
+          "kind": "throw"
+        }
+      ]
+    },
+    "isNaN-00": {
+      "method": "isNaN",
+      "args": [
+        {
+          "kind": "number",
+          "bits": "7ff8000000000001"
+        }
+      ]
+    },
+    "isNaN-01": {
+      "method": "isNaN",
+      "args": [
+        {
+          "kind": "number",
+          "bits": "7ff0000000000000"
+        }
+      ]
+    },
+    "isNaN-02": {
+      "method": "isNaN",
+      "args": [
+        {
+          "kind": "number",
+          "bits": "fff0000000000000"
+        }
+      ]
+    },
+    "isNaN-03": {
+      "method": "isNaN",
+      "args": [
+        {
+          "kind": "number",
+          "bits": "8000000000000000"
+        }
+      ]
+    },
+    "isNaN-04": {
+      "method": "isNaN",
+      "args": [
+        {
+          "kind": "number",
+          "bits": "4028000000000000"
+        }
+      ]
+    },
+    "isNaN-05": {
+      "method": "isNaN",
+      "args": [
+        {
+          "kind": "string"
+        }
+      ]
+    },
+    "isNaN-06": {
+      "method": "isNaN",
+      "args": [
+        {
+          "kind": "string",
+          "text": "12.5"
+        }
+      ]
+    },
+    "isNaN-07": {
+      "method": "isNaN",
+      "args": [
+        {
+          "kind": "string",
+          "text": "NaN"
+        }
+      ]
+    },
+    "isNaN-08": {
+      "method": "isNaN",
+      "args": [
+        {
+          "kind": "null"
+        }
+      ]
+    },
+    "isNaN-09": {
+      "method": "isNaN",
+      "args": [
+        {
+          "kind": "undefined"
+        }
+      ]
+    },
+    "isNaN-10": {
+      "method": "isNaN",
+      "args": [
+        {
+          "kind": "boolean"
+        }
+      ]
+    },
+    "isNaN-11": {
+      "method": "isNaN",
+      "args": [
+        {
+          "kind": "symbol"
+        }
+      ]
+    },
+    "isNaN-12": {
+      "method": "isNaN",
+      "args": [
+        {
+          "kind": "object-string",
+          "text": "12.5"
+        }
+      ]
+    },
+    "isNaN-13": {
+      "method": "isNaN",
+      "args": [
+        {
+          "kind": "throw"
+        }
+      ]
+    },
+    "parseFloat-boolean": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "boolean"
+        }
+      ]
+    },
+    "parseFloat-empty": {
+      "method": "parseFloat",
+      "args": []
+    },
+    "parseFloat-null": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "null"
+        }
+      ]
+    },
+    "parseFloat-object": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "object-string",
+          "text": " 12.5 "
+        }
+      ]
+    },
+    "parseFloat-symbol": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "symbol"
+        }
+      ]
+    },
+    "parseFloat-text-00": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string"
+        }
+      ]
+    },
+    "parseFloat-text-01": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": "  \t﻿-0xyz"
+        }
+      ]
+    },
+    "parseFloat-text-02": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": "+12.34e+2tail"
+        }
+      ]
+    },
+    "parseFloat-text-03": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": ".5more"
+        }
+      ]
+    },
+    "parseFloat-text-04": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": "1e+"
+        }
+      ]
+    },
+    "parseFloat-text-05": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": "-Infinitytail"
+        }
+      ]
+    },
+    "parseFloat-text-06": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": "Infinityx"
+        }
+      ]
+    },
+    "parseFloat-text-07": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": "0x10"
+        }
+      ]
+    },
+    "parseFloat-text-08": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": "0b11"
+        }
+      ]
+    },
+    "parseFloat-text-09": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": "08"
+        }
+      ]
+    },
+    "parseFloat-text-10": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": "1_2"
+        }
+      ]
+    },
+    "parseFloat-text-11": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": "NaN"
+        }
+      ]
+    },
+    "parseFloat-text-12": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": "  +.x"
+        }
+      ]
+    },
+    "parseFloat-text-13": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": ".e1"
+        }
+      ]
+    },
+    "parseFloat-text-14": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": "-1e309"
+        }
+      ]
+    },
+    "parseFloat-text-15": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": "1e-9999"
+        }
+      ]
+    },
+    "parseFloat-text-16": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": "900719925474099267"
+        }
+      ]
+    },
+    "parseFloat-text-17": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": "1234567890123456789012345678901234567890"
+        }
+      ]
+    },
+    "parseFloat-text-18": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": "12"
+        }
+      ]
+    },
+    "parseFloat-text-19": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": "\u202812.5"
+        }
+      ]
+    },
+    "parseFloat-text-20": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "string",
+          "text": "1.2.3"
+        }
+      ]
+    },
+    "parseFloat-throw": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "throw"
+        }
+      ]
+    },
+    "parseFloat-undefined": {
+      "method": "parseFloat",
+      "args": [
+        {
+          "kind": "undefined"
+        }
+      ]
+    },
+    "parseInt-boolean": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "boolean"
+        }
+      ]
+    },
+    "parseInt-empty": {
+      "method": "parseInt",
+      "args": []
+    },
+    "parseInt-null": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "null"
+        }
+      ]
+    },
+    "parseInt-object": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "object-string",
+          "text": " 12.5 "
+        }
+      ]
+    },
+    "parseInt-radix-00": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "0xff"
+        },
+        {
+          "kind": "number",
+          "bits": "0000000000000000"
+        }
+      ]
+    },
+    "parseInt-radix-01": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "-0Xf"
+        },
+        {
+          "kind": "number",
+          "bits": "4030000000000000"
+        }
+      ]
+    },
+    "parseInt-radix-02": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "0x10"
+        },
+        {
+          "kind": "number",
+          "bits": "4024000000000000"
+        }
+      ]
+    },
+    "parseInt-radix-03": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "1012"
+        },
+        {
+          "kind": "number",
+          "bits": "4000000000000000"
+        }
+      ]
+    },
+    "parseInt-radix-04": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "z!"
+        },
+        {
+          "kind": "number",
+          "bits": "4042000000000000"
+        }
+      ]
+    },
+    "parseInt-radix-05": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "10"
+        },
+        {
+          "kind": "number",
+          "bits": "3ff0000000000000"
+        }
+      ]
+    },
+    "parseInt-radix-06": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "10"
+        },
+        {
+          "kind": "number",
+          "bits": "4042800000000000"
+        }
+      ]
+    },
+    "parseInt-radix-07": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "10"
+        },
+        {
+          "kind": "number",
+          "bits": "7ff8000000000001"
+        }
+      ]
+    },
+    "parseInt-radix-08": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "11"
+        },
+        {
+          "kind": "number",
+          "bits": "41f0000000200000"
+        }
+      ]
+    },
+    "parseInt-radix-09": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "0x"
+        },
+        {
+          "kind": "number",
+          "bits": "0000000000000000"
+        }
+      ]
+    },
+    "parseInt-radix-10": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "-000"
+        },
+        {
+          "kind": "number",
+          "bits": "4024000000000000"
+        }
+      ]
+    },
+    "parseInt-radix-11": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "zzzzzzzzzzzzzzzzzzzzzzzz"
+        },
+        {
+          "kind": "number",
+          "bits": "4042000000000000"
+        }
+      ]
+    },
+    "parseInt-radix-12": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "20000000000001"
+        },
+        {
+          "kind": "number",
+          "bits": "4030000000000000"
+        }
+      ]
+    },
+    "parseInt-radix-object": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "object-string",
+          "text": "12"
+        },
+        {
+          "kind": "object-number",
+          "bits": "4020000000000000"
+        }
+      ]
+    },
+    "parseInt-radix-throw": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "object-string",
+          "text": "12"
+        },
+        {
+          "kind": "throw"
+        }
+      ]
+    },
+    "parseInt-symbol": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "symbol"
+        }
+      ]
+    },
+    "parseInt-text-00": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string"
+        }
+      ]
+    },
+    "parseInt-text-01": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "  \t﻿-0xyz"
+        }
+      ]
+    },
+    "parseInt-text-02": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "+12.34e+2tail"
+        }
+      ]
+    },
+    "parseInt-text-03": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": ".5more"
+        }
+      ]
+    },
+    "parseInt-text-04": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "1e+"
+        }
+      ]
+    },
+    "parseInt-text-05": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "-Infinitytail"
+        }
+      ]
+    },
+    "parseInt-text-06": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "Infinityx"
+        }
+      ]
+    },
+    "parseInt-text-07": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "0x10"
+        }
+      ]
+    },
+    "parseInt-text-08": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "0b11"
+        }
+      ]
+    },
+    "parseInt-text-09": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "08"
+        }
+      ]
+    },
+    "parseInt-text-10": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "1_2"
+        }
+      ]
+    },
+    "parseInt-text-11": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "NaN"
+        }
+      ]
+    },
+    "parseInt-text-12": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "  +.x"
+        }
+      ]
+    },
+    "parseInt-text-13": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": ".e1"
+        }
+      ]
+    },
+    "parseInt-text-14": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "-1e309"
+        }
+      ]
+    },
+    "parseInt-text-15": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "1e-9999"
+        }
+      ]
+    },
+    "parseInt-text-16": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "900719925474099267"
+        }
+      ]
+    },
+    "parseInt-text-17": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "1234567890123456789012345678901234567890"
+        }
+      ]
+    },
+    "parseInt-text-18": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "12"
+        }
+      ]
+    },
+    "parseInt-text-19": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "\u202812.5"
+        }
+      ]
+    },
+    "parseInt-text-20": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "string",
+          "text": "1.2.3"
+        }
+      ]
+    },
+    "parseInt-throw": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "throw"
+        }
+      ]
+    },
+    "parseInt-undefined": {
+      "method": "parseInt",
+      "args": [
+        {
+          "kind": "undefined"
+        }
+      ]
+    }
+  },
+  "limitation": "Original parseFloat/parseInt/isFinite/isNaN through original native apply handler; synthetic inputs with exact non-NaN binary64 results and observable conversions/throws. Whole alternate runtime profiles retained; no SDK/header equivalence inferred.",
+  "original_runtimes": [
+    "Node",
+    "goja",
+    "Frida QJS (non-strict Function context)"
+  ],
+  "reference_sha256": "2273a255ca6d48407b53a138b76380e9b0ac9ceeeb4208570194dce5fea6d2f0",
+  "runtime_comparison": "Profiles are separate original observations. No equivalence across runtimes is asserted; Go compares every field with the explicit Node baseline.",
+  "runtime_profiles": {
+    "frida.json": [
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-00",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-01",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-02",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-03",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-04",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-05",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-06",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-07",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-08",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-09",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-10",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "error:TypeError",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-11",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:number"
+        ],
+        "mode": "isFinite-12",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "number:53",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:number"
+        ],
+        "mode": "isFinite-13",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-00",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-01",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-02",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-03",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-04",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-05",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-06",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-07",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-08",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-09",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-10",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "error:TypeError",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-11",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:number"
+        ],
+        "mode": "isNaN-12",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "number:53",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:number"
+        ],
+        "mode": "isNaN-13",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-boolean",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-empty",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-null",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:string"
+        ],
+        "mode": "parseFloat-object",
+        "opcode": 167,
+        "result": {
+          "bits": "4029000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "error:TypeError",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-symbol",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-00",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-01",
+        "opcode": 167,
+        "result": {
+          "bits": "8000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-02",
+        "opcode": 167,
+        "result": {
+          "bits": "4093480000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-03",
+        "opcode": 167,
+        "result": {
+          "bits": "3fe0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-04",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-05",
+        "opcode": 167,
+        "result": {
+          "bits": "fff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-06",
+        "opcode": 167,
+        "result": {
+          "bits": "7ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-07",
+        "opcode": 167,
+        "result": {
+          "bits": "0000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-08",
+        "opcode": 167,
+        "result": {
+          "bits": "0000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-09",
+        "opcode": 167,
+        "result": {
+          "bits": "4020000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-10",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-11",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-12",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-13",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-14",
+        "opcode": 167,
+        "result": {
+          "bits": "fff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-15",
+        "opcode": 167,
+        "result": {
+          "bits": "0000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-16",
+        "opcode": 167,
+        "result": {
+          "bits": "43a9000000000001",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-17",
+        "opcode": 167,
+        "result": {
+          "bits": "480d064903ae06e0",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-18",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-19",
+        "opcode": 167,
+        "result": {
+          "bits": "4029000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-20",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff3333333333333",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "number:53",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:string"
+        ],
+        "mode": "parseFloat-throw",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-undefined",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-boolean",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-empty",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-null",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:string"
+        ],
+        "mode": "parseInt-object",
+        "opcode": 167,
+        "result": {
+          "bits": "4028000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-00",
+        "opcode": 167,
+        "result": {
+          "bits": "406fe00000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-01",
+        "opcode": 167,
+        "result": {
+          "bits": "c02e000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-02",
+        "opcode": 167,
+        "result": {
+          "bits": "0000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-03",
+        "opcode": 167,
+        "result": {
+          "bits": "4014000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-04",
+        "opcode": 167,
+        "result": {
+          "bits": "4041800000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-05",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-06",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-07",
+        "opcode": 167,
+        "result": {
+          "bits": "4024000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-08",
+        "opcode": 167,
+        "result": {
+          "bits": "4008000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-09",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-10",
+        "opcode": 167,
+        "result": {
+          "bits": "8000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-11",
+        "opcode": 167,
+        "result": {
+          "bits": "47b0e425c56daffb",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-12",
+        "opcode": 167,
+        "result": {
+          "bits": "4340000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:string",
+          "convert:1:number"
+        ],
+        "mode": "parseInt-radix-object",
+        "opcode": 167,
+        "result": {
+          "bits": "4024000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "number:53",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:string",
+          "convert:1:number"
+        ],
+        "mode": "parseInt-radix-throw",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "error:TypeError",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-symbol",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-00",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-01",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-02",
+        "opcode": 167,
+        "result": {
+          "bits": "4028000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-03",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-04",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-05",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-06",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-07",
+        "opcode": 167,
+        "result": {
+          "bits": "4030000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-08",
+        "opcode": 167,
+        "result": {
+          "bits": "0000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-09",
+        "opcode": 167,
+        "result": {
+          "bits": "4020000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-10",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-11",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-12",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-13",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-14",
+        "opcode": 167,
+        "result": {
+          "bits": "bff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-15",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-16",
+        "opcode": 167,
+        "result": {
+          "bits": "43a9000000000001",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-17",
+        "opcode": 167,
+        "result": {
+          "bits": "480d064903ae06e0",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-18",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-19",
+        "opcode": 167,
+        "result": {
+          "bits": "4028000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-20",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "number:53",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:string"
+        ],
+        "mode": "parseInt-throw",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-undefined",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      }
+    ],
+    "goja.json": [
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-00",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-01",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-02",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-03",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-04",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-05",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-06",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-07",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-08",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-09",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-10",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "error:TypeError",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-11",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:number"
+        ],
+        "mode": "isFinite-12",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "number:53",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:number"
+        ],
+        "mode": "isFinite-13",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-00",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-01",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-02",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-03",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-04",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-05",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-06",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-07",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-08",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-09",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-10",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "error:TypeError",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-11",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:number"
+        ],
+        "mode": "isNaN-12",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "number:53",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:number"
+        ],
+        "mode": "isNaN-13",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-boolean",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-empty",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-null",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:string"
+        ],
+        "mode": "parseFloat-object",
+        "opcode": 167,
+        "result": {
+          "bits": "4029000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "error:TypeError",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-symbol",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-00",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-01",
+        "opcode": 167,
+        "result": {
+          "bits": "8000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-02",
+        "opcode": 167,
+        "result": {
+          "bits": "4093480000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-03",
+        "opcode": 167,
+        "result": {
+          "bits": "3fe0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-04",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-05",
+        "opcode": 167,
+        "result": {
+          "bits": "fff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-06",
+        "opcode": 167,
+        "result": {
+          "bits": "7ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-07",
+        "opcode": 167,
+        "result": {
+          "bits": "0000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-08",
+        "opcode": 167,
+        "result": {
+          "bits": "0000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-09",
+        "opcode": 167,
+        "result": {
+          "bits": "4020000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-10",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-11",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-12",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-13",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-14",
+        "opcode": 167,
+        "result": {
+          "bits": "fff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-15",
+        "opcode": 167,
+        "result": {
+          "bits": "0000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-16",
+        "opcode": 167,
+        "result": {
+          "bits": "43a9000000000001",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-17",
+        "opcode": 167,
+        "result": {
+          "bits": "480d064903ae06e0",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-18",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-19",
+        "opcode": 167,
+        "result": {
+          "bits": "4029000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-20",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff3333333333333",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "number:53",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:string"
+        ],
+        "mode": "parseFloat-throw",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-undefined",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-boolean",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-empty",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-null",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:string"
+        ],
+        "mode": "parseInt-object",
+        "opcode": 167,
+        "result": {
+          "bits": "4028000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-00",
+        "opcode": 167,
+        "result": {
+          "bits": "406fe00000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-01",
+        "opcode": 167,
+        "result": {
+          "bits": "c02e000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-02",
+        "opcode": 167,
+        "result": {
+          "bits": "0000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-03",
+        "opcode": 167,
+        "result": {
+          "bits": "4014000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-04",
+        "opcode": 167,
+        "result": {
+          "bits": "4041800000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-05",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-06",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-07",
+        "opcode": 167,
+        "result": {
+          "bits": "4024000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-08",
+        "opcode": 167,
+        "result": {
+          "bits": "4008000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-09",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-10",
+        "opcode": 167,
+        "result": {
+          "bits": "0000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-11",
+        "opcode": 167,
+        "result": {
+          "bits": "47b0e425c56daffc",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-12",
+        "opcode": 167,
+        "result": {
+          "bits": "4340000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:string",
+          "convert:1:number"
+        ],
+        "mode": "parseInt-radix-object",
+        "opcode": 167,
+        "result": {
+          "bits": "4024000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "number:53",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:string",
+          "convert:1:number"
+        ],
+        "mode": "parseInt-radix-throw",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "error:TypeError",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-symbol",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-00",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-01",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-02",
+        "opcode": 167,
+        "result": {
+          "bits": "4028000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-03",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-04",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-05",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-06",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-07",
+        "opcode": 167,
+        "result": {
+          "bits": "4030000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-08",
+        "opcode": 167,
+        "result": {
+          "bits": "0000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-09",
+        "opcode": 167,
+        "result": {
+          "bits": "4020000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-10",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-11",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-12",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-13",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-14",
+        "opcode": 167,
+        "result": {
+          "bits": "bff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-15",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-16",
+        "opcode": 167,
+        "result": {
+          "bits": "43a9000000000001",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-17",
+        "opcode": 167,
+        "result": {
+          "bits": "480d064903ae06e1",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-18",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-19",
+        "opcode": 167,
+        "result": {
+          "bits": "4028000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-20",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "number:53",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:string"
+        ],
+        "mode": "parseInt-throw",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-undefined",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      }
+    ],
+    "node.json": [
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-00",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-01",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-02",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-03",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-04",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-05",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-06",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-07",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-08",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-09",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-10",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "error:TypeError",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isFinite-11",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:number"
+        ],
+        "mode": "isFinite-12",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "number:53",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:number"
+        ],
+        "mode": "isFinite-13",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-00",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-01",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-02",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-03",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-04",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-05",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-06",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-07",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-08",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-09",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-10",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "error:TypeError",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "isNaN-11",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:number"
+        ],
+        "mode": "isNaN-12",
+        "opcode": 167,
+        "result": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "number:53",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:number"
+        ],
+        "mode": "isNaN-13",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-boolean",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-empty",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-null",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:string"
+        ],
+        "mode": "parseFloat-object",
+        "opcode": 167,
+        "result": {
+          "bits": "4029000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "error:TypeError",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-symbol",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-00",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-01",
+        "opcode": 167,
+        "result": {
+          "bits": "8000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-02",
+        "opcode": 167,
+        "result": {
+          "bits": "4093480000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-03",
+        "opcode": 167,
+        "result": {
+          "bits": "3fe0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-04",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-05",
+        "opcode": 167,
+        "result": {
+          "bits": "fff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-06",
+        "opcode": 167,
+        "result": {
+          "bits": "7ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-07",
+        "opcode": 167,
+        "result": {
+          "bits": "0000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-08",
+        "opcode": 167,
+        "result": {
+          "bits": "0000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-09",
+        "opcode": 167,
+        "result": {
+          "bits": "4020000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-10",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-11",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-12",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-13",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-14",
+        "opcode": 167,
+        "result": {
+          "bits": "fff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-15",
+        "opcode": 167,
+        "result": {
+          "bits": "0000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-16",
+        "opcode": 167,
+        "result": {
+          "bits": "43a9000000000001",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-17",
+        "opcode": 167,
+        "result": {
+          "bits": "480d064903ae06e0",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-18",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-19",
+        "opcode": 167,
+        "result": {
+          "bits": "4029000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-text-20",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff3333333333333",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "number:53",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:string"
+        ],
+        "mode": "parseFloat-throw",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseFloat-undefined",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-boolean",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-empty",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-null",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:string"
+        ],
+        "mode": "parseInt-object",
+        "opcode": 167,
+        "result": {
+          "bits": "4028000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-00",
+        "opcode": 167,
+        "result": {
+          "bits": "406fe00000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-01",
+        "opcode": 167,
+        "result": {
+          "bits": "c02e000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-02",
+        "opcode": 167,
+        "result": {
+          "bits": "0000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-03",
+        "opcode": 167,
+        "result": {
+          "bits": "4014000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-04",
+        "opcode": 167,
+        "result": {
+          "bits": "4041800000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-05",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-06",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-07",
+        "opcode": 167,
+        "result": {
+          "bits": "4024000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-08",
+        "opcode": 167,
+        "result": {
+          "bits": "4008000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-09",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-10",
+        "opcode": 167,
+        "result": {
+          "bits": "8000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-11",
+        "opcode": 167,
+        "result": {
+          "bits": "47b0e425c56daffb",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-radix-12",
+        "opcode": 167,
+        "result": {
+          "bits": "4340000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:string",
+          "convert:1:number"
+        ],
+        "mode": "parseInt-radix-object",
+        "opcode": 167,
+        "result": {
+          "bits": "4024000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "number:53",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:string",
+          "convert:1:number"
+        ],
+        "mode": "parseInt-radix-throw",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "error:TypeError",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-symbol",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-00",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-01",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-02",
+        "opcode": 167,
+        "result": {
+          "bits": "4028000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-03",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-04",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-05",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-06",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-07",
+        "opcode": 167,
+        "result": {
+          "bits": "4030000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-08",
+        "opcode": 167,
+        "result": {
+          "bits": "0000000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-09",
+        "opcode": 167,
+        "result": {
+          "bits": "4020000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-10",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-11",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-12",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-13",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-14",
+        "opcode": 167,
+        "result": {
+          "bits": "bff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-15",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-16",
+        "opcode": 167,
+        "result": {
+          "bits": "43a9000000000001",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-17",
+        "opcode": 167,
+        "result": {
+          "bits": "480d064903ae06e0",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-18",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-19",
+        "opcode": 167,
+        "result": {
+          "bits": "4028000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-text-20",
+        "opcode": 167,
+        "result": {
+          "bits": "3ff0000000000000",
+          "kind": "number"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "number:53",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "convert:0:string"
+        ],
+        "mode": "parseInt-throw",
+        "opcode": 167,
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "consumed": 3,
+        "error": "",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "mode": "parseInt-undefined",
+        "opcode": 167,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        }
+      }
+    ]
+  },
+  "runtime_sha256": {
+    "frida.json": "3e5a29ed3e8abf3852e8bc5b8181feeff5cd9833a2bb41ba83cb7a7f2d4bacfc",
+    "goja.json": "6488725ab1bec62a54ebcfcd15e97695c030855f54ddc1966c2f125a0747e12b",
+    "node.json": "ba3e31eee6903c91082b3dfbcb591bfd85626683c071f6cc640b6d10c78b3192"
+  },
+  "script_sha256": "028136fdd873e8e64609dfa0482f48948f64648265afa745d1386d267b9054bd",
+  "source_sha256": "9fd92d127eed8bbef45722d431f6d50306b5300ba0c4fefd75cde4f9bae9e88f"
+}

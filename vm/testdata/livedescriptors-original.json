@@ -1,0 +1,2026 @@
+{
+  "expected_results_runtime": "node.json",
+  "handlers": [
+    {
+      "cases": [
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "has:enumerable",
+            "get:enumerable",
+            "has:configurable",
+            "get:configurable",
+            "has:value",
+            "get:value",
+            "has:writable",
+            "get:writable",
+            "has:get",
+            "has:set",
+            "read:value",
+            "read:value",
+            "store:number:23"
+          ],
+          "mode": "data",
+          "opcode": 134,
+          "outputs": [
+            "number:23"
+          ],
+          "property": {
+            "configurable": false,
+            "enumerable": false,
+            "value": "number:23",
+            "writable": true
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "has:enumerable",
+            "get:enumerable",
+            "has:configurable",
+            "has:value",
+            "has:writable",
+            "has:get",
+            "has:set",
+            "read:value",
+            "read:value",
+            "store:number:7"
+          ],
+          "mode": "generic",
+          "opcode": 134,
+          "outputs": [
+            "number:7"
+          ],
+          "property": {
+            "configurable": true,
+            "enumerable": false,
+            "value": "number:7",
+            "writable": true
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "has:enumerable",
+            "has:configurable",
+            "has:value",
+            "has:writable",
+            "has:get",
+            "get:get",
+            "has:set",
+            "read:value",
+            "read:value",
+            "target-get:true",
+            "store:number:31"
+          ],
+          "mode": "data-to-accessor",
+          "opcode": 134,
+          "outputs": [
+            "number:31"
+          ],
+          "property": {
+            "configurable": true,
+            "enumerable": true,
+            "getter": true,
+            "setter": false
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "has:enumerable",
+            "has:configurable",
+            "has:value",
+            "get:value",
+            "has:writable",
+            "has:get",
+            "has:set",
+            "read:value",
+            "read:value",
+            "store:number:23"
+          ],
+          "mode": "accessor-to-data",
+          "opcode": 134,
+          "outputs": [
+            "number:23"
+          ],
+          "property": {
+            "configurable": true,
+            "enumerable": true,
+            "value": "number:23",
+            "writable": false
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "has:enumerable",
+            "get:enumerable",
+            "has:configurable",
+            "has:value",
+            "has:writable",
+            "has:get",
+            "has:set",
+            "read:value",
+            "read:value",
+            "target-get:true",
+            "store:number:31"
+          ],
+          "mode": "generic-accessor",
+          "opcode": 134,
+          "outputs": [
+            "number:31"
+          ],
+          "property": {
+            "configurable": true,
+            "enumerable": false,
+            "getter": true,
+            "setter": true
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 0,
+          "error": "error:TypeError",
+          "events": [
+            "has:enumerable",
+            "has:configurable",
+            "has:value",
+            "get:value",
+            "has:writable",
+            "has:get",
+            "get:get",
+            "has:set"
+          ],
+          "mode": "mixed",
+          "opcode": 134,
+          "outputs": [],
+          "property": {
+            "configurable": true,
+            "enumerable": true,
+            "value": "number:7",
+            "writable": true
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 0,
+          "error": "error:TypeError",
+          "events": [
+            "has:enumerable",
+            "has:configurable",
+            "has:value",
+            "has:writable",
+            "has:get",
+            "get:get"
+          ],
+          "mode": "invalid-getter",
+          "opcode": 134,
+          "outputs": [],
+          "property": {
+            "configurable": true,
+            "enumerable": true,
+            "value": "number:7",
+            "writable": true
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 0,
+          "error": "error:TypeError",
+          "events": [
+            "has:enumerable",
+            "has:configurable",
+            "has:value",
+            "has:writable",
+            "has:get",
+            "has:set",
+            "get:set"
+          ],
+          "mode": "invalid-setter",
+          "opcode": 134,
+          "outputs": [],
+          "property": {
+            "configurable": true,
+            "enumerable": true,
+            "value": "number:7",
+            "writable": true
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "has:enumerable",
+            "has:configurable",
+            "has:value",
+            "has:writable",
+            "has:get",
+            "get:get",
+            "has:set",
+            "read:value",
+            "read:value",
+            "store:undefined"
+          ],
+          "mode": "undefined-getter",
+          "opcode": 134,
+          "outputs": [
+            "undefined"
+          ],
+          "property": {
+            "configurable": true,
+            "enumerable": true,
+            "getter": false,
+            "setter": false
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "has:enumerable",
+            "has:configurable",
+            "has:value",
+            "get:value",
+            "has:writable",
+            "get:writable",
+            "has:get",
+            "has:set",
+            "read:value",
+            "read:value",
+            "store:number:23"
+          ],
+          "mode": "inherited",
+          "opcode": 134,
+          "outputs": [
+            "number:23"
+          ],
+          "property": {
+            "configurable": true,
+            "enumerable": true,
+            "value": "number:23",
+            "writable": true
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "has:enumerable",
+            "has:configurable",
+            "has:value",
+            "get:value",
+            "descriptor-value:true",
+            "has:writable",
+            "has:get",
+            "has:set",
+            "read:value",
+            "read:value",
+            "store:number:23"
+          ],
+          "mode": "value-getter",
+          "opcode": 134,
+          "outputs": [
+            "number:23"
+          ],
+          "property": {
+            "configurable": true,
+            "enumerable": true,
+            "value": "number:23",
+            "writable": true
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 0,
+          "error": "number:53",
+          "events": [
+            "has:enumerable",
+            "has:configurable",
+            "has:value",
+            "get:value",
+            "descriptor-value:true"
+          ],
+          "mode": "value-throws",
+          "opcode": 134,
+          "outputs": [],
+          "property": {
+            "configurable": true,
+            "enumerable": true,
+            "value": "number:7",
+            "writable": true
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "has:enumerable",
+            "get:enumerable",
+            "has:configurable",
+            "has:value",
+            "has:writable",
+            "has:get",
+            "has:set",
+            "read:value",
+            "read:value",
+            "store:number:7"
+          ],
+          "mode": "boolean-object",
+          "opcode": 134,
+          "outputs": [
+            "number:7"
+          ],
+          "property": {
+            "configurable": true,
+            "enumerable": true,
+            "value": "number:7",
+            "writable": true
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 0,
+          "error": "error:TypeError",
+          "events": [
+            "has:enumerable",
+            "has:configurable",
+            "has:value",
+            "get:value",
+            "has:writable",
+            "has:get",
+            "has:set"
+          ],
+          "mode": "readonly-failure",
+          "opcode": 134,
+          "outputs": [],
+          "property": {
+            "configurable": false,
+            "enumerable": true,
+            "value": "number:7",
+            "writable": false
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "has:enumerable",
+            "get:enumerable",
+            "has:configurable",
+            "get:configurable",
+            "has:value",
+            "get:value",
+            "has:writable",
+            "get:writable",
+            "has:get",
+            "has:set",
+            "read:value",
+            "read:value",
+            "store:number:23"
+          ],
+          "mode": "extra-ignored",
+          "opcode": 134,
+          "outputs": [
+            "number:23"
+          ],
+          "property": {
+            "configurable": false,
+            "enumerable": false,
+            "value": "number:23",
+            "writable": true
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 0,
+          "error": "number:53",
+          "events": [
+            "has:enumerable"
+          ],
+          "mode": "has-throws",
+          "opcode": 134,
+          "outputs": [],
+          "property": {
+            "configurable": true,
+            "enumerable": true,
+            "value": "number:7",
+            "writable": true
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 0,
+          "error": "error:TypeError",
+          "events": [],
+          "mode": "attributes-primitive",
+          "opcode": 134,
+          "outputs": [],
+          "property": {
+            "configurable": true,
+            "enumerable": true,
+            "value": "number:7",
+            "writable": true
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 0,
+          "error": "error:TypeError",
+          "events": [],
+          "mode": "attributes-undefined",
+          "opcode": 134,
+          "outputs": [],
+          "property": {
+            "configurable": true,
+            "enumerable": true,
+            "value": "number:7",
+            "writable": true
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "key:string",
+            "has:enumerable",
+            "get:enumerable",
+            "has:configurable",
+            "get:configurable",
+            "has:value",
+            "get:value",
+            "has:writable",
+            "get:writable",
+            "has:get",
+            "has:set",
+            "read:value",
+            "read:value",
+            "store:number:23"
+          ],
+          "mode": "key-object",
+          "opcode": 134,
+          "outputs": [
+            "number:23"
+          ],
+          "property": {
+            "configurable": false,
+            "enumerable": false,
+            "value": "number:23",
+            "writable": true
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 0,
+          "error": "number:53",
+          "events": [
+            "key:string"
+          ],
+          "mode": "key-throws",
+          "opcode": 134,
+          "outputs": [],
+          "property": {
+            "configurable": true,
+            "enumerable": true,
+            "value": "number:7",
+            "writable": true
+          },
+          "returned": "undefined"
+        },
+        {
+          "consumed": 0,
+          "error": "error:TypeError",
+          "events": [],
+          "mode": "target-primitive",
+          "opcode": 134,
+          "outputs": [],
+          "property": {
+            "configurable": true,
+            "enumerable": true,
+            "value": "number:7",
+            "writable": true
+          },
+          "returned": "undefined"
+        }
+      ],
+      "opcode": 134,
+      "source": "function(n,e,a,v,i,o){a(n,e(n)[e(n)])}"
+    }
+  ],
+  "limitation": "Original getter handler after native Object.defineProperty with observable descriptor has/get boundaries. Node baseline only; goja/QJS descriptor schedules and errors differ and are retained as separate profiles. Controlled descriptor Proxy does not establish a full Proxy host or complete realm/application execution.",
+  "original_runtimes": [
+    "Node",
+    "goja",
+    "Frida QJS (non-strict Function context)"
+  ],
+  "reference_sha256": "2273a255ca6d48407b53a138b76380e9b0ac9ceeeb4208570194dce5fea6d2f0",
+  "runtime_comparison": "Profiles are separate original observations. No equivalence across runtimes is asserted; Go compares every field with the explicit Node baseline.",
+  "runtime_profiles": {
+    "frida.json": [
+      {
+        "opcode": 134,
+        "mode": "data",
+        "events": [
+          "has:configurable",
+          "get:configurable",
+          "has:writable",
+          "get:writable",
+          "has:enumerable",
+          "get:enumerable",
+          "has:value",
+          "get:value",
+          "has:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "store:number:23"
+        ],
+        "outputs": [
+          "number:23"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": false,
+          "configurable": false,
+          "value": "number:23",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "generic",
+        "events": [
+          "has:configurable",
+          "has:writable",
+          "has:enumerable",
+          "get:enumerable",
+          "has:value",
+          "has:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "store:number:7"
+        ],
+        "outputs": [
+          "number:7"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": false,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "data-to-accessor",
+        "events": [
+          "has:configurable",
+          "has:writable",
+          "has:enumerable",
+          "has:value",
+          "has:get",
+          "get:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "target-get:true",
+          "store:number:31"
+        ],
+        "outputs": [
+          "number:31"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "getter": true,
+          "setter": false
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "accessor-to-data",
+        "events": [
+          "has:configurable",
+          "has:writable",
+          "has:enumerable",
+          "has:value",
+          "get:value",
+          "has:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "store:number:23"
+        ],
+        "outputs": [
+          "number:23"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:23",
+          "writable": false
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "generic-accessor",
+        "events": [
+          "has:configurable",
+          "has:writable",
+          "has:enumerable",
+          "get:enumerable",
+          "has:value",
+          "has:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "target-get:true",
+          "store:number:31"
+        ],
+        "outputs": [
+          "number:31"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": false,
+          "configurable": true,
+          "getter": true,
+          "setter": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "mixed",
+        "events": [
+          "has:configurable",
+          "has:writable",
+          "has:enumerable",
+          "has:value",
+          "get:value",
+          "has:get",
+          "get:get",
+          "has:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "invalid-getter",
+        "events": [
+          "has:configurable",
+          "has:writable",
+          "has:enumerable",
+          "has:value",
+          "has:get",
+          "get:get"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "invalid-setter",
+        "events": [
+          "has:configurable",
+          "has:writable",
+          "has:enumerable",
+          "has:value",
+          "has:get",
+          "has:set",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "undefined-getter",
+        "events": [
+          "has:configurable",
+          "has:writable",
+          "has:enumerable",
+          "has:value",
+          "has:get",
+          "get:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "store:undefined"
+        ],
+        "outputs": [
+          "undefined"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "getter": false,
+          "setter": false
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "inherited",
+        "events": [
+          "has:configurable",
+          "has:writable",
+          "get:writable",
+          "has:enumerable",
+          "has:value",
+          "get:value",
+          "has:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "store:number:23"
+        ],
+        "outputs": [
+          "number:23"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:23",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "value-getter",
+        "events": [
+          "has:configurable",
+          "has:writable",
+          "has:enumerable",
+          "has:value",
+          "get:value",
+          "descriptor-value:true",
+          "has:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "store:number:23"
+        ],
+        "outputs": [
+          "number:23"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:23",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "value-throws",
+        "events": [
+          "has:configurable",
+          "has:writable",
+          "has:enumerable",
+          "has:value",
+          "get:value",
+          "descriptor-value:true"
+        ],
+        "outputs": [],
+        "error": "number:53",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "boolean-object",
+        "events": [
+          "has:configurable",
+          "has:writable",
+          "has:enumerable",
+          "get:enumerable",
+          "has:value",
+          "has:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "store:number:7"
+        ],
+        "outputs": [
+          "number:7"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "readonly-failure",
+        "events": [
+          "has:configurable",
+          "has:writable",
+          "has:enumerable",
+          "has:value",
+          "get:value",
+          "has:get",
+          "has:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": false,
+          "value": "number:7",
+          "writable": false
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "extra-ignored",
+        "events": [
+          "has:configurable",
+          "get:configurable",
+          "has:writable",
+          "get:writable",
+          "has:enumerable",
+          "get:enumerable",
+          "has:value",
+          "get:value",
+          "has:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "store:number:23"
+        ],
+        "outputs": [
+          "number:23"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": false,
+          "configurable": false,
+          "value": "number:23",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "has-throws",
+        "events": [
+          "has:configurable",
+          "get:configurable",
+          "has:writable",
+          "get:writable",
+          "has:enumerable",
+          "get:enumerable",
+          "has:value",
+          "get:value",
+          "has:get",
+          "get:get",
+          "has:set",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "attributes-primitive",
+        "events": [],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "attributes-undefined",
+        "events": [],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "key-object",
+        "events": [
+          "key:string",
+          "has:configurable",
+          "get:configurable",
+          "has:writable",
+          "get:writable",
+          "has:enumerable",
+          "get:enumerable",
+          "has:value",
+          "get:value",
+          "has:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "store:number:23"
+        ],
+        "outputs": [
+          "number:23"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": false,
+          "configurable": false,
+          "value": "number:23",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "key-throws",
+        "events": [
+          "key:string"
+        ],
+        "outputs": [],
+        "error": "number:53",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "target-primitive",
+        "events": [],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      }
+    ],
+    "goja.json": [
+      {
+        "opcode": 134,
+        "mode": "data",
+        "events": [
+          "get:value",
+          "get:writable",
+          "get:enumerable",
+          "get:configurable",
+          "get:get",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "generic",
+        "events": [
+          "get:value",
+          "get:writable",
+          "get:enumerable",
+          "get:configurable",
+          "get:get",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "data-to-accessor",
+        "events": [
+          "get:value",
+          "get:writable",
+          "get:enumerable",
+          "get:configurable",
+          "get:get",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "accessor-to-data",
+        "events": [
+          "get:value",
+          "get:writable",
+          "get:enumerable",
+          "get:configurable",
+          "get:get",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "getter": true,
+          "setter": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "generic-accessor",
+        "events": [
+          "get:value",
+          "get:writable",
+          "get:enumerable",
+          "get:configurable",
+          "get:get",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "getter": true,
+          "setter": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "mixed",
+        "events": [
+          "get:value",
+          "get:writable",
+          "get:enumerable",
+          "get:configurable",
+          "get:get",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "invalid-getter",
+        "events": [
+          "get:value",
+          "get:writable",
+          "get:enumerable",
+          "get:configurable",
+          "get:get",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "invalid-setter",
+        "events": [
+          "get:value",
+          "get:writable",
+          "get:enumerable",
+          "get:configurable",
+          "get:get",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "undefined-getter",
+        "events": [
+          "get:value",
+          "get:writable",
+          "get:enumerable",
+          "get:configurable",
+          "get:get",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "inherited",
+        "events": [
+          "get:value",
+          "get:writable",
+          "get:enumerable",
+          "get:configurable",
+          "get:get",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "value-getter",
+        "events": [
+          "get:value",
+          "descriptor-value:true",
+          "get:writable",
+          "get:enumerable",
+          "get:configurable",
+          "get:get",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "value-throws",
+        "events": [
+          "get:value",
+          "descriptor-value:true"
+        ],
+        "outputs": [],
+        "error": "number:53",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "boolean-object",
+        "events": [
+          "get:value",
+          "get:writable",
+          "get:enumerable",
+          "get:configurable",
+          "get:get",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "readonly-failure",
+        "events": [
+          "get:value",
+          "get:writable",
+          "get:enumerable",
+          "get:configurable",
+          "get:get",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": false,
+          "value": "number:7",
+          "writable": false
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "extra-ignored",
+        "events": [
+          "get:value",
+          "get:writable",
+          "get:enumerable",
+          "get:configurable",
+          "get:get",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "has-throws",
+        "events": [
+          "get:value",
+          "get:writable",
+          "get:enumerable",
+          "get:configurable",
+          "get:get",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "attributes-primitive",
+        "events": [],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "attributes-undefined",
+        "events": [],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "key-object",
+        "events": [
+          "get:value",
+          "get:writable",
+          "get:enumerable",
+          "get:configurable",
+          "get:get",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "key-throws",
+        "events": [
+          "get:value",
+          "get:writable",
+          "get:enumerable",
+          "get:configurable",
+          "get:get",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "target-primitive",
+        "events": [],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      }
+    ],
+    "node.json": [
+      {
+        "opcode": 134,
+        "mode": "data",
+        "events": [
+          "has:enumerable",
+          "get:enumerable",
+          "has:configurable",
+          "get:configurable",
+          "has:value",
+          "get:value",
+          "has:writable",
+          "get:writable",
+          "has:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "store:number:23"
+        ],
+        "outputs": [
+          "number:23"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": false,
+          "configurable": false,
+          "value": "number:23",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "generic",
+        "events": [
+          "has:enumerable",
+          "get:enumerable",
+          "has:configurable",
+          "has:value",
+          "has:writable",
+          "has:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "store:number:7"
+        ],
+        "outputs": [
+          "number:7"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": false,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "data-to-accessor",
+        "events": [
+          "has:enumerable",
+          "has:configurable",
+          "has:value",
+          "has:writable",
+          "has:get",
+          "get:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "target-get:true",
+          "store:number:31"
+        ],
+        "outputs": [
+          "number:31"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "getter": true,
+          "setter": false
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "accessor-to-data",
+        "events": [
+          "has:enumerable",
+          "has:configurable",
+          "has:value",
+          "get:value",
+          "has:writable",
+          "has:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "store:number:23"
+        ],
+        "outputs": [
+          "number:23"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:23",
+          "writable": false
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "generic-accessor",
+        "events": [
+          "has:enumerable",
+          "get:enumerable",
+          "has:configurable",
+          "has:value",
+          "has:writable",
+          "has:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "target-get:true",
+          "store:number:31"
+        ],
+        "outputs": [
+          "number:31"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": false,
+          "configurable": true,
+          "getter": true,
+          "setter": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "mixed",
+        "events": [
+          "has:enumerable",
+          "has:configurable",
+          "has:value",
+          "get:value",
+          "has:writable",
+          "has:get",
+          "get:get",
+          "has:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "invalid-getter",
+        "events": [
+          "has:enumerable",
+          "has:configurable",
+          "has:value",
+          "has:writable",
+          "has:get",
+          "get:get"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "invalid-setter",
+        "events": [
+          "has:enumerable",
+          "has:configurable",
+          "has:value",
+          "has:writable",
+          "has:get",
+          "has:set",
+          "get:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "undefined-getter",
+        "events": [
+          "has:enumerable",
+          "has:configurable",
+          "has:value",
+          "has:writable",
+          "has:get",
+          "get:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "store:undefined"
+        ],
+        "outputs": [
+          "undefined"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "getter": false,
+          "setter": false
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "inherited",
+        "events": [
+          "has:enumerable",
+          "has:configurable",
+          "has:value",
+          "get:value",
+          "has:writable",
+          "get:writable",
+          "has:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "store:number:23"
+        ],
+        "outputs": [
+          "number:23"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:23",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "value-getter",
+        "events": [
+          "has:enumerable",
+          "has:configurable",
+          "has:value",
+          "get:value",
+          "descriptor-value:true",
+          "has:writable",
+          "has:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "store:number:23"
+        ],
+        "outputs": [
+          "number:23"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:23",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "value-throws",
+        "events": [
+          "has:enumerable",
+          "has:configurable",
+          "has:value",
+          "get:value",
+          "descriptor-value:true"
+        ],
+        "outputs": [],
+        "error": "number:53",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "boolean-object",
+        "events": [
+          "has:enumerable",
+          "get:enumerable",
+          "has:configurable",
+          "has:value",
+          "has:writable",
+          "has:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "store:number:7"
+        ],
+        "outputs": [
+          "number:7"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "readonly-failure",
+        "events": [
+          "has:enumerable",
+          "has:configurable",
+          "has:value",
+          "get:value",
+          "has:writable",
+          "has:get",
+          "has:set"
+        ],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": false,
+          "value": "number:7",
+          "writable": false
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "extra-ignored",
+        "events": [
+          "has:enumerable",
+          "get:enumerable",
+          "has:configurable",
+          "get:configurable",
+          "has:value",
+          "get:value",
+          "has:writable",
+          "get:writable",
+          "has:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "store:number:23"
+        ],
+        "outputs": [
+          "number:23"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": false,
+          "configurable": false,
+          "value": "number:23",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "has-throws",
+        "events": [
+          "has:enumerable"
+        ],
+        "outputs": [],
+        "error": "number:53",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "attributes-primitive",
+        "events": [],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "attributes-undefined",
+        "events": [],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "key-object",
+        "events": [
+          "key:string",
+          "has:enumerable",
+          "get:enumerable",
+          "has:configurable",
+          "get:configurable",
+          "has:value",
+          "get:value",
+          "has:writable",
+          "get:writable",
+          "has:get",
+          "has:set",
+          "read:value",
+          "read:value",
+          "store:number:23"
+        ],
+        "outputs": [
+          "number:23"
+        ],
+        "error": "",
+        "returned": "undefined",
+        "consumed": 2,
+        "property": {
+          "enumerable": false,
+          "configurable": false,
+          "value": "number:23",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "key-throws",
+        "events": [
+          "key:string"
+        ],
+        "outputs": [],
+        "error": "number:53",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "target-primitive",
+        "events": [],
+        "outputs": [],
+        "error": "error:TypeError",
+        "returned": "undefined",
+        "consumed": 0,
+        "property": {
+          "enumerable": true,
+          "configurable": true,
+          "value": "number:7",
+          "writable": true
+        }
+      }
+    ]
+  },
+  "runtime_sha256": {
+    "frida.json": "394efd4db6c8f151eba3a8309925b2d682ff19268f40359d1ad22ca0f6875d69",
+    "goja.json": "6cea9baaa31e087811ca257addc62778b702da47f0d3ce0c3f05e1b25df5a6b9",
+    "node.json": "b805f8994fabd92a4a3cbb438383418ccba50e3384e3778dfc42fc7609e4dd1f"
+  },
+  "script_sha256": "e5a2f7664c3d0ec642076dfa0eae86b20c2f653b806a2a38cc5f634fc87f7572",
+  "source_sha256": "9fd92d127eed8bbef45722d431f6d50306b5300ba0c4fefd75cde4f9bae9e88f"
+}

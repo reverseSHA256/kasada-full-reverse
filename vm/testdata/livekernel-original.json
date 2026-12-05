@@ -1,0 +1,5868 @@
+{
+  "baseline_script_sha256": "b742b814cecd65c56d4aa5b76f739263c875ddf51bbb75b2dbf85aaddd784949",
+  "comparison": "All Node/goja/QJS fields agree. Independent untouched baseline and instrumented terminal states agree; all traced fields agree across runtimes.",
+  "helper_sha256": {
+    "B": "03dea234c558ae66961b64903bca7146a558186dca20e2a66a7254e35ffc0b0f",
+    "D": "ee514659c18c1be577c5ad45e29ae1605ae1a9a17b6d66944d5044d7402afd47",
+    "G": "b95f86059ee04680d7bc4bece5c503484a6383d3c0047a4cf8bf388ced6a2c56",
+    "P.W": "efcd28e2736ca0e35324734a8efb7b09723f70036ec5cdb1e7c25f622e14bb49",
+    "U": "2a6ec29e320eb805e9d0b563c69f240ee501a8b89446269c293fd0c343ed56cb",
+    "X": "0ade35f144ab76869bfd9144f1fee95506e9beb422a834d7d8acb9381d6ef949",
+    "f": "08df42b61b1e91efbfa7a527355e50b7daa9821c917cc6f6bb43264e88e06050",
+    "h": "17b7383e9a1bdeb2c16755d68a91af8875409f6baf57a1eb908d94aba3b9854a",
+    "j": "bbd2af6ee7dc83bf141e0691e39e2403af04d37cd619049f468811c7e73ed613",
+    "m": "16f9a295b66fcfa879596d3efcff78d5c91406dfd7f674deb2d01ddcfb278c64",
+    "p": "95415bc96a215022f2e0fe0996ef8caabf05f451e4058674f63b80fbfacd2b6b"
+  },
+  "inputs": [
+    {
+      "name": "primitive",
+      "words": [
+        125,
+        123,
+        15,
+        128,
+        123,
+        19,
+        160,
+        0,
+        128,
+        160,
+        64,
+        125,
+        0
+      ],
+      "table": [],
+      "native_throw": false
+    },
+    {
+      "name": "unicode",
+      "words": [
+        125,
+        123,
+        14,
+        2,
+        0,
+        128,
+        0,
+        128,
+        14,
+        1,
+        2,
+        64,
+        125,
+        0
+      ],
+      "table": [
+        55357,
+        56832,
+        65
+      ],
+      "native_throw": false
+    },
+    {
+      "name": "scope",
+      "words": [
+        125,
+        128,
+        11,
+        117,
+        11,
+        63,
+        161,
+        11,
+        64,
+        125,
+        0
+      ],
+      "table": [],
+      "native_throw": false
+    },
+    {
+      "name": "conditional",
+      "words": [
+        125,
+        113,
+        3,
+        19,
+        123,
+        15,
+        64,
+        140,
+        25,
+        123,
+        19,
+        64,
+        125,
+        0
+      ],
+      "table": [],
+      "native_throw": false
+    },
+    {
+      "name": "fast-call",
+      "words": [
+        125,
+        82,
+        41,
+        14,
+        5,
+        0,
+        3,
+        128,
+        185,
+        3,
+        160,
+        121,
+        160,
+        1,
+        23,
+        167,
+        20,
+        128,
+        160,
+        125,
+        0,
+        128,
+        3,
+        192,
+        39,
+        192,
+        0
+      ],
+      "table": [
+        110,
+        97,
+        109,
+        101,
+        100
+      ],
+      "native_throw": false
+    },
+    {
+      "name": "native-call",
+      "words": [
+        125,
+        82,
+        27,
+        14,
+        5,
+        0,
+        3,
+        128,
+        64,
+        128,
+        15,
+        64,
+        125,
+        0,
+        128,
+        3,
+        192,
+        39,
+        192,
+        0
+      ],
+      "table": [
+        110,
+        97,
+        109,
+        101,
+        100
+      ],
+      "native_throw": false
+    },
+    {
+      "name": "vm-catch",
+      "words": [
+        125,
+        187,
+        13,
+        66,
+        107,
+        125,
+        168,
+        64,
+        94,
+        125,
+        0
+      ],
+      "table": [],
+      "native_throw": false
+    },
+    {
+      "name": "native-catch",
+      "words": [
+        125,
+        187,
+        15,
+        186,
+        128,
+        64,
+        125,
+        168,
+        64,
+        94,
+        125,
+        0
+      ],
+      "table": [],
+      "native_throw": true
+    },
+    {
+      "name": "throw-crosses-native-closure",
+      "words": [
+        125,
+        187,
+        31,
+        82,
+        39,
+        14,
+        5,
+        0,
+        3,
+        128,
+        64,
+        128,
+        15,
+        64,
+        125,
+        168,
+        64,
+        94,
+        125,
+        66,
+        107,
+        0
+      ],
+      "table": [
+        110,
+        97,
+        109,
+        101,
+        100
+      ],
+      "native_throw": false
+    },
+    {
+      "name": "return-finally",
+      "words": [
+        125,
+        82,
+        33,
+        14,
+        5,
+        0,
+        3,
+        128,
+        185,
+        1,
+        160,
+        167,
+        20,
+        128,
+        160,
+        125,
+        14,
+        41,
+        39,
+        15,
+        123,
+        19,
+        160,
+        14,
+        1,
+        86,
+        11,
+        0
+      ],
+      "table": [
+        110,
+        97,
+        109,
+        101,
+        100
+      ],
+      "native_throw": false
+    },
+    {
+      "name": "throw-skips-finally",
+      "words": [
+        125,
+        187,
+        37,
+        82,
+        43,
+        14,
+        5,
+        0,
+        3,
+        128,
+        185,
+        1,
+        160,
+        167,
+        20,
+        128,
+        160,
+        125,
+        168,
+        64,
+        125,
+        14,
+        51,
+        66,
+        107,
+        123,
+        199,
+        64,
+        77,
+        0
+      ],
+      "table": [
+        110,
+        97,
+        109,
+        101,
+        100
+      ],
+      "native_throw": false
+    },
+    {
+      "name": "mutable-dispatch",
+      "words": [
+        125,
+        13,
+        128,
+        134,
+        128,
+        26,
+        2146435072,
+        0,
+        160,
+        121,
+        160,
+        247,
+        1,
+        123,
+        5,
+        7,
+        64,
+        125,
+        0
+      ],
+      "table": [],
+      "native_throw": false
+    },
+    {
+      "name": "invalid-call-caught",
+      "words": [
+        125,
+        187,
+        13,
+        140,
+        1999,
+        125,
+        168,
+        128,
+        134,
+        128,
+        14,
+        4,
+        0,
+        64,
+        125,
+        0
+      ],
+      "table": [
+        110,
+        97,
+        109,
+        101
+      ],
+      "native_throw": false
+    },
+    {
+      "name": "lookup-error-escapes",
+      "words": [
+        125,
+        187,
+        11,
+        189,
+        125,
+        168,
+        128,
+        134,
+        128,
+        14,
+        4,
+        0,
+        64,
+        125,
+        0
+      ],
+      "table": [
+        110,
+        97,
+        109,
+        101
+      ],
+      "native_throw": false
+    }
+  ],
+  "limitation": "Synthetic programs execute the original live VM loop/helpers and encrypted dispatcher. Baseline is unchanged; traced loop/reader wrappers are derived instrumentation. Not original application input, browser behavior or header production.",
+  "reference_sha256": "2273a255ca6d48407b53a138b76380e9b0ac9ceeeb4208570194dce5fea6d2f0",
+  "results": [
+    {
+      "name": "primitive",
+      "baseline": {
+        "name": "primitive",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4028000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4030000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "number",
+              "bits": "401c000000000000"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "number",
+              "bits": "4022000000000000"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4028000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4030000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "number",
+              "bits": "401c000000000000"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "number",
+              "bits": "4022000000000000"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "traced": {
+        "name": "primitive",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4028000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4030000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "number",
+              "bits": "401c000000000000"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "number",
+              "bits": "4022000000000000"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4028000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4030000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "number",
+              "bits": "401c000000000000"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "number",
+              "bits": "4022000000000000"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "steps": [
+        {
+          "sequence": 0,
+          "pc": {
+            "kind": "number",
+            "bits": "3ff0000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405ec00000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){a(n,e(n))}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4000000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4008000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "401c000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4008000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4010000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "401c000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4010000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 1,
+          "pc": {
+            "kind": "number",
+            "bits": "4010000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405ec00000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){a(n,e(n))}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4018000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4018000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "401c000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "401c000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 2,
+          "pc": {
+            "kind": "number",
+            "bits": "401c000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "0000000000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){a(n,e(n)+e(n))}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "401c000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4024000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4024000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4026000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4030000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4026000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 3,
+          "pc": {
+            "kind": "number",
+            "bits": "4026000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405f400000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){return null}",
+          "reads": [],
+          "halt": true,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4028000000000000"
+          },
+          "frame_after": 1
+        }
+      ],
+      "equivalent": true
+    },
+    {
+      "name": "unicode",
+      "baseline": {
+        "name": "unicode",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "402a000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "string",
+              "units": [
+                55357,
+                56832,
+                65
+              ]
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "string",
+              "units": [
+                55357,
+                56832
+              ]
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "402a000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "string",
+              "units": [
+                55357,
+                56832,
+                65
+              ]
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "string",
+              "units": [
+                55357,
+                56832
+              ]
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "traced": {
+        "name": "unicode",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "402a000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "string",
+              "units": [
+                55357,
+                56832,
+                65
+              ]
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "string",
+              "units": [
+                55357,
+                56832
+              ]
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "402a000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "string",
+              "units": [
+                55357,
+                56832,
+                65
+              ]
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "string",
+              "units": [
+                55357,
+                56832
+              ]
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "steps": [
+        {
+          "sequence": 0,
+          "pc": {
+            "kind": "number",
+            "bits": "3ff0000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405ec00000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){a(n,e(n))}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4000000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "value": {
+                "kind": "string",
+                "units": [
+                  55357,
+                  56832
+                ]
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4018000000000000"
+              },
+              "value": {
+                "kind": "string",
+                "units": [
+                  55357,
+                  56832
+                ]
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4018000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 1,
+          "pc": {
+            "kind": "number",
+            "bits": "4018000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "0000000000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){a(n,e(n)+e(n))}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "401c000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "value": {
+                "kind": "string",
+                "units": [
+                  55357,
+                  56832
+                ]
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4026000000000000"
+              },
+              "value": {
+                "kind": "string",
+                "units": [
+                  65
+                ]
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4026000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4028000000000000"
+              },
+              "value": {
+                "kind": "string",
+                "units": [
+                  55357,
+                  56832,
+                  65
+                ]
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4028000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 2,
+          "pc": {
+            "kind": "number",
+            "bits": "4028000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405f400000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){return null}",
+          "reads": [],
+          "halt": true,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "402a000000000000"
+          },
+          "frame_after": 1
+        }
+      ],
+      "equivalent": true
+    },
+    {
+      "name": "scope",
+      "baseline": {
+        "name": "scope",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4024000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "403f000000000000"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4024000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "403f000000000000"
+            }
+          }
+        ],
+        "slots": [
+          {
+            "key": "5",
+            "value": {
+              "kind": "number",
+              "bits": "403f000000000000"
+            }
+          }
+        ],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "traced": {
+        "name": "scope",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4024000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "403f000000000000"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4024000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "403f000000000000"
+            }
+          }
+        ],
+        "slots": [
+          {
+            "key": "5",
+            "value": {
+              "kind": "number",
+              "bits": "403f000000000000"
+            }
+          }
+        ],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "steps": [
+        {
+          "sequence": 0,
+          "pc": {
+            "kind": "number",
+            "bits": "3ff0000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4060000000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){var i=e(n),o=v(n);o.v[i]=void 0}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4000000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4008000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4008000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 1,
+          "pc": {
+            "kind": "number",
+            "bits": "4008000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405d400000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){for(var i=e(n),o=e(n),r=v(n);r;r=r.O)if(i in r.v){r.v[i]=o;return}throw 'ball'}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4010000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4018000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "403f000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4018000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 2,
+          "pc": {
+            "kind": "number",
+            "bits": "4018000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4064200000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){for(var i=e(n),o=v(n);o;o=o.O)if(i in o.v){a(n,o.v[i]);return}throw 'ball'}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "401c000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "403f000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4022000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 3,
+          "pc": {
+            "kind": "number",
+            "bits": "4022000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405f400000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){return null}",
+          "reads": [],
+          "halt": true,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4024000000000000"
+          },
+          "frame_after": 1
+        }
+      ],
+      "equivalent": true
+    },
+    {
+      "name": "conditional",
+      "baseline": {
+        "name": "conditional",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "402a000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4022000000000000"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "402a000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4022000000000000"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "traced": {
+        "name": "conditional",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "402a000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4022000000000000"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "402a000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4022000000000000"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "steps": [
+        {
+          "sequence": 0,
+          "pc": {
+            "kind": "number",
+            "bits": "3ff0000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405c400000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){e(n)?n.R[0]=e(n):e(n)}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4000000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4008000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "3ff0000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4008000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4010000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4022000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 1,
+          "pc": {
+            "kind": "number",
+            "bits": "4022000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405ec00000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){a(n,e(n))}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4024000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4026000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4026000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4028000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4028000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 2,
+          "pc": {
+            "kind": "number",
+            "bits": "4028000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405f400000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){return null}",
+          "reads": [],
+          "halt": true,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "402a000000000000"
+          },
+          "frame_after": 1
+        }
+      ],
+      "equivalent": true
+    },
+    {
+      "name": "fast-call",
+      "baseline": {
+        "name": "fast-call",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4034000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4028000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "array"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4034000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4028000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "array"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "traced": {
+        "name": "fast-call",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4034000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4028000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "array"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4034000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4028000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "array"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "steps": [
+        {
+          "sequence": 0,
+          "pc": {
+            "kind": "number",
+            "bits": "3ff0000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4054800000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){var r,l=e(n),u=e(n),_=e(n),h=v(n),t=o[2],b=o[3],d=o[4],p=function(){var f=t();f.R[3]=arguments;for(var s=0;s\u003carguments.length;s++)f.R[s+4]=arguments[s];return f.R[1]={_:this,R:[0],v:[],O:h,T:p,I:h==null?void 0:h.I},f.R[0]=l,b(f),f.R[2]};try{Object.defineProperty(p,\"length\",{value:_}),Object.defineProperty(p,\"name\",{value:u})}catch(w){}p[d]={X:l,O:h,u:p,I:(h==null?void 0:h.I)!==void 0?new Map(Array.from((r=n.s)!==null\u0026\u0026r!==void 0?r:[],function(w){return w.reverse()})).get(h==null?void 0:h.I):void 0},a(n,p)}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4000000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4008000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4034000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4008000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4018000000000000"
+              },
+              "value": {
+                "kind": "string",
+                "units": [
+                  110,
+                  97,
+                  109,
+                  101,
+                  100
+                ]
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4018000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "401c000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "3ff0000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "401c000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "value": {
+                "kind": "function"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4020000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 1,
+          "pc": {
+            "kind": "number",
+            "bits": "4020000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4067200000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){a(n,new Array(e(n)))}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4024000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "3ff0000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4024000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4026000000000000"
+              },
+              "value": {
+                "kind": "array"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4026000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 2,
+          "pc": {
+            "kind": "number",
+            "bits": "4026000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405e400000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){e(n)[e(n)]=e(n)}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4028000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "402a000000000000"
+              },
+              "value": {
+                "kind": "array"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "402a000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "402c000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "0000000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "402c000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "402e000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4026000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "402e000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 3,
+          "pc": {
+            "kind": "number",
+            "bits": "402e000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4064e00000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){var r=e(n),l=e(n),u=e(n),_=o[4];if(l[_]\u0026\u0026l[_].u===l){var h;n.R=[l[_].X,{_:r,T:l,R:n.R,v:[],O:l[_].O,I:(h=n.s)===null||h===void 0?void 0:h.get(l[_].I)},void 0,function(){return arguments}.apply(void 0,u)];for(var t=0;t\u003cu.length;t++)n.R.push(u[t])}else n.R[2]=l.apply(r,u)}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4030000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4031000000000000"
+              },
+              "value": {
+                "kind": "null"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4031000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4032000000000000"
+              },
+              "value": {
+                "kind": "function"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4032000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4033000000000000"
+              },
+              "value": {
+                "kind": "array"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4034000000000000"
+          },
+          "frame_after": 2
+        },
+        {
+          "sequence": 4,
+          "pc": {
+            "kind": "number",
+            "bits": "4034000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "0000000000000000"
+          },
+          "frame": 2,
+          "source": "function(n,e,a,v,i,o){a(n,e(n)+e(n))}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4035000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4036000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4026000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4036000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4037000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "3ff0000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4037000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4038000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4028000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4038000000000000"
+          },
+          "frame_after": 2
+        },
+        {
+          "sequence": 5,
+          "pc": {
+            "kind": "number",
+            "bits": "4038000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4043800000000000"
+          },
+          "frame": 2,
+          "source": "function(n,e,a,v,i,o){var r=o[0],l=e(n);r(n,l)}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4039000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "403a000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4028000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4033000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 6,
+          "pc": {
+            "kind": "number",
+            "bits": "4033000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405f400000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){return null}",
+          "reads": [],
+          "halt": true,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4034000000000000"
+          },
+          "frame_after": 1
+        }
+      ],
+      "equivalent": true
+    },
+    {
+      "name": "native-call",
+      "baseline": {
+        "name": "native-call",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "402a000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4020000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "402a000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4020000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "traced": {
+        "name": "native-call",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "402a000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4020000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "402a000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4020000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "steps": [
+        {
+          "sequence": 0,
+          "pc": {
+            "kind": "number",
+            "bits": "3ff0000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4054800000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){var r,l=e(n),u=e(n),_=e(n),h=v(n),t=o[2],b=o[3],d=o[4],p=function(){var f=t();f.R[3]=arguments;for(var s=0;s\u003carguments.length;s++)f.R[s+4]=arguments[s];return f.R[1]={_:this,R:[0],v:[],O:h,T:p,I:h==null?void 0:h.I},f.R[0]=l,b(f),f.R[2]};try{Object.defineProperty(p,\"length\",{value:_}),Object.defineProperty(p,\"name\",{value:u})}catch(w){}p[d]={X:l,O:h,u:p,I:(h==null?void 0:h.I)!==void 0?new Map(Array.from((r=n.s)!==null\u0026\u0026r!==void 0?r:[],function(w){return w.reverse()})).get(h==null?void 0:h.I):void 0},a(n,p)}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4000000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4008000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "402a000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4008000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4018000000000000"
+              },
+              "value": {
+                "kind": "string",
+                "units": [
+                  110,
+                  97,
+                  109,
+                  101,
+                  100
+                ]
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4018000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "401c000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "3ff0000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "401c000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "value": {
+                "kind": "function"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4020000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 1,
+          "pc": {
+            "kind": "number",
+            "bits": "4020000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4050000000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){var v=e(n),i=e(n);a(n,v(i))}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4024000000000000"
+              },
+              "value": {
+                "kind": "function"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4024000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4026000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "401c000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4026000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4028000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4028000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 2,
+          "pc": {
+            "kind": "number",
+            "bits": "402a000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "0000000000000000"
+          },
+          "frame": 2,
+          "source": "function(n,e,a,v,i,o){a(n,e(n)+e(n))}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "402c000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "402e000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "401c000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "402e000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4030000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "3ff0000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4030000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4031000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4031000000000000"
+          },
+          "frame_after": 2
+        },
+        {
+          "sequence": 3,
+          "pc": {
+            "kind": "number",
+            "bits": "4031000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4043800000000000"
+          },
+          "frame": 2,
+          "source": "function(n,e,a,v,i,o){var r=o[0],l=e(n);r(n,l)}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4032000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4033000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "0000000000000000"
+          },
+          "frame_after": 3
+        },
+        {
+          "sequence": 4,
+          "pc": {
+            "kind": "number",
+            "bits": "0000000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405f400000000000"
+          },
+          "frame": 3,
+          "source": "function(n,e,a,v,i,o){return null}",
+          "reads": [],
+          "halt": true,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "3ff0000000000000"
+          },
+          "frame_after": 3
+        },
+        {
+          "sequence": 5,
+          "pc": {
+            "kind": "number",
+            "bits": "4028000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405f400000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){return null}",
+          "reads": [],
+          "halt": true,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "402a000000000000"
+          },
+          "frame_after": 1
+        }
+      ],
+      "equivalent": true
+    },
+    {
+      "name": "vm-catch",
+      "baseline": {
+        "name": "vm-catch",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4024000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "404a800000000000"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4024000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "404a800000000000"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "traced": {
+        "name": "vm-catch",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4024000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "404a800000000000"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4024000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "404a800000000000"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "steps": [
+        {
+          "sequence": 0,
+          "pc": {
+            "kind": "number",
+            "bits": "3ff0000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4067600000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){var a=e(n);n.R[1].S=a}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4000000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4008000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4018000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4008000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 1,
+          "pc": {
+            "kind": "number",
+            "bits": "4008000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4050800000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){var r=o[1],l=e(n);r(n,l)}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4010000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "404a800000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4018000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 2,
+          "pc": {
+            "kind": "number",
+            "bits": "4018000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4065000000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){a(n,n.U\u0026\u0026n.U.$)}",
+          "reads": [
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "401c000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "404a800000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4020000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 3,
+          "pc": {
+            "kind": "number",
+            "bits": "4020000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4057800000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){n.U=void 0}",
+          "reads": [],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4022000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 4,
+          "pc": {
+            "kind": "number",
+            "bits": "4022000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405f400000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){return null}",
+          "reads": [],
+          "halt": true,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4024000000000000"
+          },
+          "frame_after": 1
+        }
+      ],
+      "equivalent": true
+    },
+    {
+      "name": "native-catch",
+      "baseline": {
+        "name": "native-catch",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4026000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "404a800000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4026000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "404a800000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "traced": {
+        "name": "native-catch",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4026000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "404a800000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4026000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "404a800000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "steps": [
+        {
+          "sequence": 0,
+          "pc": {
+            "kind": "number",
+            "bits": "3ff0000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4067600000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){var a=e(n);n.R[1].S=a}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4000000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4008000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "401c000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4008000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 1,
+          "pc": {
+            "kind": "number",
+            "bits": "4008000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4067400000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){var v=e(n);a(n,v())}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4010000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "value": {
+                "kind": "function"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "number:53",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4014000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 2,
+          "pc": {
+            "kind": "number",
+            "bits": "401c000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4065000000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){a(n,n.U\u0026\u0026n.U.$)}",
+          "reads": [
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "404a800000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4022000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 3,
+          "pc": {
+            "kind": "number",
+            "bits": "4022000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4057800000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){n.U=void 0}",
+          "reads": [],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4024000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 4,
+          "pc": {
+            "kind": "number",
+            "bits": "4024000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405f400000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){return null}",
+          "reads": [],
+          "halt": true,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4026000000000000"
+          },
+          "frame_after": 1
+        }
+      ],
+      "equivalent": true
+    },
+    {
+      "name": "throw-crosses-native-closure",
+      "baseline": {
+        "name": "throw-crosses-native-closure",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4033000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "404a800000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4033000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "404a800000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "traced": {
+        "name": "throw-crosses-native-closure",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4033000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "404a800000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4033000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "404a800000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "steps": [
+        {
+          "sequence": 0,
+          "pc": {
+            "kind": "number",
+            "bits": "3ff0000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4067600000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){var a=e(n);n.R[1].S=a}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4000000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4008000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "402e000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4008000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 1,
+          "pc": {
+            "kind": "number",
+            "bits": "4008000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4054800000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){var r,l=e(n),u=e(n),_=e(n),h=v(n),t=o[2],b=o[3],d=o[4],p=function(){var f=t();f.R[3]=arguments;for(var s=0;s\u003carguments.length;s++)f.R[s+4]=arguments[s];return f.R[1]={_:this,R:[0],v:[],O:h,T:p,I:h==null?void 0:h.I},f.R[0]=l,b(f),f.R[2]};try{Object.defineProperty(p,\"length\",{value:_}),Object.defineProperty(p,\"name\",{value:u})}catch(w){}p[d]={X:l,O:h,u:p,I:(h==null?void 0:h.I)!==void 0?new Map(Array.from((r=n.s)!==null\u0026\u0026r!==void 0?r:[],function(w){return w.reverse()})).get(h==null?void 0:h.I):void 0},a(n,p)}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4010000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4033000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "value": {
+                "kind": "string",
+                "units": [
+                  110,
+                  97,
+                  109,
+                  101,
+                  100
+                ]
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "3ff0000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4024000000000000"
+              },
+              "value": {
+                "kind": "function"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4024000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 2,
+          "pc": {
+            "kind": "number",
+            "bits": "4024000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4050000000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){var v=e(n),i=e(n);a(n,v(i))}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4026000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4028000000000000"
+              },
+              "value": {
+                "kind": "function"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4028000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "402a000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "401c000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "number:53",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "402a000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 3,
+          "pc": {
+            "kind": "number",
+            "bits": "4033000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4050800000000000"
+          },
+          "frame": 2,
+          "source": "function(n,e,a,v,i,o){var r=o[1],l=e(n);r(n,l)}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4034000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4035000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "404a800000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "number:53",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "0000000000000000"
+          },
+          "frame_after": 3
+        },
+        {
+          "sequence": 4,
+          "pc": {
+            "kind": "number",
+            "bits": "402e000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4065000000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){a(n,n.U\u0026\u0026n.U.$)}",
+          "reads": [
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4030000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4031000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "404a800000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4031000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 5,
+          "pc": {
+            "kind": "number",
+            "bits": "4031000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4057800000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){n.U=void 0}",
+          "reads": [],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4032000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 6,
+          "pc": {
+            "kind": "number",
+            "bits": "4032000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405f400000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){return null}",
+          "reads": [],
+          "halt": true,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4033000000000000"
+          },
+          "frame_after": 1
+        }
+      ],
+      "equivalent": true
+    },
+    {
+      "name": "return-finally",
+      "baseline": {
+        "name": "return-finally",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4030000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "401c000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "array"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4030000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "401c000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "array"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "traced": {
+        "name": "return-finally",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4030000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "401c000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "array"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4030000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "401c000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "array"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "steps": [
+        {
+          "sequence": 0,
+          "pc": {
+            "kind": "number",
+            "bits": "3ff0000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4054800000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){var r,l=e(n),u=e(n),_=e(n),h=v(n),t=o[2],b=o[3],d=o[4],p=function(){var f=t();f.R[3]=arguments;for(var s=0;s\u003carguments.length;s++)f.R[s+4]=arguments[s];return f.R[1]={_:this,R:[0],v:[],O:h,T:p,I:h==null?void 0:h.I},f.R[0]=l,b(f),f.R[2]};try{Object.defineProperty(p,\"length\",{value:_}),Object.defineProperty(p,\"name\",{value:u})}catch(w){}p[d]={X:l,O:h,u:p,I:(h==null?void 0:h.I)!==void 0?new Map(Array.from((r=n.s)!==null\u0026\u0026r!==void 0?r:[],function(w){return w.reverse()})).get(h==null?void 0:h.I):void 0},a(n,p)}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4000000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4008000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4030000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4008000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4018000000000000"
+              },
+              "value": {
+                "kind": "string",
+                "units": [
+                  110,
+                  97,
+                  109,
+                  101,
+                  100
+                ]
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4018000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "401c000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "3ff0000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "401c000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "value": {
+                "kind": "function"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4020000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 1,
+          "pc": {
+            "kind": "number",
+            "bits": "4020000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4067200000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){a(n,new Array(e(n)))}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4024000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "0000000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4024000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4026000000000000"
+              },
+              "value": {
+                "kind": "array"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4026000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 2,
+          "pc": {
+            "kind": "number",
+            "bits": "4026000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4064e00000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){var r=e(n),l=e(n),u=e(n),_=o[4];if(l[_]\u0026\u0026l[_].u===l){var h;n.R=[l[_].X,{_:r,T:l,R:n.R,v:[],O:l[_].O,I:(h=n.s)===null||h===void 0?void 0:h.get(l[_].I)},void 0,function(){return arguments}.apply(void 0,u)];for(var t=0;t\u003cu.length;t++)n.R.push(u[t])}else n.R[2]=l.apply(r,u)}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4028000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "402a000000000000"
+              },
+              "value": {
+                "kind": "null"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "402a000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "402c000000000000"
+              },
+              "value": {
+                "kind": "function"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "402c000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "402e000000000000"
+              },
+              "value": {
+                "kind": "array"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4030000000000000"
+          },
+          "frame_after": 2
+        },
+        {
+          "sequence": 3,
+          "pc": {
+            "kind": "number",
+            "bits": "4030000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "402c000000000000"
+          },
+          "frame": 2,
+          "source": "function(n,e,a,v,i,o){var a=e(n);n.R[1].y=a}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4031000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4032000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4034000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4032000000000000"
+          },
+          "frame_after": 2
+        },
+        {
+          "sequence": 4,
+          "pc": {
+            "kind": "number",
+            "bits": "4032000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4043800000000000"
+          },
+          "frame": 2,
+          "source": "function(n,e,a,v,i,o){var r=o[0],l=e(n);r(n,l)}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4033000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4034000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "401c000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4034000000000000"
+          },
+          "frame_after": 2
+        },
+        {
+          "sequence": 5,
+          "pc": {
+            "kind": "number",
+            "bits": "4034000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405ec00000000000"
+          },
+          "frame": 2,
+          "source": "function(n,e,a,v,i,o){a(n,e(n))}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4035000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4036000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4036000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4037000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4037000000000000"
+          },
+          "frame_after": 2
+        },
+        {
+          "sequence": 6,
+          "pc": {
+            "kind": "number",
+            "bits": "4037000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "402c000000000000"
+          },
+          "frame": 2,
+          "source": "function(n,e,a,v,i,o){var a=e(n);n.R[1].y=a}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4038000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4039000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "0000000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4039000000000000"
+          },
+          "frame_after": 2
+        },
+        {
+          "sequence": 7,
+          "pc": {
+            "kind": "number",
+            "bits": "4039000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4055800000000000"
+          },
+          "frame": 2,
+          "source": "function(n,e,a,v,i,o){var r=o[0],l=o[1],u=e(n),_=v(n),h=_==null?void 0:_.v[u];_\u0026\u0026(_.v[u]=void 0),n.U?(_\u0026\u0026(_.j=void 0,_.p=void 0),l(n,n.U.$)):(_==null?void 0:_.j)!==void 0?(_.p=_.p-1,_.p===0?(n.R[0]=_.j,_.j=void 0,_.p=void 0):n.R[0]=_.y):_!=null\u0026\u0026_.g?r(n,_.g.$):h\u0026\u0026l(n,h.$)}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "403a000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "403b000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "402e000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 8,
+          "pc": {
+            "kind": "number",
+            "bits": "402e000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405f400000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){return null}",
+          "reads": [],
+          "halt": true,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4030000000000000"
+          },
+          "frame_after": 1
+        }
+      ],
+      "equivalent": true
+    },
+    {
+      "name": "throw-skips-finally",
+      "baseline": {
+        "name": "throw-skips-finally",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4035000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "404a800000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "array"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4035000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "404a800000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "array"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "object"
+        }
+      },
+      "traced": {
+        "name": "throw-skips-finally",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4035000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "404a800000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "array"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4035000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "404a800000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "function"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "array"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "object"
+        }
+      },
+      "steps": [
+        {
+          "sequence": 0,
+          "pc": {
+            "kind": "number",
+            "bits": "3ff0000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4067600000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){var a=e(n);n.R[1].S=a}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4000000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4008000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4032000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4008000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 1,
+          "pc": {
+            "kind": "number",
+            "bits": "4008000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4054800000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){var r,l=e(n),u=e(n),_=e(n),h=v(n),t=o[2],b=o[3],d=o[4],p=function(){var f=t();f.R[3]=arguments;for(var s=0;s\u003carguments.length;s++)f.R[s+4]=arguments[s];return f.R[1]={_:this,R:[0],v:[],O:h,T:p,I:h==null?void 0:h.I},f.R[0]=l,b(f),f.R[2]};try{Object.defineProperty(p,\"length\",{value:_}),Object.defineProperty(p,\"name\",{value:u})}catch(w){}p[d]={X:l,O:h,u:p,I:(h==null?void 0:h.I)!==void 0?new Map(Array.from((r=n.s)!==null\u0026\u0026r!==void 0?r:[],function(w){return w.reverse()})).get(h==null?void 0:h.I):void 0},a(n,p)}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4010000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4035000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "value": {
+                "kind": "string",
+                "units": [
+                  110,
+                  97,
+                  109,
+                  101,
+                  100
+                ]
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "3ff0000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4024000000000000"
+              },
+              "value": {
+                "kind": "function"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4024000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 2,
+          "pc": {
+            "kind": "number",
+            "bits": "4024000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4067200000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){a(n,new Array(e(n)))}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4026000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4028000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "0000000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4028000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "402a000000000000"
+              },
+              "value": {
+                "kind": "array"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "402a000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 3,
+          "pc": {
+            "kind": "number",
+            "bits": "402a000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4064e00000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){var r=e(n),l=e(n),u=e(n),_=o[4];if(l[_]\u0026\u0026l[_].u===l){var h;n.R=[l[_].X,{_:r,T:l,R:n.R,v:[],O:l[_].O,I:(h=n.s)===null||h===void 0?void 0:h.get(l[_].I)},void 0,function(){return arguments}.apply(void 0,u)];for(var t=0;t\u003cu.length;t++)n.R.push(u[t])}else n.R[2]=l.apply(r,u)}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "402c000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "402e000000000000"
+              },
+              "value": {
+                "kind": "null"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "402e000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4030000000000000"
+              },
+              "value": {
+                "kind": "function"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4030000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4031000000000000"
+              },
+              "value": {
+                "kind": "array"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4035000000000000"
+          },
+          "frame_after": 2
+        },
+        {
+          "sequence": 4,
+          "pc": {
+            "kind": "number",
+            "bits": "4035000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "402c000000000000"
+          },
+          "frame": 2,
+          "source": "function(n,e,a,v,i,o){var a=e(n);n.R[1].y=a}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4036000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4037000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4039000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4037000000000000"
+          },
+          "frame_after": 2
+        },
+        {
+          "sequence": 5,
+          "pc": {
+            "kind": "number",
+            "bits": "4037000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4050800000000000"
+          },
+          "frame": 2,
+          "source": "function(n,e,a,v,i,o){var r=o[1],l=e(n);r(n,l)}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4038000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4039000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "404a800000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4032000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 6,
+          "pc": {
+            "kind": "number",
+            "bits": "4032000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4065000000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){a(n,n.U\u0026\u0026n.U.$)}",
+          "reads": [
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4033000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4034000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "404a800000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4034000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 7,
+          "pc": {
+            "kind": "number",
+            "bits": "4034000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405f400000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){return null}",
+          "reads": [],
+          "halt": true,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4035000000000000"
+          },
+          "frame_after": 1
+        }
+      ],
+      "equivalent": true
+    },
+    {
+      "name": "mutable-dispatch",
+      "baseline": {
+        "name": "mutable-dispatch",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4032000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4014000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "dispatch"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "mapping"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4032000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4014000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "dispatch"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "mapping"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "traced": {
+        "name": "mutable-dispatch",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4032000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4014000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "dispatch"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "mapping"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4032000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "number",
+              "bits": "4014000000000000"
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "dispatch"
+            }
+          },
+          {
+            "index": 5,
+            "value": {
+              "kind": "mapping"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "steps": [
+        {
+          "sequence": 0,
+          "pc": {
+            "kind": "number",
+            "bits": "3ff0000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "402a000000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){a(n,i[3])}",
+          "reads": [
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4000000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4008000000000000"
+              },
+              "value": {
+                "kind": "dispatch"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4008000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 1,
+          "pc": {
+            "kind": "number",
+            "bits": "4008000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4060c00000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){a(n,e(n)[e(n)])}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4010000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "value": {
+                "kind": "dispatch"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "7ff0000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "value": {
+                "kind": "mapping"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4022000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 2,
+          "pc": {
+            "kind": "number",
+            "bits": "4022000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405e400000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){e(n)[e(n)]=e(n)}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4024000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4026000000000000"
+              },
+              "value": {
+                "kind": "mapping"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4026000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4028000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "405ec00000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4028000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "402a000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "0000000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "402a000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 3,
+          "pc": {
+            "kind": "number",
+            "bits": "402a000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405ec00000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){a(n,e(n)+e(n))}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "402c000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "402e000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4000000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "402e000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4030000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4008000000000000"
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "4030000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4031000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4031000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 4,
+          "pc": {
+            "kind": "number",
+            "bits": "4031000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405f400000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){return null}",
+          "reads": [],
+          "halt": true,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4032000000000000"
+          },
+          "frame_after": 1
+        }
+      ],
+      "equivalent": true
+    },
+    {
+      "name": "invalid-call-caught",
+      "baseline": {
+        "name": "invalid-call-caught",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "402e000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "string",
+              "units": [
+                84,
+                121,
+                112,
+                101,
+                69,
+                114,
+                114,
+                111,
+                114
+              ]
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "error",
+              "name": "TypeError"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "402e000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "string",
+              "units": [
+                84,
+                121,
+                112,
+                101,
+                69,
+                114,
+                114,
+                111,
+                114
+              ]
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "error",
+              "name": "TypeError"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "object"
+        }
+      },
+      "traced": {
+        "name": "invalid-call-caught",
+        "error": "",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "402e000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "string",
+              "units": [
+                84,
+                121,
+                112,
+                101,
+                69,
+                114,
+                114,
+                111,
+                114
+              ]
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "error",
+              "name": "TypeError"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "402e000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "string",
+              "units": [
+                84,
+                121,
+                112,
+                101,
+                69,
+                114,
+                114,
+                111,
+                114
+              ]
+            }
+          },
+          {
+            "index": 4,
+            "value": {
+              "kind": "error",
+              "name": "TypeError"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "object"
+        }
+      },
+      "steps": [
+        {
+          "sequence": 0,
+          "pc": {
+            "kind": "number",
+            "bits": "3ff0000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4067600000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){var a=e(n);n.R[1].S=a}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4000000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4008000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4018000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4008000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 1,
+          "pc": {
+            "kind": "number",
+            "bits": "4008000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4061800000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){n.R[0]=e(n)}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4010000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "408f380000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "408f380000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 2,
+          "pc": {
+            "kind": "number",
+            "bits": "408f380000000000"
+          },
+          "opcode": {
+            "kind": "undefined"
+          },
+          "frame": 1,
+          "source": "",
+          "reads": [],
+          "halt": false,
+          "error": "error:TypeError",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "408f400000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 3,
+          "pc": {
+            "kind": "number",
+            "bits": "4018000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4065000000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){a(n,n.U\u0026\u0026n.U.$)}",
+          "reads": [
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "401c000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4020000000000000"
+              },
+              "value": {
+                "kind": "error",
+                "name": "TypeError"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4020000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 4,
+          "pc": {
+            "kind": "number",
+            "bits": "4020000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4060c00000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){a(n,e(n)[e(n)])}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4022000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4024000000000000"
+              },
+              "value": {
+                "kind": "error",
+                "name": "TypeError"
+              },
+              "threw": false
+            },
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4024000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "402a000000000000"
+              },
+              "value": {
+                "kind": "string",
+                "units": [
+                  110,
+                  97,
+                  109,
+                  101
+                ]
+              },
+              "threw": false
+            },
+            {
+              "kind": "destination",
+              "pc": {
+                "kind": "number",
+                "bits": "402a000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "402c000000000000"
+              },
+              "value": {
+                "kind": "string",
+                "units": [
+                  84,
+                  121,
+                  112,
+                  101,
+                  69,
+                  114,
+                  114,
+                  111,
+                  114
+                ]
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "402c000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 5,
+          "pc": {
+            "kind": "number",
+            "bits": "402c000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "405f400000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){return null}",
+          "reads": [],
+          "halt": true,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "402e000000000000"
+          },
+          "frame_after": 1
+        }
+      ],
+      "equivalent": true
+    },
+    {
+      "name": "lookup-error-escapes",
+      "baseline": {
+        "name": "lookup-error-escapes",
+        "error": "error:TypeError",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4010000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4010000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "traced": {
+        "name": "lookup-error-escapes",
+        "error": "error:TypeError",
+        "registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4010000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "initial_registers": [
+          {
+            "index": 0,
+            "value": {
+              "kind": "number",
+              "bits": "4010000000000000"
+            }
+          },
+          {
+            "index": 1,
+            "value": {
+              "kind": "object"
+            }
+          },
+          {
+            "index": 2,
+            "value": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "slots": [],
+        "pending": {
+          "kind": "undefined"
+        }
+      },
+      "steps": [
+        {
+          "sequence": 0,
+          "pc": {
+            "kind": "number",
+            "bits": "3ff0000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4067600000000000"
+          },
+          "frame": 1,
+          "source": "function(n,e,a,v,i,o){var a=e(n);n.R[1].S=a}",
+          "reads": [
+            {
+              "kind": "value",
+              "pc": {
+                "kind": "number",
+                "bits": "4000000000000000"
+              },
+              "end": {
+                "kind": "number",
+                "bits": "4008000000000000"
+              },
+              "value": {
+                "kind": "number",
+                "bits": "4014000000000000"
+              },
+              "threw": false
+            }
+          ],
+          "halt": false,
+          "error": "",
+          "lookup_error": "",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4008000000000000"
+          },
+          "frame_after": 1
+        },
+        {
+          "sequence": 1,
+          "pc": {
+            "kind": "number",
+            "bits": "4008000000000000"
+          },
+          "opcode": {
+            "kind": "number",
+            "bits": "4067a00000000000"
+          },
+          "frame": 1,
+          "source": "",
+          "reads": [],
+          "halt": false,
+          "error": "",
+          "lookup_error": "error:TypeError",
+          "next_pc": {
+            "kind": "number",
+            "bits": "4010000000000000"
+          },
+          "frame_after": 1
+        }
+      ],
+      "equivalent": true
+    }
+  ],
+  "runtime_sha256": {
+    "frida-baseline.json": "7d4448291cf2636760eb700c7c32fd42cbb40fdc7c29135b2dbe7b18ffbc2f9f",
+    "frida-traced.json": "bf4fd1cc2175b2331b00cd213191f5d0262cb69d2a4b70aa18aa6eb97c6079cd",
+    "goja-baseline.json": "de7611527bdacee70addf7d36f54b8fd9f3371f07305cb2dacb905304bb7e685",
+    "goja-traced.json": "03fedabc02b46fb8a0496b2fc676c0dae71a2d029567b56a56efd111db0ddfe0",
+    "node-baseline.json": "de7611527bdacee70addf7d36f54b8fd9f3371f07305cb2dacb905304bb7e685",
+    "node-traced.json": "03fedabc02b46fb8a0496b2fc676c0dae71a2d029567b56a56efd111db0ddfe0"
+  },
+  "source_sha256": "9fd92d127eed8bbef45722d431f6d50306b5300ba0c4fefd75cde4f9bae9e88f",
+  "traced_script_sha256": "ee100aeb571bbf1006efc33155559e826d7ff5e36dca15393c85db2cf37633b9"
+}

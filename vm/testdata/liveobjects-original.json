@@ -1,0 +1,2070 @@
+{
+  "handlers": [
+    {
+      "cases": [
+        {
+          "opcode": 27,
+          "mode": "normal",
+          "events": [
+            "read:register",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 27,
+          "mode": "inherited-data",
+          "events": [
+            "read:register",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 27,
+          "mode": "inherited-readonly",
+          "events": [
+            "read:register",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": false
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 27,
+          "mode": "inherited-setter",
+          "events": [
+            "read:register",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 27,
+          "mode": "inherited-getter",
+          "events": [
+            "read:register",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": false
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 27,
+          "mode": "own-accessor",
+          "events": [
+            "read:register",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 27,
+          "mode": "nonextensible",
+          "events": [
+            "read:register",
+            "read:register",
+            "store:boolean:false"
+          ],
+          "outputs": [
+            "boolean:false"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [],
+          "extensible": false,
+          "null_prototype": false
+        },
+        {
+          "opcode": 27,
+          "mode": "own-readonly",
+          "events": [
+            "read:register",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": false
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 27,
+          "mode": "own-locked",
+          "events": [
+            "read:register",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": false,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 27,
+          "mode": "inherited-undefined",
+          "events": [
+            "read:register",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "undefined",
+              "writable": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 27,
+          "mode": "null-prototype",
+          "events": [
+            "read:register",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": true
+        },
+        {
+          "opcode": 27,
+          "mode": "symbol-key",
+          "events": [
+            "read:register",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "symbol:key",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 27,
+          "mode": "getter-throw",
+          "events": [
+            "read:register",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": false
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 27,
+          "mode": "setter-throw",
+          "events": [
+            "read:register",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 27,
+          "mode": "object-key",
+          "events": [
+            "read:register",
+            "read:register",
+            "key:string",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 27,
+          "mode": "key-throws",
+          "events": [
+            "read:register",
+            "read:register",
+            "key:string"
+          ],
+          "outputs": [],
+          "error": "number:53",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        }
+      ],
+      "opcode": 27,
+      "source": "function(n,e,a,v,i,o){var r=o[5];a(n,r(n)in r(n))}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 121,
+          "mode": "normal",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "outputs": [],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 3,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:23",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 121,
+          "mode": "inherited-data",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "outputs": [],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 3,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:23",
+              "writable": true
+            }
+          ],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 121,
+          "mode": "inherited-readonly",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "outputs": [],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 3,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": false
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 121,
+          "mode": "inherited-setter",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "setter:true:number:23"
+          ],
+          "outputs": [],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 3,
+          "own": [
+            {
+              "key": "string:y",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:23",
+              "writable": true
+            }
+          ],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 121,
+          "mode": "inherited-getter",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "outputs": [],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 3,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": false
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 121,
+          "mode": "own-accessor",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "setter:true:number:23"
+          ],
+          "outputs": [],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 3,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": true
+            },
+            {
+              "key": "string:y",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:23",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 121,
+          "mode": "nonextensible",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "outputs": [],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 3,
+          "own": [],
+          "parent": [],
+          "extensible": false,
+          "null_prototype": false
+        },
+        {
+          "opcode": 121,
+          "mode": "own-readonly",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "outputs": [],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 3,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": false
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 121,
+          "mode": "own-locked",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "outputs": [],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 3,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": false,
+              "value": "number:23",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 121,
+          "mode": "inherited-undefined",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "outputs": [],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 3,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:23",
+              "writable": true
+            }
+          ],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "undefined",
+              "writable": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 121,
+          "mode": "null-prototype",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "outputs": [],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 3,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:23",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": true
+        },
+        {
+          "opcode": 121,
+          "mode": "symbol-key",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "outputs": [],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 3,
+          "own": [
+            {
+              "key": "symbol:key",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:23",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 121,
+          "mode": "getter-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "outputs": [],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 3,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": false
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 121,
+          "mode": "setter-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "setter:true:number:23"
+          ],
+          "outputs": [],
+          "error": "number:53",
+          "returned": "undefined",
+          "consumed": 3,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        }
+      ],
+      "opcode": 121,
+      "source": "function(n,e,a,v,i,o){e(n)[e(n)]=e(n)}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 134,
+          "mode": "normal",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:number:7"
+          ],
+          "outputs": [
+            "number:7"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 134,
+          "mode": "inherited-data",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:number:7"
+          ],
+          "outputs": [
+            "number:7"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 134,
+          "mode": "inherited-readonly",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:number:7"
+          ],
+          "outputs": [
+            "number:7"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": false
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 134,
+          "mode": "inherited-setter",
+          "events": [
+            "read:value",
+            "read:value",
+            "getter:true",
+            "store:number:5"
+          ],
+          "outputs": [
+            "number:5"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 134,
+          "mode": "inherited-getter",
+          "events": [
+            "read:value",
+            "read:value",
+            "getter:true",
+            "store:number:5"
+          ],
+          "outputs": [
+            "number:5"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": false
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 134,
+          "mode": "own-accessor",
+          "events": [
+            "read:value",
+            "read:value",
+            "getter:true",
+            "store:number:5"
+          ],
+          "outputs": [
+            "number:5"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 134,
+          "mode": "nonextensible",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:undefined"
+          ],
+          "outputs": [
+            "undefined"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [],
+          "extensible": false,
+          "null_prototype": false
+        },
+        {
+          "opcode": 134,
+          "mode": "own-readonly",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:number:7"
+          ],
+          "outputs": [
+            "number:7"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": false
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 134,
+          "mode": "own-locked",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:number:7"
+          ],
+          "outputs": [
+            "number:7"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": false,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 134,
+          "mode": "inherited-undefined",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:undefined"
+          ],
+          "outputs": [
+            "undefined"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "undefined",
+              "writable": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 134,
+          "mode": "null-prototype",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:number:7"
+          ],
+          "outputs": [
+            "number:7"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": true
+        },
+        {
+          "opcode": 134,
+          "mode": "symbol-key",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:number:7"
+          ],
+          "outputs": [
+            "number:7"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "symbol:key",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 134,
+          "mode": "getter-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "getter:true"
+          ],
+          "outputs": [],
+          "error": "number:53",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": false
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 134,
+          "mode": "setter-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "getter:true",
+            "store:number:5"
+          ],
+          "outputs": [
+            "number:5"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 134,
+          "mode": "object-key",
+          "events": [
+            "read:value",
+            "read:value",
+            "key:string",
+            "store:number:7"
+          ],
+          "outputs": [
+            "number:7"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 134,
+          "mode": "key-throws",
+          "events": [
+            "read:value",
+            "read:value",
+            "key:string"
+          ],
+          "outputs": [],
+          "error": "number:53",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        }
+      ],
+      "opcode": 134,
+      "source": "function(n,e,a,v,i,o){a(n,e(n)[e(n)])}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 151,
+          "mode": "normal",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 151,
+          "mode": "inherited-data",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 151,
+          "mode": "inherited-readonly",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": false
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 151,
+          "mode": "inherited-setter",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 151,
+          "mode": "inherited-getter",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": false
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 151,
+          "mode": "own-accessor",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 151,
+          "mode": "nonextensible",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [],
+          "extensible": false,
+          "null_prototype": false
+        },
+        {
+          "opcode": 151,
+          "mode": "own-readonly",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 151,
+          "mode": "own-locked",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:boolean:false"
+          ],
+          "outputs": [
+            "boolean:false"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": false,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 151,
+          "mode": "inherited-undefined",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "undefined",
+              "writable": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 151,
+          "mode": "null-prototype",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": true
+        },
+        {
+          "opcode": 151,
+          "mode": "symbol-key",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 151,
+          "mode": "getter-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": false
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 151,
+          "mode": "setter-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 151,
+          "mode": "object-key",
+          "events": [
+            "read:value",
+            "read:value",
+            "key:string",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 151,
+          "mode": "key-throws",
+          "events": [
+            "read:value",
+            "read:value",
+            "key:string"
+          ],
+          "outputs": [],
+          "error": "number:53",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        }
+      ],
+      "opcode": 151,
+      "source": "function(n,e,a,v,i,o){var v=e(n),i=e(n);a(n,delete v[i])}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 155,
+          "mode": "normal",
+          "events": [
+            "read:value",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 155,
+          "mode": "inherited-data",
+          "events": [
+            "read:value",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 155,
+          "mode": "inherited-readonly",
+          "events": [
+            "read:value",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": false
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 155,
+          "mode": "inherited-setter",
+          "events": [
+            "read:value",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 155,
+          "mode": "inherited-getter",
+          "events": [
+            "read:value",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": false
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 155,
+          "mode": "own-accessor",
+          "events": [
+            "read:value",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 155,
+          "mode": "nonextensible",
+          "events": [
+            "read:value",
+            "read:register",
+            "store:boolean:false"
+          ],
+          "outputs": [
+            "boolean:false"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [],
+          "extensible": false,
+          "null_prototype": false
+        },
+        {
+          "opcode": 155,
+          "mode": "own-readonly",
+          "events": [
+            "read:value",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": false
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 155,
+          "mode": "own-locked",
+          "events": [
+            "read:value",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": false,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 155,
+          "mode": "inherited-undefined",
+          "events": [
+            "read:value",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "undefined",
+              "writable": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 155,
+          "mode": "null-prototype",
+          "events": [
+            "read:value",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": true
+        },
+        {
+          "opcode": 155,
+          "mode": "symbol-key",
+          "events": [
+            "read:value",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "symbol:key",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 155,
+          "mode": "getter-throw",
+          "events": [
+            "read:value",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": false
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 155,
+          "mode": "setter-throw",
+          "events": [
+            "read:value",
+            "read:register",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [],
+          "parent": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "getter": true,
+              "setter": true
+            }
+          ],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 155,
+          "mode": "object-key",
+          "events": [
+            "read:value",
+            "read:register",
+            "key:string",
+            "store:boolean:true"
+          ],
+          "outputs": [
+            "boolean:true"
+          ],
+          "error": "",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        },
+        {
+          "opcode": 155,
+          "mode": "key-throws",
+          "events": [
+            "read:value",
+            "read:register",
+            "key:string"
+          ],
+          "outputs": [],
+          "error": "number:53",
+          "returned": "undefined",
+          "consumed": 2,
+          "own": [
+            {
+              "key": "string:x",
+              "enumerable": true,
+              "configurable": true,
+              "value": "number:7",
+              "writable": true
+            }
+          ],
+          "parent": [],
+          "extensible": true,
+          "null_prototype": false
+        }
+      ],
+      "opcode": 155,
+      "source": "function(n,e,a,v,i,o){var r=o[5];a(n,e(n)in r(n))}"
+    }
+  ],
+  "limitation": "Original property/membership/delete handlers on ordinary objects, descriptors, prototype accessors, Symbols and coercible keys. Assignment key-coercion edition differences, arrays, Proxies, complete realm builtins and independent application execution remain outside these cases.",
+  "original_runtimes": [
+    "Node",
+    "goja",
+    "Frida QJS (non-strict Function context)"
+  ],
+  "reference_sha256": "2273a255ca6d48407b53a138b76380e9b0ac9ceeeb4208570194dce5fea6d2f0",
+  "runtime_sha256": {
+    "frida.json": "034d2725ea5ea58497033d4fe5cbe1588bfb11e1c2d3849309c12bebf7173161",
+    "goja.json": "da75827774560f8be70a64c370f589f34fe8fe84ff83f238da10abe0ba6b700b",
+    "node.json": "da75827774560f8be70a64c370f589f34fe8fe84ff83f238da10abe0ba6b700b"
+  },
+  "script_sha256": "f6b2d6ee4b40704f2242eeb614057f9f9a07cfda634247bff2ebd29c11c75325",
+  "source_sha256": "9fd92d127eed8bbef45722d431f6d50306b5300ba0c4fefd75cde4f9bae9e88f"
+}

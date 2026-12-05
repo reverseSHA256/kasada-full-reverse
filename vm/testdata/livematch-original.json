@@ -1,0 +1,244 @@
+{
+  "baseline": "node",
+  "engine_differences": [],
+  "goja_sha256": "a7c4940ae28cac64aa62fab7bfb366bb35eab37d06502133e5841fbb251b9eb6",
+  "node_sha256": "a7c4940ae28cac64aa62fab7bfb366bb35eab37d06502133e5841fbb251b9eb6",
+  "results": [
+    {
+      "error": "",
+      "name": "zone-name",
+      "result": {
+        "groups": "undefined",
+        "index": 34,
+        "input": "Mon Oct 19 2026 14:04:01 GMT+0000 (Coordinated Universal Time)",
+        "items": [
+          "(Coordinated Universal Time)",
+          "Coordinated Universal Time"
+        ],
+        "kind": "array",
+        "length": 2
+      }
+    },
+    {
+      "error": "",
+      "name": "simple",
+      "result": {
+        "groups": "undefined",
+        "index": 1,
+        "input": "abc",
+        "items": [
+          "b"
+        ],
+        "kind": "array",
+        "length": 1
+      }
+    },
+    {
+      "error": "",
+      "name": "miss",
+      "result": {
+        "kind": "null"
+      }
+    },
+    {
+      "error": "",
+      "name": "global",
+      "result": {
+        "groups": "undefined",
+        "input": null,
+        "items": [
+          "X",
+          "X"
+        ],
+        "kind": "array",
+        "length": 2
+      }
+    },
+    {
+      "error": "",
+      "name": "global-miss",
+      "result": {
+        "kind": "null"
+      }
+    },
+    {
+      "error": "",
+      "name": "global-empty-pattern",
+      "result": {
+        "groups": "undefined",
+        "input": null,
+        "items": [
+          "",
+          "",
+          ""
+        ],
+        "kind": "array",
+        "length": 3
+      }
+    },
+    {
+      "error": "",
+      "name": "groups",
+      "result": {
+        "groups": "undefined",
+        "index": 0,
+        "input": "2026-10-19",
+        "items": [
+          "2026-10-19",
+          "2026",
+          "10",
+          "19"
+        ],
+        "kind": "array",
+        "length": 4
+      }
+    },
+    {
+      "error": "",
+      "name": "named-groups",
+      "result": {
+        "groups": "object:key,val",
+        "index": 0,
+        "input": "k=v",
+        "items": [
+          "k=v",
+          "k",
+          "v"
+        ],
+        "kind": "array",
+        "length": 3
+      }
+    },
+    {
+      "error": "",
+      "name": "string-arg",
+      "result": {
+        "groups": "undefined",
+        "index": 0,
+        "input": "a.c",
+        "items": [
+          "a"
+        ],
+        "kind": "array",
+        "length": 1
+      }
+    },
+    {
+      "error": "",
+      "name": "no-arg",
+      "result": {
+        "groups": "undefined",
+        "index": 0,
+        "input": "abc",
+        "items": [
+          ""
+        ],
+        "kind": "array",
+        "length": 1
+      }
+    },
+    {
+      "error": "",
+      "name": "null-arg",
+      "result": {
+        "kind": "null"
+      }
+    },
+    {
+      "error": "",
+      "name": "undefined-arg",
+      "result": {
+        "groups": "undefined",
+        "index": 0,
+        "input": "abc",
+        "items": [
+          ""
+        ],
+        "kind": "array",
+        "length": 1
+      }
+    },
+    {
+      "error": "",
+      "name": "lastindex-global",
+      "result": {
+        "kind": "record",
+        "record": {
+          "count": 3,
+          "last": 0
+        }
+      }
+    },
+    {
+      "error": "",
+      "name": "lastindex-nonglobal",
+      "result": {
+        "kind": "object"
+      }
+    },
+    {
+      "error": "",
+      "name": "sticky",
+      "result": {
+        "kind": "object"
+      }
+    },
+    {
+      "error": "error:TypeError",
+      "name": "nullish-receiver",
+      "result": null
+    },
+    {
+      "error": "error:TypeError",
+      "name": "symbol-arg",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "custom-match",
+      "result": {
+        "kind": "string",
+        "text": "custom:abc"
+      }
+    },
+    {
+      "error": "string:match-failure",
+      "name": "custom-match-throws",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "custom-exec",
+      "result": {
+        "kind": "object"
+      }
+    },
+    {
+      "error": "",
+      "name": "number-receiver",
+      "result": {
+        "groups": "undefined",
+        "index": 2,
+        "input": "1234",
+        "items": [
+          "3"
+        ],
+        "kind": "array",
+        "length": 1
+      }
+    },
+    {
+      "error": "error:TypeError",
+      "name": "regexp-proto-match-nonobject",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "length-and-name",
+      "result": {
+        "kind": "string",
+        "text": "1:match:function"
+      }
+    }
+  ]
+}

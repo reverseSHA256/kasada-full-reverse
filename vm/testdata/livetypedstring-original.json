@@ -1,0 +1,175 @@
+{
+  "baseline": "node",
+  "engine_differences": [],
+  "goja_sha256": "c3661206957495b04ed15cbea4d5d19ce0b95c39ac5ff69094f59fea55e16034",
+  "node_sha256": "c3661206957495b04ed15cbea4d5d19ce0b95c39ac5ff69094f59fea55e16034",
+  "results": [
+    {
+      "error": "",
+      "name": "identity",
+      "result": {
+        "kind": "record",
+        "record": {
+          "join_length": 1,
+          "join_name": "join",
+          "join_own": true,
+          "toString_same_as_array": true,
+          "tostring_length": 0,
+          "tostring_name": "toString",
+          "tostring_own": true
+        }
+      }
+    },
+    {
+      "error": "",
+      "name": "string-of-bytes",
+      "result": {
+        "kind": "string",
+        "text": "1,2,3"
+      }
+    },
+    {
+      "error": "",
+      "name": "tostring-bytes",
+      "result": {
+        "kind": "string",
+        "text": "13,20,27"
+      }
+    },
+    {
+      "error": "",
+      "name": "concat-coercion",
+      "result": {
+        "kind": "string",
+        "text": "7,8"
+      }
+    },
+    {
+      "error": "",
+      "name": "template-coercion",
+      "result": {
+        "kind": "string",
+        "text": "9"
+      }
+    },
+    {
+      "error": "",
+      "name": "empty",
+      "result": {
+        "kind": "string",
+        "text": ""
+      }
+    },
+    {
+      "error": "",
+      "name": "single",
+      "result": {
+        "kind": "string",
+        "text": "0"
+      }
+    },
+    {
+      "error": "",
+      "name": "zeros",
+      "result": {
+        "kind": "string",
+        "text": "0,0,0"
+      }
+    },
+    {
+      "error": "",
+      "name": "join-default",
+      "result": {
+        "kind": "string",
+        "text": "1,2,3"
+      }
+    },
+    {
+      "error": "",
+      "name": "join-dash",
+      "result": {
+        "kind": "string",
+        "text": "1-2-3"
+      }
+    },
+    {
+      "error": "",
+      "name": "join-empty",
+      "result": {
+        "kind": "string",
+        "text": "123"
+      }
+    },
+    {
+      "error": "",
+      "name": "join-undefined",
+      "result": {
+        "kind": "string",
+        "text": "1,2,3"
+      }
+    },
+    {
+      "error": "",
+      "name": "join-null",
+      "result": {
+        "kind": "string",
+        "text": "1null2null3"
+      }
+    },
+    {
+      "error": "",
+      "name": "join-number",
+      "result": {
+        "kind": "string",
+        "text": "10203"
+      }
+    },
+    {
+      "error": "",
+      "name": "join-object",
+      "result": {
+        "kind": "string",
+        "text": "1|2|3"
+      }
+    },
+    {
+      "error": "error:TypeError",
+      "name": "join-symbol",
+      "result": null
+    },
+    {
+      "error": "error:TypeError",
+      "name": "join-on-plain-array",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "tostring-on-plain-object",
+      "result": {
+        "kind": "string",
+        "text": "[object Object]"
+      }
+    },
+    {
+      "error": "error:TypeError",
+      "name": "tostring-on-nullish",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "subarray-tostring",
+      "result": {
+        "kind": "string",
+        "text": "2,3"
+      }
+    },
+    {
+      "error": "",
+      "name": "long",
+      "result": {
+        "kind": "string",
+        "text": "1065:13,20,27,34,41,48,55,62,69,76,83,90,97,1"
+      }
+    }
+  ]
+}

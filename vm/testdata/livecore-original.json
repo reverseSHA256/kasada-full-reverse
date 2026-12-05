@@ -1,0 +1,5327 @@
+{
+  "expected_results_runtime": "node.json",
+  "handlers": [
+    {
+      "cases": [
+        {
+          "args": [
+            "number:7",
+            "number:9"
+          ],
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "invoke"
+          ],
+          "mode": "dense",
+          "opcode": 167,
+          "receiver": true,
+          "result": "number:73"
+        },
+        {
+          "args": [],
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "invoke"
+          ],
+          "mode": "null",
+          "opcode": 167,
+          "receiver": true,
+          "result": "number:73"
+        },
+        {
+          "args": [],
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "invoke"
+          ],
+          "mode": "undefined",
+          "opcode": 167,
+          "receiver": true,
+          "result": "number:73"
+        },
+        {
+          "args": [
+            "undefined",
+            "number:9",
+            "undefined"
+          ],
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "invoke"
+          ],
+          "mode": "sparse",
+          "opcode": 167,
+          "receiver": true,
+          "result": "number:73"
+        },
+        {
+          "args": [
+            "number:7",
+            "number:9"
+          ],
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "invoke"
+          ],
+          "mode": "arraylike",
+          "opcode": 167,
+          "receiver": true,
+          "result": "number:73"
+        },
+        {
+          "args": [
+            "number:7",
+            "number:9"
+          ],
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "invoke"
+          ],
+          "mode": "fractional",
+          "opcode": 167,
+          "receiver": true,
+          "result": "number:73"
+        },
+        {
+          "args": [],
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "invoke"
+          ],
+          "mode": "negative",
+          "opcode": 167,
+          "receiver": true,
+          "result": "number:73"
+        },
+        {
+          "args": [],
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "invoke"
+          ],
+          "mode": "nan",
+          "opcode": 167,
+          "receiver": true,
+          "result": "number:73"
+        },
+        {
+          "args": [
+            "number:7",
+            "number:9",
+            "number:11"
+          ],
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "length:valueOf",
+            "invoke"
+          ],
+          "mode": "length-object",
+          "opcode": 167,
+          "receiver": true,
+          "result": "number:73"
+        },
+        {
+          "args": [
+            "number:7"
+          ],
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "length:valueOf",
+            "length:toString",
+            "invoke"
+          ],
+          "mode": "length-fallback",
+          "opcode": 167,
+          "receiver": true,
+          "result": "number:73"
+        },
+        {
+          "args": [],
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "length-symbol",
+          "opcode": 167,
+          "receiver": false,
+          "result": "undefined"
+        },
+        {
+          "args": [],
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "primitive",
+          "opcode": 167,
+          "receiver": false,
+          "result": "undefined"
+        },
+        {
+          "args": [],
+          "consumed": 3,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "length:get"
+          ],
+          "mode": "length-throws",
+          "opcode": 167,
+          "receiver": false,
+          "result": "undefined"
+        },
+        {
+          "args": [],
+          "consumed": 3,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "element:0",
+            "element:1"
+          ],
+          "mode": "element-throws",
+          "opcode": 167,
+          "receiver": false,
+          "result": "undefined"
+        },
+        {
+          "args": [
+            "number:7",
+            "undefined",
+            "number:11"
+          ],
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "length:get",
+            "element:0",
+            "invoke"
+          ],
+          "mode": "mutation",
+          "opcode": 167,
+          "receiver": true,
+          "result": "number:73"
+        },
+        {
+          "args": [
+            "number:7",
+            "number:9"
+          ],
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "invoke"
+          ],
+          "mode": "receiver-null",
+          "opcode": 167,
+          "receiver": true,
+          "result": "number:73"
+        },
+        {
+          "args": [
+            "number:7",
+            "number:9"
+          ],
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "invoke"
+          ],
+          "mode": "receiver-number",
+          "opcode": 167,
+          "receiver": true,
+          "result": "number:73"
+        },
+        {
+          "args": [],
+          "consumed": 3,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "invoke"
+          ],
+          "mode": "callee-throws",
+          "opcode": 167,
+          "receiver": false,
+          "result": "undefined"
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "slice-basic",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0",
+              "1"
+            ],
+            "length": 2,
+            "values": [
+              "number:9",
+              "number:11"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "slice-negative",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0"
+            ],
+            "length": 1,
+            "values": [
+              "number:9"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "slice-fractional",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0",
+              "1"
+            ],
+            "length": 2,
+            "values": [
+              "number:7",
+              "number:9"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "slice-empty",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [],
+            "length": 0,
+            "values": []
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "slice-hole",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0",
+              "2"
+            ],
+            "length": 3,
+            "values": [
+              "number:7",
+              "number:11"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "slice-generic",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0",
+              "2"
+            ],
+            "length": 3,
+            "values": [
+              "number:7",
+              "number:11"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "slice-inherited",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0",
+              "1",
+              "2"
+            ],
+            "length": 3,
+            "values": [
+              "number:7",
+              "number:9",
+              "number:11"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "element:0"
+          ],
+          "mode": "slice-getter",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0",
+              "1",
+              "2"
+            ],
+            "length": 3,
+            "values": [
+              "number:7",
+              "number:9",
+              "number:11"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "element:0"
+          ],
+          "mode": "slice-delete",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0",
+              "2"
+            ],
+            "length": 3,
+            "values": [
+              "number:7",
+              "number:11"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "length:valueOf"
+          ],
+          "mode": "slice-length-object",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0"
+            ],
+            "length": 1,
+            "values": [
+              "number:7"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "start:valueOf"
+          ],
+          "mode": "slice-start-object",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0",
+              "1"
+            ],
+            "length": 2,
+            "values": [
+              "number:9",
+              "number:11"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "species:3"
+          ],
+          "mode": "slice-species",
+          "opcode": 167,
+          "result": {
+            "array": false,
+            "keys": [
+              "0",
+              "1",
+              "2",
+              "length"
+            ],
+            "length": 3,
+            "values": [
+              "number:7",
+              "number:9",
+              "number:11",
+              "number:3"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "slice-constructor-primitive",
+          "opcode": 167,
+          "result": null
+        },
+        {
+          "consumed": 3,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "constructor:get"
+          ],
+          "mode": "slice-constructor-throws",
+          "opcode": 167,
+          "result": null
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "concat-basic",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "length": 6,
+            "values": [
+              "number:7",
+              "number:9",
+              "number:11",
+              "number:13",
+              "number:15",
+              "number:17"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "concat-holes",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0",
+              "2",
+              "4"
+            ],
+            "length": 5,
+            "values": [
+              "number:7",
+              "number:11",
+              "number:15"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "concat-spreadable",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "length": 5,
+            "values": [
+              "number:7",
+              "number:9",
+              "number:11",
+              "number:13"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "length:valueOf"
+          ],
+          "mode": "concat-length-object",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "length": 4,
+            "values": [
+              "number:7",
+              "number:9",
+              "number:11",
+              "number:13"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "spread:get"
+          ],
+          "mode": "concat-spread-throws",
+          "opcode": 167,
+          "result": null
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "element:0"
+          ],
+          "mode": "concat-delete",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "length": 5,
+            "values": [
+              "number:7",
+              "number:9",
+              "number:11",
+              "number:13"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "species:0"
+          ],
+          "mode": "concat-species",
+          "opcode": 167,
+          "result": {
+            "array": false,
+            "keys": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "length"
+            ],
+            "length": 4,
+            "values": [
+              "number:7",
+              "number:9",
+              "number:11",
+              "number:13",
+              "number:4"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "concat-overflow",
+          "opcode": 167,
+          "result": null
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "splice-replace",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0"
+            ],
+            "length": 1,
+            "values": [
+              "number:9"
+            ]
+          },
+          "subject": {
+            "keys": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "length": 4,
+            "values": [
+              "number:7",
+              "number:13",
+              "number:15",
+              "number:11"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "splice-remove",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0",
+              "1"
+            ],
+            "length": 2,
+            "values": [
+              "number:7",
+              "number:9"
+            ]
+          },
+          "subject": {
+            "keys": [
+              "0"
+            ],
+            "length": 1,
+            "values": [
+              "number:11"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "splice-negative",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0"
+            ],
+            "length": 1,
+            "values": [
+              "number:9"
+            ]
+          },
+          "subject": {
+            "keys": [
+              "0",
+              "1"
+            ],
+            "length": 2,
+            "values": [
+              "number:7",
+              "number:11"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "splice-no-args",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [],
+            "length": 0,
+            "values": []
+          },
+          "subject": {
+            "keys": [
+              "0",
+              "1",
+              "2"
+            ],
+            "length": 3,
+            "values": [
+              "number:7",
+              "number:9",
+              "number:11"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "splice-one-arg",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0",
+              "1"
+            ],
+            "length": 2,
+            "values": [
+              "number:9",
+              "number:11"
+            ]
+          },
+          "subject": {
+            "keys": [
+              "0"
+            ],
+            "length": 1,
+            "values": [
+              "number:7"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "splice-insert",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [],
+            "length": 0,
+            "values": []
+          },
+          "subject": {
+            "keys": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "length": 4,
+            "values": [
+              "number:7",
+              "number:13",
+              "number:9",
+              "number:11"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "splice-holes",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0"
+            ],
+            "length": 2,
+            "values": [
+              "number:7"
+            ]
+          },
+          "subject": {
+            "keys": [
+              "0"
+            ],
+            "length": 1,
+            "values": [
+              "number:11"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "splice-generic",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [],
+            "length": 1,
+            "values": []
+          },
+          "subject": {
+            "keys": [
+              "0",
+              "1",
+              "2",
+              "length"
+            ],
+            "length": 3,
+            "values": [
+              "number:7",
+              "number:13",
+              "number:11",
+              "number:3"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "element:0"
+          ],
+          "mode": "splice-delete",
+          "opcode": 167,
+          "result": null,
+          "subject": {
+            "keys": [
+              "0",
+              "2"
+            ],
+            "length": 3,
+            "values": [
+              "accessor",
+              "number:11"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "splice-readonly-length",
+          "opcode": 167,
+          "result": null,
+          "subject": {
+            "keys": [
+              "0",
+              "1"
+            ],
+            "length": 3,
+            "values": [
+              "number:7",
+              "number:11"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "splice-nonconfig",
+          "opcode": 167,
+          "result": null,
+          "subject": {
+            "keys": [
+              "0",
+              "1",
+              "2"
+            ],
+            "length": 3,
+            "values": [
+              "number:7",
+              "number:9",
+              "number:11"
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "count:valueOf"
+          ],
+          "mode": "splice-count-object",
+          "opcode": 167,
+          "result": {
+            "array": true,
+            "keys": [
+              "0"
+            ],
+            "length": 1,
+            "values": [
+              "number:9"
+            ]
+          },
+          "subject": {
+            "keys": [
+              "0",
+              "1"
+            ],
+            "length": 2,
+            "values": [
+              "number:7",
+              "number:11"
+            ]
+          }
+        }
+      ],
+      "opcode": 167,
+      "source": "function(n,e,a,v,i,o){var r=e(n),l=e(n),u=e(n),_=o[4];if(l[_]\u0026\u0026l[_].u===l){var h;n.R=[l[_].X,{_:r,T:l,R:n.R,v:[],O:l[_].O,I:(h=n.s)===null||h===void 0?void 0:h.get(l[_].I)},void 0,function(){return arguments}.apply(void 0,u)];for(var t=0;t\u003cu.length;t++)n.R.push(u[t])}else n.R[2]=l.apply(r,u)}"
+    },
+    {
+      "cases": [
+        {
+          "consumed": 1,
+          "error": "",
+          "events": [
+            "read:value",
+            "store"
+          ],
+          "keys": [],
+          "length": 3,
+          "mode": "three",
+          "opcode": 185,
+          "values": []
+        },
+        {
+          "consumed": 1,
+          "error": "",
+          "events": [
+            "read:value",
+            "store"
+          ],
+          "keys": [],
+          "length": 0,
+          "mode": "zero",
+          "opcode": 185,
+          "values": []
+        },
+        {
+          "consumed": 1,
+          "error": "",
+          "events": [
+            "read:value",
+            "store"
+          ],
+          "keys": [
+            "0"
+          ],
+          "length": 1,
+          "mode": "string",
+          "opcode": 185,
+          "values": [
+            "string:3"
+          ]
+        },
+        {
+          "consumed": 1,
+          "error": "",
+          "events": [
+            "read:value",
+            "store"
+          ],
+          "keys": [
+            "0"
+          ],
+          "length": 1,
+          "mode": "boolean",
+          "opcode": 185,
+          "values": [
+            "boolean:true"
+          ]
+        },
+        {
+          "consumed": 1,
+          "error": "",
+          "events": [
+            "read:value",
+            "store"
+          ],
+          "keys": [
+            "0"
+          ],
+          "length": 1,
+          "mode": "null",
+          "opcode": 185,
+          "values": [
+            "null"
+          ]
+        },
+        {
+          "consumed": 1,
+          "error": "",
+          "events": [
+            "read:value",
+            "store"
+          ],
+          "keys": [
+            "0"
+          ],
+          "length": 1,
+          "mode": "undefined",
+          "opcode": 185,
+          "values": [
+            "undefined"
+          ]
+        },
+        {
+          "consumed": 1,
+          "error": "",
+          "events": [
+            "read:value",
+            "store"
+          ],
+          "keys": [
+            "0"
+          ],
+          "length": 1,
+          "mode": "symbol",
+          "opcode": 185,
+          "values": [
+            "symbol"
+          ]
+        },
+        {
+          "consumed": 1,
+          "error": "error:RangeError",
+          "events": [
+            "read:value"
+          ],
+          "keys": [],
+          "length": null,
+          "mode": "nan",
+          "opcode": 185,
+          "values": []
+        },
+        {
+          "consumed": 1,
+          "error": "error:RangeError",
+          "events": [
+            "read:value"
+          ],
+          "keys": [],
+          "length": null,
+          "mode": "infinity",
+          "opcode": 185,
+          "values": []
+        },
+        {
+          "consumed": 1,
+          "error": "error:RangeError",
+          "events": [
+            "read:value"
+          ],
+          "keys": [],
+          "length": null,
+          "mode": "fractional",
+          "opcode": 185,
+          "values": []
+        },
+        {
+          "consumed": 1,
+          "error": "error:RangeError",
+          "events": [
+            "read:value"
+          ],
+          "keys": [],
+          "length": null,
+          "mode": "negative",
+          "opcode": 185,
+          "values": []
+        }
+      ],
+      "opcode": 185,
+      "source": "function(n,e,a,v,i,o){a(n,new Array(e(n)))}"
+    }
+  ],
+  "limitation": "Original apply/Array handler with ordinary native Function.prototype.apply and Array construction. Node baseline; all other runtime profiles and differences are retained without asserting engine equality. Controlled realm probes, not SDK/browser completion.",
+  "original_runtimes": [
+    "Node",
+    "goja",
+    "Frida QJS (non-strict Function context)"
+  ],
+  "reference_sha256": "2273a255ca6d48407b53a138b76380e9b0ac9ceeeb4208570194dce5fea6d2f0",
+  "runtime_comparison": "Profiles are separate original observations. No equivalence across runtimes is asserted; Go compares every field with the explicit Node baseline.",
+  "runtime_profiles": {
+    "frida.json": [
+      {
+        "opcode": 167,
+        "mode": "dense",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "number:9"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "null",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "undefined",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "sparse",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "undefined",
+          "number:9",
+          "undefined"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "arraylike",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "number:9"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "fractional",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "number:9"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "negative",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": "undefined",
+        "error": "error:InternalError",
+        "args": [],
+        "receiver": false
+      },
+      {
+        "opcode": 167,
+        "mode": "nan",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "length-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:valueOf",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "number:9",
+          "number:11"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "length-fallback",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:valueOf",
+          "length:toString",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "length-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": "undefined",
+        "error": "error:TypeError",
+        "args": [],
+        "receiver": false
+      },
+      {
+        "opcode": 167,
+        "mode": "primitive",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": "undefined",
+        "error": "error:TypeError",
+        "args": [],
+        "receiver": false
+      },
+      {
+        "opcode": 167,
+        "mode": "length-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:get"
+        ],
+        "consumed": 3,
+        "result": "undefined",
+        "error": "number:53",
+        "args": [],
+        "receiver": false
+      },
+      {
+        "opcode": 167,
+        "mode": "element-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "element:0",
+          "element:1"
+        ],
+        "consumed": 3,
+        "result": "undefined",
+        "error": "number:53",
+        "args": [],
+        "receiver": false
+      },
+      {
+        "opcode": 167,
+        "mode": "mutation",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:get",
+          "element:0",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "undefined",
+          "number:11"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "receiver-null",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "number:9"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "receiver-number",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "number:9"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "callee-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "undefined",
+        "error": "number:53",
+        "args": [],
+        "receiver": false
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-basic",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:9",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-negative",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:9"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-fractional",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:7",
+            "number:9"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 0,
+          "keys": [],
+          "values": []
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-hole",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 3,
+          "keys": [
+            "0",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-generic",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 3,
+          "keys": [
+            "0",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-inherited",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 3,
+          "keys": [
+            "0",
+            "1",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-getter",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "element:0"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 3,
+          "keys": [
+            "0",
+            "1",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-delete",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "element:0"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 3,
+          "keys": [
+            "0",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-length-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:valueOf"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:7"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-start-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "start:valueOf"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:9",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-species",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "species:3"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": false,
+          "length": 3,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "length"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11",
+            "number:3"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-constructor-primitive",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-constructor-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "constructor:get"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "number:53"
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-basic",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 6,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11",
+            "number:13",
+            "number:15",
+            "number:17"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-holes",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 5,
+          "keys": [
+            "0",
+            "2",
+            "4"
+          ],
+          "values": [
+            "number:7",
+            "number:11",
+            "number:15"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-spreadable",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 5,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11",
+            "number:13"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-length-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:valueOf"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 4,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11",
+            "number:13"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-spread-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "spread:get"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "number:53"
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-delete",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "element:0"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 5,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11",
+            "number:13"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-species",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "species:0"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": false,
+          "length": 4,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "length"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11",
+            "number:13",
+            "number:4"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-overflow",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-replace",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:9"
+          ]
+        },
+        "error": "",
+        "subject": {
+          "length": 4,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "values": [
+            "number:7",
+            "number:13",
+            "number:15",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-remove",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:7",
+            "number:9"
+          ]
+        },
+        "error": "",
+        "subject": {
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-negative",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:9"
+          ]
+        },
+        "error": "",
+        "subject": {
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:7",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-no-args",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 0,
+          "keys": [],
+          "values": []
+        },
+        "error": "",
+        "subject": {
+          "length": 3,
+          "keys": [
+            "0",
+            "1",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-one-arg",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:9",
+            "number:11"
+          ]
+        },
+        "error": "",
+        "subject": {
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:7"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-insert",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 0,
+          "keys": [],
+          "values": []
+        },
+        "error": "",
+        "subject": {
+          "length": 4,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "values": [
+            "number:7",
+            "number:13",
+            "number:9",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-holes",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 2,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:7"
+          ]
+        },
+        "error": "",
+        "subject": {
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-generic",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 1,
+          "keys": [],
+          "values": []
+        },
+        "error": "",
+        "subject": {
+          "length": 3,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "length"
+          ],
+          "values": [
+            "number:7",
+            "number:13",
+            "number:11",
+            "number:3"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-delete",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "element:0"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "error:TypeError",
+        "subject": {
+          "length": 3,
+          "keys": [
+            "0",
+            "2"
+          ],
+          "values": [
+            "accessor",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-readonly-length",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "error:TypeError",
+        "subject": {
+          "length": 3,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:7",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-nonconfig",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "error:TypeError",
+        "subject": {
+          "length": 3,
+          "keys": [
+            "0",
+            "1",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-count-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "count:valueOf"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:9"
+          ]
+        },
+        "error": "",
+        "subject": {
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:7",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 185,
+        "mode": "three",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 3,
+        "keys": [],
+        "values": []
+      },
+      {
+        "opcode": 185,
+        "mode": "zero",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 0,
+        "keys": [],
+        "values": []
+      },
+      {
+        "opcode": 185,
+        "mode": "string",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 1,
+        "keys": [
+          "0"
+        ],
+        "values": [
+          "string:3"
+        ]
+      },
+      {
+        "opcode": 185,
+        "mode": "boolean",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 1,
+        "keys": [
+          "0"
+        ],
+        "values": [
+          "boolean:true"
+        ]
+      },
+      {
+        "opcode": 185,
+        "mode": "null",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 1,
+        "keys": [
+          "0"
+        ],
+        "values": [
+          "null"
+        ]
+      },
+      {
+        "opcode": 185,
+        "mode": "undefined",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 1,
+        "keys": [
+          "0"
+        ],
+        "values": [
+          "undefined"
+        ]
+      },
+      {
+        "opcode": 185,
+        "mode": "symbol",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 1,
+        "keys": [
+          "0"
+        ],
+        "values": [
+          "symbol"
+        ]
+      },
+      {
+        "opcode": 185,
+        "mode": "nan",
+        "events": [
+          "read:value"
+        ],
+        "consumed": 1,
+        "error": "error:RangeError",
+        "length": null,
+        "keys": [],
+        "values": []
+      },
+      {
+        "opcode": 185,
+        "mode": "infinity",
+        "events": [
+          "read:value"
+        ],
+        "consumed": 1,
+        "error": "error:RangeError",
+        "length": null,
+        "keys": [],
+        "values": []
+      },
+      {
+        "opcode": 185,
+        "mode": "fractional",
+        "events": [
+          "read:value"
+        ],
+        "consumed": 1,
+        "error": "error:RangeError",
+        "length": null,
+        "keys": [],
+        "values": []
+      },
+      {
+        "opcode": 185,
+        "mode": "negative",
+        "events": [
+          "read:value"
+        ],
+        "consumed": 1,
+        "error": "error:RangeError",
+        "length": null,
+        "keys": [],
+        "values": []
+      }
+    ],
+    "goja.json": [
+      {
+        "opcode": 167,
+        "mode": "dense",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "number:9"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "null",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "undefined",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "sparse",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "undefined",
+          "number:9",
+          "undefined"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "arraylike",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "number:9"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "fractional",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "number:9"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "negative",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "nan",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "length-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:valueOf",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "number:9",
+          "number:11"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "length-fallback",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:valueOf",
+          "length:toString",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "length-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": "undefined",
+        "error": "error:TypeError",
+        "args": [],
+        "receiver": false
+      },
+      {
+        "opcode": 167,
+        "mode": "primitive",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": "undefined",
+        "error": "error:TypeError",
+        "args": [],
+        "receiver": false
+      },
+      {
+        "opcode": 167,
+        "mode": "length-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:get"
+        ],
+        "consumed": 3,
+        "result": "undefined",
+        "error": "number:53",
+        "args": [],
+        "receiver": false
+      },
+      {
+        "opcode": 167,
+        "mode": "element-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "element:0",
+          "element:1"
+        ],
+        "consumed": 3,
+        "result": "undefined",
+        "error": "number:53",
+        "args": [],
+        "receiver": false
+      },
+      {
+        "opcode": 167,
+        "mode": "mutation",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:get",
+          "element:0",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "undefined",
+          "number:11"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "receiver-null",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "number:9"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "receiver-number",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "number:9"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "callee-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "undefined",
+        "error": "number:53",
+        "args": [],
+        "receiver": false
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-basic",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:9",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-negative",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:9"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-fractional",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:7",
+            "number:9"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 0,
+          "keys": [],
+          "values": []
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-hole",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 3,
+          "keys": [
+            "0",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-generic",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 3,
+          "keys": [
+            "0",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-inherited",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 3,
+          "keys": [
+            "0",
+            "1",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-getter",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "element:0"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 3,
+          "keys": [
+            "0",
+            "1",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-delete",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "element:0"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 3,
+          "keys": [
+            "0",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-length-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:valueOf"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:7"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-start-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "start:valueOf"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:9",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-species",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "species:3"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": false,
+          "keys": [
+            "0",
+            "1",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-constructor-primitive",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-constructor-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "constructor:get"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "number:53"
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-basic",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 6,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11",
+            "number:13",
+            "number:15",
+            "number:17"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-holes",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 5,
+          "keys": [
+            "0",
+            "2",
+            "4"
+          ],
+          "values": [
+            "number:7",
+            "number:11",
+            "number:15"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-spreadable",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 5,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11",
+            "number:13"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-length-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:valueOf"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 4,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11",
+            "number:13"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-spread-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "spread:get"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "number:53"
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-delete",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "element:0"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 5,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11",
+            "number:13"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-species",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "species:0"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": false,
+          "length": 4,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "length"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11",
+            "number:13",
+            "number:4"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-overflow",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-replace",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:9"
+          ]
+        },
+        "error": "",
+        "subject": {
+          "length": 4,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "values": [
+            "number:7",
+            "number:13",
+            "number:15",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-remove",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:7",
+            "number:9"
+          ]
+        },
+        "error": "",
+        "subject": {
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-negative",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:9"
+          ]
+        },
+        "error": "",
+        "subject": {
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:7",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-no-args",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 0,
+          "keys": [],
+          "values": []
+        },
+        "error": "",
+        "subject": {
+          "length": 3,
+          "keys": [
+            "0",
+            "1",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-one-arg",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:9",
+            "number:11"
+          ]
+        },
+        "error": "",
+        "subject": {
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:7"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-insert",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 0,
+          "keys": [],
+          "values": []
+        },
+        "error": "",
+        "subject": {
+          "length": 4,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "values": [
+            "number:7",
+            "number:13",
+            "number:9",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-holes",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 2,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:7"
+          ]
+        },
+        "error": "",
+        "subject": {
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-generic",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 1,
+          "keys": [],
+          "values": []
+        },
+        "error": "",
+        "subject": {
+          "length": 3,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "length"
+          ],
+          "values": [
+            "number:7",
+            "number:13",
+            "number:11",
+            "number:3"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-delete",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "element:0"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 2,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:7"
+          ]
+        },
+        "error": "",
+        "subject": {
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "accessor"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-readonly-length",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "error:TypeError",
+        "subject": {
+          "length": 3,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:7",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-nonconfig",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "error:TypeError",
+        "subject": {
+          "length": 3,
+          "keys": [
+            "0",
+            "1",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-count-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "count:valueOf"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:9"
+          ]
+        },
+        "error": "",
+        "subject": {
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:7",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 185,
+        "mode": "three",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 3,
+        "keys": [],
+        "values": []
+      },
+      {
+        "opcode": 185,
+        "mode": "zero",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 0,
+        "keys": [],
+        "values": []
+      },
+      {
+        "opcode": 185,
+        "mode": "string",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 1,
+        "keys": [
+          "0"
+        ],
+        "values": [
+          "string:3"
+        ]
+      },
+      {
+        "opcode": 185,
+        "mode": "boolean",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 1,
+        "keys": [
+          "0"
+        ],
+        "values": [
+          "boolean:true"
+        ]
+      },
+      {
+        "opcode": 185,
+        "mode": "null",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 1,
+        "keys": [
+          "0"
+        ],
+        "values": [
+          "null"
+        ]
+      },
+      {
+        "opcode": 185,
+        "mode": "undefined",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 1,
+        "keys": [
+          "0"
+        ],
+        "values": [
+          "undefined"
+        ]
+      },
+      {
+        "opcode": 185,
+        "mode": "symbol",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 1,
+        "keys": [
+          "0"
+        ],
+        "values": [
+          "symbol"
+        ]
+      },
+      {
+        "opcode": 185,
+        "mode": "nan",
+        "events": [
+          "read:value"
+        ],
+        "consumed": 1,
+        "error": "error:RangeError",
+        "length": null,
+        "keys": [],
+        "values": []
+      },
+      {
+        "opcode": 185,
+        "mode": "infinity",
+        "events": [
+          "read:value"
+        ],
+        "consumed": 1,
+        "error": "error:RangeError",
+        "length": null,
+        "keys": [],
+        "values": []
+      },
+      {
+        "opcode": 185,
+        "mode": "fractional",
+        "events": [
+          "read:value"
+        ],
+        "consumed": 1,
+        "error": "error:RangeError",
+        "length": null,
+        "keys": [],
+        "values": []
+      },
+      {
+        "opcode": 185,
+        "mode": "negative",
+        "events": [
+          "read:value"
+        ],
+        "consumed": 1,
+        "error": "error:RangeError",
+        "length": null,
+        "keys": [],
+        "values": []
+      }
+    ],
+    "node.json": [
+      {
+        "opcode": 167,
+        "mode": "dense",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "number:9"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "null",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "undefined",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "sparse",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "undefined",
+          "number:9",
+          "undefined"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "arraylike",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "number:9"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "fractional",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "number:9"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "negative",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "nan",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "length-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:valueOf",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "number:9",
+          "number:11"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "length-fallback",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:valueOf",
+          "length:toString",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "length-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": "undefined",
+        "error": "error:TypeError",
+        "args": [],
+        "receiver": false
+      },
+      {
+        "opcode": 167,
+        "mode": "primitive",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": "undefined",
+        "error": "error:TypeError",
+        "args": [],
+        "receiver": false
+      },
+      {
+        "opcode": 167,
+        "mode": "length-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:get"
+        ],
+        "consumed": 3,
+        "result": "undefined",
+        "error": "number:53",
+        "args": [],
+        "receiver": false
+      },
+      {
+        "opcode": 167,
+        "mode": "element-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "element:0",
+          "element:1"
+        ],
+        "consumed": 3,
+        "result": "undefined",
+        "error": "number:53",
+        "args": [],
+        "receiver": false
+      },
+      {
+        "opcode": 167,
+        "mode": "mutation",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:get",
+          "element:0",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "undefined",
+          "number:11"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "receiver-null",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "number:9"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "receiver-number",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "number:73",
+        "error": "",
+        "args": [
+          "number:7",
+          "number:9"
+        ],
+        "receiver": true
+      },
+      {
+        "opcode": 167,
+        "mode": "callee-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "invoke"
+        ],
+        "consumed": 3,
+        "result": "undefined",
+        "error": "number:53",
+        "args": [],
+        "receiver": false
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-basic",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:9",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-negative",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:9"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-fractional",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:7",
+            "number:9"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 0,
+          "keys": [],
+          "values": []
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-hole",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 3,
+          "keys": [
+            "0",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-generic",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 3,
+          "keys": [
+            "0",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-inherited",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 3,
+          "keys": [
+            "0",
+            "1",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-getter",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "element:0"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 3,
+          "keys": [
+            "0",
+            "1",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-delete",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "element:0"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 3,
+          "keys": [
+            "0",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-length-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:valueOf"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:7"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-start-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "start:valueOf"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:9",
+            "number:11"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-species",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "species:3"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": false,
+          "length": 3,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "length"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11",
+            "number:3"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-constructor-primitive",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "slice-constructor-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "constructor:get"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "number:53"
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-basic",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 6,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11",
+            "number:13",
+            "number:15",
+            "number:17"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-holes",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 5,
+          "keys": [
+            "0",
+            "2",
+            "4"
+          ],
+          "values": [
+            "number:7",
+            "number:11",
+            "number:15"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-spreadable",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 5,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11",
+            "number:13"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-length-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "length:valueOf"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 4,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11",
+            "number:13"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-spread-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "spread:get"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "number:53"
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-delete",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "element:0"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 5,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11",
+            "number:13"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-species",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "species:0"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": false,
+          "length": 4,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "length"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11",
+            "number:13",
+            "number:4"
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "concat-overflow",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-replace",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:9"
+          ]
+        },
+        "error": "",
+        "subject": {
+          "length": 4,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "values": [
+            "number:7",
+            "number:13",
+            "number:15",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-remove",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:7",
+            "number:9"
+          ]
+        },
+        "error": "",
+        "subject": {
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-negative",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:9"
+          ]
+        },
+        "error": "",
+        "subject": {
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:7",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-no-args",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 0,
+          "keys": [],
+          "values": []
+        },
+        "error": "",
+        "subject": {
+          "length": 3,
+          "keys": [
+            "0",
+            "1",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-one-arg",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:9",
+            "number:11"
+          ]
+        },
+        "error": "",
+        "subject": {
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:7"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-insert",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 0,
+          "keys": [],
+          "values": []
+        },
+        "error": "",
+        "subject": {
+          "length": 4,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "values": [
+            "number:7",
+            "number:13",
+            "number:9",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-holes",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 2,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:7"
+          ]
+        },
+        "error": "",
+        "subject": {
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-generic",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 1,
+          "keys": [],
+          "values": []
+        },
+        "error": "",
+        "subject": {
+          "length": 3,
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "length"
+          ],
+          "values": [
+            "number:7",
+            "number:13",
+            "number:11",
+            "number:3"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-delete",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "element:0"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "error:TypeError",
+        "subject": {
+          "length": 3,
+          "keys": [
+            "0",
+            "2"
+          ],
+          "values": [
+            "accessor",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-readonly-length",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "error:TypeError",
+        "subject": {
+          "length": 3,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:7",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-nonconfig",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "consumed": 3,
+        "result": null,
+        "error": "error:TypeError",
+        "subject": {
+          "length": 3,
+          "keys": [
+            "0",
+            "1",
+            "2"
+          ],
+          "values": [
+            "number:7",
+            "number:9",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "splice-count-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "count:valueOf"
+        ],
+        "consumed": 3,
+        "result": {
+          "array": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "values": [
+            "number:9"
+          ]
+        },
+        "error": "",
+        "subject": {
+          "length": 2,
+          "keys": [
+            "0",
+            "1"
+          ],
+          "values": [
+            "number:7",
+            "number:11"
+          ]
+        }
+      },
+      {
+        "opcode": 185,
+        "mode": "three",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 3,
+        "keys": [],
+        "values": []
+      },
+      {
+        "opcode": 185,
+        "mode": "zero",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 0,
+        "keys": [],
+        "values": []
+      },
+      {
+        "opcode": 185,
+        "mode": "string",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 1,
+        "keys": [
+          "0"
+        ],
+        "values": [
+          "string:3"
+        ]
+      },
+      {
+        "opcode": 185,
+        "mode": "boolean",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 1,
+        "keys": [
+          "0"
+        ],
+        "values": [
+          "boolean:true"
+        ]
+      },
+      {
+        "opcode": 185,
+        "mode": "null",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 1,
+        "keys": [
+          "0"
+        ],
+        "values": [
+          "null"
+        ]
+      },
+      {
+        "opcode": 185,
+        "mode": "undefined",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 1,
+        "keys": [
+          "0"
+        ],
+        "values": [
+          "undefined"
+        ]
+      },
+      {
+        "opcode": 185,
+        "mode": "symbol",
+        "events": [
+          "read:value",
+          "store"
+        ],
+        "consumed": 1,
+        "error": "",
+        "length": 1,
+        "keys": [
+          "0"
+        ],
+        "values": [
+          "symbol"
+        ]
+      },
+      {
+        "opcode": 185,
+        "mode": "nan",
+        "events": [
+          "read:value"
+        ],
+        "consumed": 1,
+        "error": "error:RangeError",
+        "length": null,
+        "keys": [],
+        "values": []
+      },
+      {
+        "opcode": 185,
+        "mode": "infinity",
+        "events": [
+          "read:value"
+        ],
+        "consumed": 1,
+        "error": "error:RangeError",
+        "length": null,
+        "keys": [],
+        "values": []
+      },
+      {
+        "opcode": 185,
+        "mode": "fractional",
+        "events": [
+          "read:value"
+        ],
+        "consumed": 1,
+        "error": "error:RangeError",
+        "length": null,
+        "keys": [],
+        "values": []
+      },
+      {
+        "opcode": 185,
+        "mode": "negative",
+        "events": [
+          "read:value"
+        ],
+        "consumed": 1,
+        "error": "error:RangeError",
+        "length": null,
+        "keys": [],
+        "values": []
+      }
+    ]
+  },
+  "runtime_sha256": {
+    "frida.json": "ec05b40609b6749123432d9e47334db0c96451a8ec34d73f4aac8af457f0d525",
+    "goja.json": "cc4fa6e53b3f99dedab34bcbc815f4dd9a4e70dd1983c6b18aab8c1e7d8756e2",
+    "node.json": "9481d0b6f9ed90378814779e3c7d37093444409c8fc015a7c418d524db3832dc"
+  },
+  "script_sha256": "e1f1e7aa1a5834aa1539dd55438bf72fa0cfb34c4e3d53f9eb07c604f9f8a2bf",
+  "source_sha256": "9fd92d127eed8bbef45722d431f6d50306b5300ba0c4fefd75cde4f9bae9e88f"
+}

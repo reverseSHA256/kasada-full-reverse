@@ -1,0 +1,425 @@
+{
+  "baseline": "node",
+  "engine_differences": [
+    {
+      "case": "sort-comparator-not-callable",
+      "engine": "goja",
+      "node": {
+        "error": "error:TypeError:The comparison function must be either a function or undefined: 1",
+        "name": "sort-comparator-not-callable",
+        "result": null
+      },
+      "observed": {
+        "error": "error:TypeError:The comparison function must be either a function or undefined",
+        "name": "sort-comparator-not-callable",
+        "result": null
+      }
+    },
+    {
+      "case": "sort-comparator-null",
+      "engine": "goja",
+      "node": {
+        "error": "error:TypeError:The comparison function must be either a function or undefined: null",
+        "name": "sort-comparator-null",
+        "result": null
+      },
+      "observed": {
+        "error": "error:TypeError:The comparison function must be either a function or undefined",
+        "name": "sort-comparator-null",
+        "result": null
+      }
+    },
+    {
+      "case": "sort-string-receiver",
+      "engine": "goja",
+      "node": {
+        "error": "error:TypeError:Cannot assign to read only property '0' of object '[object String]'",
+        "name": "sort-string-receiver",
+        "result": null
+      },
+      "observed": {
+        "error": "error:TypeError:Cannot assign to read only property '0' of a String",
+        "name": "sort-string-receiver",
+        "result": null
+      }
+    },
+    {
+      "case": "sort-negative-zero",
+      "engine": "goja",
+      "node": {
+        "error": "",
+        "name": "sort-negative-zero",
+        "result": {
+          "kind": "string",
+          "text": "0,-0"
+        }
+      },
+      "observed": {
+        "error": "",
+        "name": "sort-negative-zero",
+        "result": {
+          "kind": "string",
+          "text": "-0,0"
+        }
+      }
+    }
+  ],
+  "goja_sha256": "d37e754ec26b70a1a7154b6b89156307ea17d2502a2dd7f5615fd48f133911db",
+  "node_sha256": "67a9e546c9a2e31a4bf9654e85d572cedbb837a84537e86377d967a57cda76a6",
+  "results": [
+    {
+      "error": "",
+      "name": "identity",
+      "result": {
+        "kind": "string",
+        "text": "sort:function/1/sort of:function/0/of"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-default-strings",
+      "result": {
+        "items": [
+          "a",
+          "b",
+          "c"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-default-numbers",
+      "result": {
+        "items": [
+          "1",
+          "10",
+          "2",
+          "9"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-default-mixed",
+      "result": {
+        "items": [
+          "1",
+          "10",
+          "20",
+          "3"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-default-tostring",
+      "result": {
+        "items": [
+          "a",
+          "b"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-comparator-numeric",
+      "result": {
+        "items": [
+          "1",
+          "2",
+          "9",
+          "10"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-comparator-descending",
+      "result": {
+        "items": [
+          "3",
+          "2",
+          "1"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-comparator-zero-stable",
+      "result": {
+        "kind": "string",
+        "text": "abc"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-stable-long",
+      "result": {
+        "kind": "string",
+        "text": "0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,1,3,5,7,9,11,13,15,17,19,21,23,25,27,29,31"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-comparator-nan",
+      "result": {
+        "items": [
+          "3",
+          "1",
+          "2"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-comparator-fractional",
+      "result": {
+        "items": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-comparator-string-result",
+      "result": {
+        "items": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-undefined-last",
+      "result": {
+        "items": [
+          "1",
+          "3",
+          "undefined"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-undefined-comparator-not-called",
+      "result": {
+        "kind": "number",
+        "text": "1"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-holes-last",
+      "result": {
+        "kind": "string",
+        "text": "1|4|\u003chole\u003e|\u003chole\u003e#4"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-holes-default",
+      "result": {
+        "kind": "string",
+        "text": "1|4|\u003chole\u003e|\u003chole\u003e#4"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-holes-and-undefined",
+      "result": {
+        "kind": "string",
+        "text": "1|2|undefined|\u003chole\u003e#4"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-empty",
+      "result": {
+        "kind": "string",
+        "text": "#0"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-single",
+      "result": {
+        "kind": "string",
+        "text": "7#1"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-returns-same-object",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-in-place",
+      "result": {
+        "kind": "string",
+        "text": "1,2"
+      }
+    },
+    {
+      "error": "error:TypeError:The comparison function must be either a function or undefined: 1",
+      "name": "sort-comparator-not-callable",
+      "result": null
+    },
+    {
+      "error": "error:TypeError:The comparison function must be either a function or undefined: null",
+      "name": "sort-comparator-null",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "sort-comparator-undefined",
+      "result": {
+        "items": [
+          "1",
+          "2"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "error:RangeError:stop",
+      "name": "sort-comparator-throws",
+      "result": null
+    },
+    {
+      "error": "error:TypeError:Cannot convert undefined or null to object",
+      "name": "sort-nullish-receiver",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "sort-arraylike",
+      "result": {
+        "kind": "string",
+        "text": "abc"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-arraylike-holes",
+      "result": {
+        "kind": "string",
+        "text": "true,true,false,a"
+      }
+    },
+    {
+      "error": "error:TypeError:Cannot assign to read only property '0' of object '[object String]'",
+      "name": "sort-string-receiver",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "sort-tostring-order",
+      "result": {
+        "kind": "string",
+        "text": "y,x"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-negative-zero",
+      "result": {
+        "kind": "string",
+        "text": "0,-0"
+      }
+    },
+    {
+      "error": "",
+      "name": "sort-keys-after-sort",
+      "result": {
+        "kind": "string",
+        "text": "0,1"
+      }
+    },
+    {
+      "error": "",
+      "name": "of-basic",
+      "result": {
+        "items": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kind": "array"
+      }
+    },
+    {
+      "error": "",
+      "name": "of-empty",
+      "result": {
+        "kind": "string",
+        "text": "#0"
+      }
+    },
+    {
+      "error": "",
+      "name": "of-single-number",
+      "result": {
+        "kind": "string",
+        "text": "7#1"
+      }
+    },
+    {
+      "error": "",
+      "name": "of-undefined-arg",
+      "result": {
+        "kind": "string",
+        "text": "undefined#1"
+      }
+    },
+    {
+      "error": "",
+      "name": "of-is-array",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "of-holes",
+      "result": {
+        "kind": "string",
+        "text": "1|undefined|3#3"
+      }
+    },
+    {
+      "error": "",
+      "name": "of-this-not-callable",
+      "result": {
+        "kind": "string",
+        "text": "1|2#2"
+      }
+    },
+    {
+      "error": "",
+      "name": "of-this-constructor",
+      "result": {
+        "kind": "string",
+        "text": "2/2/ab"
+      }
+    }
+  ]
+}

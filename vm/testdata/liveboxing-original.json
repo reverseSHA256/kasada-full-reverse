@@ -1,0 +1,3309 @@
+{
+  "expected_results_runtime": "node.json",
+  "handlers": [
+    {
+      "cases": [
+        {
+          "after": {
+            "kind": "undefined"
+          },
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "number-plain",
+          "opcode": 121,
+          "outputs": [],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "after": {
+            "kind": "string",
+            "units": [
+              55357
+            ]
+          },
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "string-index",
+          "opcode": 121,
+          "outputs": [],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "null-key",
+          "opcode": 121,
+          "outputs": [],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "after": {
+            "kind": "undefined"
+          },
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "set:boolean:9"
+          ],
+          "mode": "boolean-setter",
+          "opcode": 121,
+          "outputs": [],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "after": {
+            "kind": "undefined"
+          },
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "set:symbol:9"
+          ],
+          "mode": "symbol-setter",
+          "opcode": 121,
+          "outputs": [],
+          "result": {
+            "kind": "undefined"
+          }
+        }
+      ],
+      "opcode": 121,
+      "source": "function(n,e,a,v,i,o){e(n)[e(n)]=e(n)}"
+    },
+    {
+      "cases": [
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "store"
+          ],
+          "mode": "string-length",
+          "opcode": 134,
+          "outputs": [
+            {
+              "bits": "4000000000000000",
+              "kind": "number"
+            }
+          ],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "store"
+          ],
+          "mode": "string-0",
+          "opcode": 134,
+          "outputs": [
+            {
+              "kind": "string",
+              "units": [
+                55357
+              ]
+            }
+          ],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "store"
+          ],
+          "mode": "string-1",
+          "opcode": 134,
+          "outputs": [
+            {
+              "kind": "string",
+              "units": [
+                56832
+              ]
+            }
+          ],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "store"
+          ],
+          "mode": "string-outside",
+          "opcode": 134,
+          "outputs": [
+            {
+              "kind": "undefined"
+            }
+          ],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "store"
+          ],
+          "mode": "number-missing",
+          "opcode": 134,
+          "outputs": [
+            {
+              "kind": "undefined"
+            }
+          ],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value"
+          ],
+          "mode": "null-key",
+          "opcode": 134,
+          "outputs": [],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value"
+          ],
+          "mode": "undefined-key",
+          "opcode": 134,
+          "outputs": [],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "store"
+          ],
+          "mode": "symbol-description",
+          "opcode": 134,
+          "outputs": [
+            {
+              "kind": "string",
+              "units": [
+                116,
+                97,
+                103
+              ]
+            }
+          ],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "get:number",
+            "store"
+          ],
+          "mode": "number-getter",
+          "opcode": 134,
+          "outputs": [
+            {
+              "bits": "4020000000000000",
+              "kind": "number"
+            }
+          ],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "get:string",
+            "store"
+          ],
+          "mode": "string-getter",
+          "opcode": 134,
+          "outputs": [
+            {
+              "kind": "string",
+              "units": [
+                55357,
+                56832
+              ]
+            }
+          ],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "get:boolean",
+            "store"
+          ],
+          "mode": "boolean-getter",
+          "opcode": 134,
+          "outputs": [
+            {
+              "boolean": true,
+              "kind": "boolean"
+            }
+          ],
+          "result": {
+            "kind": "undefined"
+          }
+        }
+      ],
+      "opcode": 134,
+      "source": "function(n,e,a,v,i,o){a(n,e(n)[e(n)])}"
+    },
+    {
+      "cases": [
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "boolean-empty",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "boolean": false,
+            "kind": "boolean"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "boolean-zero",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "boolean": false,
+            "kind": "boolean"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "boolean-object",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "boolean": true,
+            "kind": "boolean"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "number-empty",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "bits": "0000000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "number-minus-zero",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "bits": "8000000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "number-text",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "bits": "4045000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "number-bad",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "kind": "number",
+            "special": "nan"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "number-symbol",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "valueOf"
+          ],
+          "mode": "number-object",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "bits": "401c000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "string-empty",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "kind": "string",
+            "units": []
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "string-number",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "kind": "string",
+            "units": [
+              49,
+              101,
+              43,
+              50,
+              49
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "string-symbol",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "kind": "string",
+            "units": [
+              83,
+              121,
+              109,
+              98,
+              111,
+              108,
+              40,
+              116,
+              97,
+              103,
+              41
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "toString"
+          ],
+          "mode": "string-object",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "kind": "string",
+            "units": [
+              116,
+              101,
+              120,
+              116
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "boxed-boolean",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "boolean": false,
+            "kind": "boolean"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "boxed-number",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "bits": "8000000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "boxed-string",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "kind": "string",
+            "units": [
+              55357,
+              56832
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "boxed-symbol",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "kind": "symbol"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "prototype-boolean",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "boolean": false,
+            "kind": "boolean"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "prototype-number",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "bits": "0000000000000000",
+            "kind": "number"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "prototype-string",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "kind": "string",
+            "units": []
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "prototype-symbol",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "valueOf-wrong",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "boolean-toString",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "kind": "string",
+            "units": [
+              102,
+              97,
+              108,
+              115,
+              101
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "number-toString",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "kind": "string",
+            "units": [
+              48
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:RangeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "number-radix-error",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "string-toString",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "kind": "string",
+            "units": [
+              55357,
+              56832
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "fromCharCode",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "kind": "string",
+            "units": [
+              55357,
+              56832,
+              65535,
+              65
+            ]
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "hasOwn-primitive",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "boolean": true,
+            "kind": "boolean"
+          }
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "key:string"
+          ],
+          "mode": "hasOwn-null-key",
+          "opcode": 167,
+          "outputs": [],
+          "result": {
+            "kind": "undefined"
+          }
+        }
+      ],
+      "opcode": 167,
+      "source": "function(n,e,a,v,i,o){var r=e(n),l=e(n),u=e(n),_=o[4];if(l[_]\u0026\u0026l[_].u===l){var h;n.R=[l[_].X,{_:r,T:l,R:n.R,v:[],O:l[_].O,I:(h=n.s)===null||h===void 0?void 0:h.get(l[_].I)},void 0,function(){return arguments}.apply(void 0,u)];for(var t=0;t\u003cu.length;t++)n.R.push(u[t])}else n.R[2]=l.apply(r,u)}"
+    }
+  ],
+  "limitation": "Original native constructors/prototype methods and generated property/apply handlers. Explicit Node baseline; all other profiles retained. NaN results are observed using SameValue rather than payload bits; other numbers retain binary64 bits and strings retain UTF-16 units. Controlled realm cases, not full SDK/header execution.",
+  "original_runtimes": [
+    "Node",
+    "goja",
+    "Frida QJS (non-strict Function context)"
+  ],
+  "reference_sha256": "2273a255ca6d48407b53a138b76380e9b0ac9ceeeb4208570194dce5fea6d2f0",
+  "runtime_comparison": "Profiles are separate original observations. No equivalence across runtimes is asserted; Go compares every field with the explicit Node baseline.",
+  "runtime_profiles": {
+    "frida.json": [
+      {
+        "opcode": 121,
+        "mode": "number-plain",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "",
+        "after": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 121,
+        "mode": "string-index",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "",
+        "after": {
+          "kind": "string",
+          "units": [
+            55357
+          ]
+        }
+      },
+      {
+        "opcode": 121,
+        "mode": "null-key",
+        "events": [
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 121,
+        "mode": "boolean-setter",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "set:boolean:9"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "",
+        "after": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 121,
+        "mode": "symbol-setter",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "set:symbol:9"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "",
+        "after": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "string-length",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "number",
+            "bits": "4000000000000000"
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "string-0",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "string",
+            "units": [
+              55357
+            ]
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "string-1",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "string",
+            "units": [
+              56832
+            ]
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "string-outside",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "undefined"
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "number-missing",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "undefined"
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "null-key",
+        "events": [
+          "read:value",
+          "read:value",
+          "key:string"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 134,
+        "mode": "undefined-key",
+        "events": [
+          "read:value",
+          "read:value",
+          "key:string"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 134,
+        "mode": "symbol-description",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "string",
+            "units": [
+              116,
+              97,
+              103
+            ]
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "number-getter",
+        "events": [
+          "read:value",
+          "read:value",
+          "get:number",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "number",
+            "bits": "4020000000000000"
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "string-getter",
+        "events": [
+          "read:value",
+          "read:value",
+          "get:string",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "string",
+            "units": [
+              55357,
+              56832
+            ]
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "boolean-getter",
+        "events": [
+          "read:value",
+          "read:value",
+          "get:boolean",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "boolean",
+            "boolean": true
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boolean-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "boolean",
+          "boolean": false
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boolean-zero",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "boolean",
+          "boolean": false
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boolean-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "boolean",
+          "boolean": true
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "bits": "0000000000000000"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-minus-zero",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "bits": "8000000000000000"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-text",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "bits": "4045000000000000"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-bad",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "number-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "valueOf"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "bits": "401c000000000000"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "string-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": []
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "string-number",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            49,
+            101,
+            43,
+            50,
+            49
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "string-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            83,
+            121,
+            109,
+            98,
+            111,
+            108,
+            40,
+            116,
+            97,
+            103,
+            41
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "string-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "toString"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            116,
+            101,
+            120,
+            116
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boxed-boolean",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "boolean",
+          "boolean": false
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boxed-number",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "bits": "8000000000000000"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boxed-string",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            55357,
+            56832
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boxed-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "symbol"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "prototype-boolean",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "boolean",
+          "boolean": false
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "prototype-number",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "bits": "0000000000000000"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "prototype-string",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": []
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "prototype-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "valueOf-wrong",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "boolean-toString",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            102,
+            97,
+            108,
+            115,
+            101
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-toString",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            48
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-radix-error",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:RangeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "string-toString",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            55357,
+            56832
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "fromCharCode",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            55357,
+            56832,
+            65535,
+            65
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "hasOwn-primitive",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "boolean",
+          "boolean": true
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "hasOwn-null-key",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "key:string"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      }
+    ],
+    "goja.json": [
+      {
+        "opcode": 121,
+        "mode": "number-plain",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "",
+        "after": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 121,
+        "mode": "string-index",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "",
+        "after": {
+          "kind": "string",
+          "units": [
+            55357
+          ]
+        }
+      },
+      {
+        "opcode": 121,
+        "mode": "null-key",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 121,
+        "mode": "boolean-setter",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "set:object:9"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "",
+        "after": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 121,
+        "mode": "symbol-setter",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "set:object:9"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "",
+        "after": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "string-length",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "number",
+            "bits": "4000000000000000"
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "string-0",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "string",
+            "units": [
+              55357
+            ]
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "string-1",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "string",
+            "units": [
+              56832
+            ]
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "string-outside",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "undefined"
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "number-missing",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "undefined"
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "null-key",
+        "events": [
+          "read:value",
+          "read:value",
+          "key:string"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 134,
+        "mode": "undefined-key",
+        "events": [
+          "read:value",
+          "read:value",
+          "key:string"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 134,
+        "mode": "symbol-description",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "string",
+            "units": [
+              116,
+              97,
+              103
+            ]
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "number-getter",
+        "events": [
+          "read:value",
+          "read:value",
+          "get:number",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "number",
+            "bits": "4020000000000000"
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "string-getter",
+        "events": [
+          "read:value",
+          "read:value",
+          "get:string",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "string",
+            "units": [
+              55357,
+              56832
+            ]
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "boolean-getter",
+        "events": [
+          "read:value",
+          "read:value",
+          "get:boolean",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "boolean",
+            "boolean": true
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boolean-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "boolean",
+          "boolean": false
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boolean-zero",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "boolean",
+          "boolean": false
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boolean-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "boolean",
+          "boolean": true
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "bits": "0000000000000000"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-minus-zero",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "bits": "8000000000000000"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-text",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "bits": "4045000000000000"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-bad",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "number-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "valueOf"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "bits": "401c000000000000"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "string-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": []
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "string-number",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            49,
+            101,
+            43,
+            50,
+            49
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "string-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            83,
+            121,
+            109,
+            98,
+            111,
+            108,
+            40,
+            116,
+            97,
+            103,
+            41
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "string-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "toString"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            116,
+            101,
+            120,
+            116
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boxed-boolean",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "boolean",
+          "boolean": false
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boxed-number",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "bits": "8000000000000000"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boxed-string",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            55357,
+            56832
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boxed-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "symbol"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "prototype-boolean",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "boolean",
+          "boolean": false
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "prototype-number",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "bits": "0000000000000000"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "prototype-string",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": []
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "prototype-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "valueOf-wrong",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "boolean-toString",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            102,
+            97,
+            108,
+            115,
+            101
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-toString",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            48
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-radix-error",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:RangeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "string-toString",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            55357,
+            56832
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "fromCharCode",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            55357,
+            56832,
+            65535,
+            65
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "hasOwn-primitive",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "boolean",
+          "boolean": true
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "hasOwn-null-key",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "key:string"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      }
+    ],
+    "node.json": [
+      {
+        "opcode": 121,
+        "mode": "number-plain",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "",
+        "after": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 121,
+        "mode": "string-index",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "",
+        "after": {
+          "kind": "string",
+          "units": [
+            55357
+          ]
+        }
+      },
+      {
+        "opcode": 121,
+        "mode": "null-key",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 121,
+        "mode": "boolean-setter",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "set:boolean:9"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "",
+        "after": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 121,
+        "mode": "symbol-setter",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "set:symbol:9"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "",
+        "after": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 134,
+        "mode": "string-length",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "number",
+            "bits": "4000000000000000"
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "string-0",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "string",
+            "units": [
+              55357
+            ]
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "string-1",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "string",
+            "units": [
+              56832
+            ]
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "string-outside",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "undefined"
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "number-missing",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "undefined"
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "null-key",
+        "events": [
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 134,
+        "mode": "undefined-key",
+        "events": [
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 134,
+        "mode": "symbol-description",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "string",
+            "units": [
+              116,
+              97,
+              103
+            ]
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "number-getter",
+        "events": [
+          "read:value",
+          "read:value",
+          "get:number",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "number",
+            "bits": "4020000000000000"
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "string-getter",
+        "events": [
+          "read:value",
+          "read:value",
+          "get:string",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "string",
+            "units": [
+              55357,
+              56832
+            ]
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 134,
+        "mode": "boolean-getter",
+        "events": [
+          "read:value",
+          "read:value",
+          "get:boolean",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "boolean",
+            "boolean": true
+          }
+        ],
+        "consumed": 2,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boolean-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "boolean",
+          "boolean": false
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boolean-zero",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "boolean",
+          "boolean": false
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boolean-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "boolean",
+          "boolean": true
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "bits": "0000000000000000"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-minus-zero",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "bits": "8000000000000000"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-text",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "bits": "4045000000000000"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-bad",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "special": "nan"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "number-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "valueOf"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "bits": "401c000000000000"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "string-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": []
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "string-number",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            49,
+            101,
+            43,
+            50,
+            49
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "string-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            83,
+            121,
+            109,
+            98,
+            111,
+            108,
+            40,
+            116,
+            97,
+            103,
+            41
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "string-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "toString"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            116,
+            101,
+            120,
+            116
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boxed-boolean",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "boolean",
+          "boolean": false
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boxed-number",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "bits": "8000000000000000"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boxed-string",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            55357,
+            56832
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "boxed-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "symbol"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "prototype-boolean",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "boolean",
+          "boolean": false
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "prototype-number",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "number",
+          "bits": "0000000000000000"
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "prototype-string",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": []
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "prototype-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "valueOf-wrong",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "boolean-toString",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            102,
+            97,
+            108,
+            115,
+            101
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-toString",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            48
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "number-radix-error",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:RangeError"
+      },
+      {
+        "opcode": 167,
+        "mode": "string-toString",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            55357,
+            56832
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "fromCharCode",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "string",
+          "units": [
+            55357,
+            56832,
+            65535,
+            65
+          ]
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "hasOwn-primitive",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "boolean",
+          "boolean": true
+        },
+        "error": ""
+      },
+      {
+        "opcode": 167,
+        "mode": "hasOwn-null-key",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "key:string"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "result": {
+          "kind": "undefined"
+        },
+        "error": "error:TypeError"
+      }
+    ]
+  },
+  "runtime_sha256": {
+    "frida.json": "315c7f440cc48a353dac570091599b96f3e31ae829a22c23c054d9f79b58cc3a",
+    "goja.json": "091e30cfa4d3c276bb95b794d2774a410436f488971448edfb9d20ef1fb871ea",
+    "node.json": "d8136d04baaf92795dc85dae2594ce8d931e062f45a595e87cac33d67e542b4b"
+  },
+  "script_sha256": "68e23f6d74a90c0445173e4280ee7b2cf3bfadbd98025c509757196596223b37",
+  "source_sha256": "9fd92d127eed8bbef45722d431f6d50306b5300ba0c4fefd75cde4f9bae9e88f"
+}

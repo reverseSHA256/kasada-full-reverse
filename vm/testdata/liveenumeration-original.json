@@ -1,0 +1,242 @@
+{
+  "handlers": [
+    {
+      "cases": [
+        {
+          "opcode": 52,
+          "mode": "normal",
+          "events": [
+            "read:value",
+            "store"
+          ],
+          "keys": [
+            "2",
+            "b",
+            "a",
+            "inherited"
+          ],
+          "error": "",
+          "returned": "undefined:undefined"
+        },
+        {
+          "opcode": 52,
+          "mode": "null",
+          "events": [
+            "read:value",
+            "store"
+          ],
+          "keys": [],
+          "error": "",
+          "returned": "undefined:undefined"
+        },
+        {
+          "opcode": 52,
+          "mode": "undefined",
+          "events": [
+            "read:value",
+            "store"
+          ],
+          "keys": [],
+          "error": "",
+          "returned": "undefined:undefined"
+        },
+        {
+          "opcode": 52,
+          "mode": "number",
+          "events": [
+            "read:value",
+            "store"
+          ],
+          "keys": [],
+          "error": "",
+          "returned": "undefined:undefined"
+        },
+        {
+          "opcode": 52,
+          "mode": "empty",
+          "events": [
+            "read:value",
+            "store"
+          ],
+          "keys": [],
+          "error": "",
+          "returned": "undefined:undefined"
+        },
+        {
+          "opcode": 52,
+          "mode": "string",
+          "events": [
+            "read:value",
+            "store"
+          ],
+          "keys": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "error": "",
+          "returned": "undefined:undefined"
+        },
+        {
+          "opcode": 52,
+          "mode": "nonenum-shadow",
+          "events": [
+            "read:value",
+            "store"
+          ],
+          "keys": [
+            "own",
+            "shown"
+          ],
+          "error": "",
+          "returned": "undefined:undefined"
+        },
+        {
+          "opcode": 52,
+          "mode": "symbols",
+          "events": [
+            "read:value",
+            "store"
+          ],
+          "keys": [
+            "visible"
+          ],
+          "error": "",
+          "returned": "undefined:undefined"
+        },
+        {
+          "opcode": 52,
+          "mode": "integer-order",
+          "events": [
+            "read:value",
+            "store"
+          ],
+          "keys": [
+            "2",
+            "10",
+            "b",
+            "a",
+            "01"
+          ],
+          "error": "",
+          "returned": "undefined:undefined"
+        },
+        {
+          "opcode": 52,
+          "mode": "replace-array",
+          "events": [
+            "read:value",
+            "store"
+          ],
+          "keys": [
+            "2",
+            "b",
+            "a",
+            "inherited"
+          ],
+          "error": "",
+          "returned": "undefined:undefined"
+        },
+        {
+          "opcode": 52,
+          "mode": "push-getter",
+          "events": [
+            "read:value",
+            "get:push",
+            "push:2",
+            "get:push",
+            "push:b",
+            "get:push",
+            "push:a",
+            "get:push",
+            "push:inherited",
+            "store"
+          ],
+          "keys": [
+            "changed:2",
+            "changed:b",
+            "changed:a",
+            "changed:inherited"
+          ],
+          "error": "",
+          "returned": "undefined:undefined"
+        },
+        {
+          "opcode": 52,
+          "mode": "push-throw",
+          "events": [
+            "read:value",
+            "get:push"
+          ],
+          "keys": null,
+          "error": "number:53",
+          "returned": "undefined:undefined"
+        },
+        {
+          "opcode": 52,
+          "mode": "push-mutates-input",
+          "events": [
+            "read:value",
+            "get:push",
+            "push:2",
+            "get:push",
+            "push:b",
+            "get:push",
+            "push:a",
+            "store"
+          ],
+          "keys": [
+            "2",
+            "b",
+            "a"
+          ],
+          "error": "",
+          "returned": "undefined:undefined"
+        },
+        {
+          "opcode": 52,
+          "mode": "reader-throw",
+          "events": [
+            "read:value"
+          ],
+          "keys": null,
+          "error": "number:53",
+          "returned": "undefined:undefined"
+        },
+        {
+          "opcode": 52,
+          "mode": "store-throw",
+          "events": [
+            "read:value",
+            "store"
+          ],
+          "keys": [
+            "2",
+            "b",
+            "a",
+            "inherited"
+          ],
+          "error": "number:53",
+          "returned": "undefined:undefined"
+        }
+      ],
+      "opcode": 52,
+      "source": "function(n,e,a,v,i,o){var v=e(n),i=[];for(var o in v)i.push(o);a(n,i)}"
+    }
+  ],
+  "limitation": "Original enumeration handler with ordinary inputs and controlled mutable Array.prototype.push. Proxy trap scheduling remains a runtime-specific host responsibility; no complete object/browser host or application run.",
+  "original_runtimes": [
+    "Node",
+    "goja",
+    "Frida QJS (non-strict Function context)"
+  ],
+  "reference_sha256": "2273a255ca6d48407b53a138b76380e9b0ac9ceeeb4208570194dce5fea6d2f0",
+  "runtime_sha256": {
+    "frida.json": "a4a6e146d21888609bfa423847167884f780c07d149ebde0d55812d42071e6fb",
+    "goja.json": "c4b252874254d1177e1e9ebaee7a7e67d4f8d3a2f363fe5e0893db6e5e83043e",
+    "node.json": "c4b252874254d1177e1e9ebaee7a7e67d4f8d3a2f363fe5e0893db6e5e83043e"
+  },
+  "script_sha256": "3b6c59b95692bd57269220e9d2aa0f3bd99022faaf146b0e056786bec06d1ad2",
+  "source_sha256": "9fd92d127eed8bbef45722d431f6d50306b5300ba0c4fefd75cde4f9bae9e88f"
+}

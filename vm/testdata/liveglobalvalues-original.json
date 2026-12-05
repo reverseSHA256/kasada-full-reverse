@@ -1,0 +1,73 @@
+{
+  "baseline": "node",
+  "engine_differences": [
+    {
+      "engine": "goja",
+      "name": "NaN",
+      "node": {
+        "configurable": false,
+        "enumerable": false,
+        "has_getter": false,
+        "kind": "number",
+        "name": "NaN",
+        "number_bits": "7ff8000000000000",
+        "present": true,
+        "self_inequality": true,
+        "text": "NaN",
+        "writable": false
+      },
+      "observed": {
+        "configurable": false,
+        "enumerable": false,
+        "has_getter": false,
+        "kind": "number",
+        "name": "NaN",
+        "number_bits": "7ff8000000000001",
+        "present": true,
+        "self_inequality": true,
+        "text": "NaN",
+        "writable": false
+      }
+    }
+  ],
+  "goja_sha256": "156b576aeb2c67263ec22810db0d97e843a9651bdbb98c7640676e3e316a0f5b",
+  "node_sha256": "fd2620bbc4b72d16f3e60f5d5b98ac3436e8e4c50dc42feffa0ce9a67a5a9240",
+  "results": [
+    {
+      "configurable": false,
+      "enumerable": false,
+      "has_getter": false,
+      "kind": "number",
+      "name": "NaN",
+      "number_bits": "7ff8000000000000",
+      "present": true,
+      "self_inequality": true,
+      "text": "NaN",
+      "writable": false
+    },
+    {
+      "configurable": false,
+      "enumerable": false,
+      "has_getter": false,
+      "kind": "number",
+      "name": "Infinity",
+      "number_bits": "7ff0000000000000",
+      "present": true,
+      "self_inequality": false,
+      "text": "Infinity",
+      "writable": false
+    },
+    {
+      "configurable": false,
+      "enumerable": false,
+      "has_getter": false,
+      "kind": "undefined",
+      "name": "undefined",
+      "number_bits": null,
+      "present": true,
+      "self_inequality": false,
+      "text": "undefined",
+      "writable": false
+    }
+  ]
+}

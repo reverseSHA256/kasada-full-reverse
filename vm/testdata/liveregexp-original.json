@@ -1,0 +1,7081 @@
+{
+  "expected_results_runtime": "node.json",
+  "handlers": [
+    {
+      "cases": [
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "store"
+          ],
+          "mode": "construct-empty",
+          "opcode": 122,
+          "outputs": [
+            {
+              "kind": "object"
+            }
+          ],
+          "regexp": {
+            "flags": {
+              "kind": "string",
+              "units": []
+            },
+            "lastIndex": {
+              "kind": "number",
+              "value": 0
+            },
+            "source": {
+              "kind": "string",
+              "units": [
+                40,
+                63,
+                58,
+                41
+              ]
+            }
+          },
+          "result": {
+            "kind": "object"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "store"
+          ],
+          "mode": "construct-source",
+          "opcode": 122,
+          "outputs": [
+            {
+              "kind": "object"
+            }
+          ],
+          "regexp": {
+            "flags": {
+              "kind": "string",
+              "units": [
+                103,
+                105
+              ]
+            },
+            "lastIndex": {
+              "kind": "number",
+              "value": 0
+            },
+            "source": {
+              "kind": "string",
+              "units": [
+                97,
+                92,
+                47,
+                98,
+                92,
+                110
+              ]
+            }
+          },
+          "result": {
+            "kind": "object"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "store"
+          ],
+          "mode": "construct-unicode",
+          "opcode": 122,
+          "outputs": [
+            {
+              "kind": "object"
+            }
+          ],
+          "regexp": {
+            "flags": {
+              "kind": "string",
+              "units": [
+                117
+              ]
+            },
+            "lastIndex": {
+              "kind": "number",
+              "value": 0
+            },
+            "source": {
+              "kind": "string",
+              "units": [
+                55357,
+                56832
+              ]
+            }
+          },
+          "result": {
+            "kind": "object"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "error:SyntaxError",
+          "events": [
+            "read:value",
+            "read:value"
+          ],
+          "mode": "construct-invalid-pattern",
+          "opcode": 122,
+          "outputs": [],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "error:SyntaxError",
+          "events": [
+            "read:value",
+            "read:value"
+          ],
+          "mode": "construct-duplicate-flags",
+          "opcode": 122,
+          "outputs": [],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "error:SyntaxError",
+          "events": [
+            "read:value",
+            "read:value"
+          ],
+          "mode": "construct-invalid-flags",
+          "opcode": 122,
+          "outputs": [],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value"
+          ],
+          "mode": "construct-symbol",
+          "opcode": 122,
+          "outputs": [],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "pattern:string",
+            "flags:string",
+            "store"
+          ],
+          "mode": "construct-coercion",
+          "opcode": 122,
+          "outputs": [
+            {
+              "kind": "object"
+            }
+          ],
+          "regexp": {
+            "flags": {
+              "kind": "string",
+              "units": [
+                103
+              ]
+            },
+            "lastIndex": {
+              "kind": "number",
+              "value": 0
+            },
+            "source": {
+              "kind": "string",
+              "units": [
+                97
+              ]
+            }
+          },
+          "result": {
+            "kind": "object"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "flags:string"
+          ],
+          "mode": "construct-flags-throw",
+          "opcode": 122,
+          "outputs": [],
+          "result": {
+            "kind": "undefined"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "store"
+          ],
+          "mode": "construct-clone",
+          "opcode": 122,
+          "outputs": [
+            {
+              "kind": "object"
+            }
+          ],
+          "regexp": {
+            "flags": {
+              "kind": "string",
+              "units": [
+                103,
+                105
+              ]
+            },
+            "lastIndex": {
+              "kind": "number",
+              "value": 0
+            },
+            "source": {
+              "kind": "string",
+              "units": [
+                97
+              ]
+            }
+          },
+          "result": {
+            "kind": "object"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "store"
+          ],
+          "mode": "construct-clone-flags",
+          "opcode": 122,
+          "outputs": [
+            {
+              "kind": "object"
+            }
+          ],
+          "regexp": {
+            "flags": {
+              "kind": "string",
+              "units": [
+                109
+              ]
+            },
+            "lastIndex": {
+              "kind": "number",
+              "value": 0
+            },
+            "source": {
+              "kind": "string",
+              "units": [
+                97
+              ]
+            }
+          },
+          "result": {
+            "kind": "object"
+          }
+        },
+        {
+          "consumed": 2,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "source:get",
+            "flags:get",
+            "store"
+          ],
+          "mode": "construct-custom-match",
+          "opcode": 122,
+          "outputs": [
+            {
+              "kind": "object"
+            }
+          ],
+          "regexp": {
+            "flags": {
+              "kind": "string",
+              "units": [
+                103
+              ]
+            },
+            "lastIndex": {
+              "kind": "number",
+              "value": 0
+            },
+            "source": {
+              "kind": "string",
+              "units": [
+                97
+              ]
+            }
+          },
+          "result": {
+            "kind": "object"
+          }
+        }
+      ],
+      "opcode": 122,
+      "source": "function(n,e,a,v,i,o){a(n,new RegExp(e(n),e(n)))}"
+    },
+    {
+      "cases": [
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "replace-simple",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "string",
+              "units": [
+                97,
+                88,
+                32,
+                97,
+                98,
+                99
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "replace-no-match",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "string",
+              "units": [
+                97,
+                98,
+                99,
+                32,
+                97,
+                98,
+                99
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "replace-empty-search",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "string",
+              "units": [
+                88,
+                97,
+                98,
+                99,
+                32,
+                97,
+                98,
+                99
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "replace-tokens",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "string",
+              "units": [
+                97,
+                91,
+                36,
+                93,
+                91,
+                98,
+                99,
+                93,
+                91,
+                97,
+                93,
+                91,
+                32,
+                97,
+                98,
+                99,
+                93,
+                91,
+                36,
+                49,
+                93,
+                91,
+                36,
+                48,
+                49,
+                93,
+                32,
+                97,
+                98,
+                99
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "replace-surrogate",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "string",
+              "units": [
+                88,
+                56832
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "replace-undefined",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "string",
+              "units": [
+                97,
+                32,
+                117,
+                110,
+                100,
+                101,
+                102,
+                105,
+                110,
+                101,
+                100,
+                32,
+                98
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "replace-symbol",
+          "opcode": 167,
+          "outputs": [],
+          "result": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "replacement:string"
+          ],
+          "mode": "replace-no-match-coercion",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "string",
+              "units": [
+                97,
+                98,
+                99,
+                32,
+                97,
+                98,
+                99
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "receiver:string"
+          ],
+          "mode": "replace-receiver-object",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "string",
+              "units": [
+                97,
+                88
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "search:string"
+          ],
+          "mode": "replace-search-object",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "string",
+              "units": [
+                97,
+                88,
+                32,
+                97,
+                98,
+                99
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "callback:undefined",
+            {
+              "args": [
+                {
+                  "kind": "string",
+                  "units": [
+                    98,
+                    99
+                  ]
+                },
+                {
+                  "kind": "number",
+                  "value": 1
+                },
+                {
+                  "kind": "string",
+                  "units": [
+                    97,
+                    98,
+                    99,
+                    32,
+                    97,
+                    98,
+                    99
+                  ]
+                }
+              ]
+            },
+            "callback-result:string"
+          ],
+          "mode": "replace-function",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "string",
+              "units": [
+                97,
+                88,
+                32,
+                97,
+                98,
+                99
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "callback:undefined"
+          ],
+          "mode": "replace-function-throws",
+          "opcode": 167,
+          "outputs": [],
+          "result": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "hook:true:true"
+          ],
+          "mode": "replace-symbol-hook",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "number",
+              "value": 73
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "hook:get",
+            "hook:invoke"
+          ],
+          "mode": "replace-symbol-getter",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "string",
+              "units": [
+                99,
+                117,
+                115,
+                116,
+                111,
+                109
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "hook:get"
+          ],
+          "mode": "replace-invalid-hook",
+          "opcode": 167,
+          "outputs": [],
+          "result": []
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "mode": "replace-null-receiver",
+          "opcode": 167,
+          "outputs": [],
+          "result": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "replace-regex-first",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "string",
+              "units": [
+                97,
+                88,
+                32,
+                97,
+                98
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "replace-regex-global",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "string",
+              "units": [
+                97,
+                88,
+                32,
+                97,
+                88
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "replace-regex-captures",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "string",
+              "units": [
+                58,
+                97,
+                58,
+                97,
+                58,
+                36,
+                32,
+                98,
+                58,
+                97,
+                58,
+                97,
+                98,
+                58,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "replace-regex-named",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "string",
+              "units": [
+                97,
+                58,
+                32,
+                97,
+                58,
+                98
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "replace-regex-zero",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "string",
+              "units": [
+                45,
+                55357,
+                45,
+                56832,
+                45
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "replace-regex-unicode-zero",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "string",
+              "units": [
+                45,
+                55357,
+                56832,
+                45
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "callback:undefined",
+            {
+              "args": [
+                {
+                  "kind": "string",
+                  "units": [
+                    97
+                  ]
+                },
+                {
+                  "kind": "string",
+                  "units": [
+                    97
+                  ]
+                },
+                {
+                  "kind": "undefined"
+                },
+                {
+                  "kind": "number",
+                  "value": 0
+                },
+                {
+                  "kind": "string",
+                  "units": [
+                    97,
+                    32,
+                    97,
+                    98
+                  ]
+                }
+              ]
+            },
+            "callback:undefined",
+            {
+              "args": [
+                {
+                  "kind": "string",
+                  "units": [
+                    97,
+                    98
+                  ]
+                },
+                {
+                  "kind": "string",
+                  "units": [
+                    97
+                  ]
+                },
+                {
+                  "kind": "string",
+                  "units": [
+                    98
+                  ]
+                },
+                {
+                  "kind": "number",
+                  "value": 2
+                },
+                {
+                  "kind": "string",
+                  "units": [
+                    97,
+                    32,
+                    97,
+                    98
+                  ]
+                }
+              ]
+            }
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "replace-regex-function",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "string",
+              "units": [
+                88,
+                32,
+                88
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "test-empty",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "boolean",
+              "value": true
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "test-nonempty",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "boolean",
+              "value": false
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "test-multiline",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "boolean",
+              "value": true
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "test-dot-line",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "boolean",
+              "value": false
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "test-dotall",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "boolean",
+              "value": true
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "test-ignorecase",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "boolean",
+              "value": true
+            }
+          ]
+        },
+        {
+          "consumed": 9,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 1
+          },
+          "mode": "test-global-repeat",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "boolean",
+              "value": true
+            },
+            {
+              "kind": "boolean",
+              "value": false
+            },
+            {
+              "kind": "boolean",
+              "value": true
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 2
+          },
+          "mode": "test-sticky-pass",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "boolean",
+              "value": true
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "test-sticky-fail",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "boolean",
+              "value": false
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "test-global-past-end",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "boolean",
+              "value": false
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "index:convert"
+          ],
+          "lastIndex": {
+            "kind": "object"
+          },
+          "mode": "test-lastIndex-object",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "boolean",
+              "value": true
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "number:53",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "index:convert"
+          ],
+          "lastIndex": {
+            "kind": "object"
+          },
+          "mode": "test-lastIndex-throws",
+          "opcode": 167,
+          "outputs": [],
+          "result": []
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "test-readonly-index",
+          "opcode": 167,
+          "outputs": [],
+          "result": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "exec:a"
+          ],
+          "lastIndex": {
+            "kind": "undefined"
+          },
+          "mode": "test-exec-override",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "boolean",
+              "value": true
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "exec:a"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "test-exec-null",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "boolean",
+              "value": false
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "exec:a"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "test-exec-primitive",
+          "opcode": 167,
+          "outputs": [],
+          "result": []
+        },
+        {
+          "consumed": 3,
+          "error": "error:TypeError",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "input:string"
+          ],
+          "lastIndex": {
+            "kind": "undefined"
+          },
+          "mode": "test-generic-invalid",
+          "opcode": 167,
+          "outputs": [],
+          "result": []
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "input:string"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "test-input-coercion",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "kind": "boolean",
+              "value": true
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "exec-captures",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "groups": {
+                "kind": "undefined"
+              },
+              "index": {
+                "kind": "number",
+                "value": 0
+              },
+              "input": {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              "kind": "array",
+              "values": [
+                {
+                  "kind": "string",
+                  "units": [
+                    97
+                  ]
+                },
+                {
+                  "kind": "string",
+                  "units": [
+                    97
+                  ]
+                },
+                {
+                  "kind": "undefined"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 1
+          },
+          "mode": "exec-named-indices",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "groups": {
+                "name": {
+                  "kind": "string",
+                  "units": [
+                    97
+                  ]
+                }
+              },
+              "index": {
+                "kind": "number",
+                "value": 0
+              },
+              "indices": {
+                "groups": {
+                  "name": {
+                    "kind": "object"
+                  }
+                },
+                "kind": "array",
+                "values": [
+                  {
+                    "kind": "array",
+                    "values": [
+                      {
+                        "kind": "number",
+                        "value": 0
+                      },
+                      {
+                        "kind": "number",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "array",
+                    "values": [
+                      {
+                        "kind": "number",
+                        "value": 0
+                      },
+                      {
+                        "kind": "number",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "undefined"
+                  }
+                ]
+              },
+              "input": {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              "kind": "array",
+              "values": [
+                {
+                  "kind": "string",
+                  "units": [
+                    97
+                  ]
+                },
+                {
+                  "kind": "string",
+                  "units": [
+                    97
+                  ]
+                },
+                {
+                  "kind": "undefined"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "exec-dot-astral",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "groups": {
+                "kind": "undefined"
+              },
+              "index": {
+                "kind": "number",
+                "value": 0
+              },
+              "input": {
+                "kind": "string",
+                "units": [
+                  55357,
+                  56832
+                ]
+              },
+              "kind": "array",
+              "values": [
+                {
+                  "kind": "string",
+                  "units": [
+                    55357
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "exec-dot-unicode",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "groups": {
+                "kind": "undefined"
+              },
+              "index": {
+                "kind": "number",
+                "value": 0
+              },
+              "input": {
+                "kind": "string",
+                "units": [
+                  55357,
+                  56832
+                ]
+              },
+              "kind": "array",
+              "values": [
+                {
+                  "kind": "string",
+                  "units": [
+                    55357,
+                    56832
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 2
+          },
+          "mode": "exec-mid-surrogate",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "groups": {
+                "kind": "undefined"
+              },
+              "index": {
+                "kind": "number",
+                "value": 0
+              },
+              "input": {
+                "kind": "string",
+                "units": [
+                  55357,
+                  56832
+                ]
+              },
+              "kind": "array",
+              "values": [
+                {
+                  "kind": "string",
+                  "units": [
+                    55357,
+                    56832
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "exec-backreference",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "groups": {
+                "kind": "undefined"
+              },
+              "index": {
+                "kind": "number",
+                "value": 0
+              },
+              "input": {
+                "kind": "string",
+                "units": [
+                  97,
+                  97
+                ]
+              },
+              "kind": "array",
+              "values": [
+                {
+                  "kind": "string",
+                  "units": [
+                    97,
+                    97
+                  ]
+                },
+                {
+                  "kind": "string",
+                  "units": [
+                    97
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "consumed": 3,
+          "error": "",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          },
+          "mode": "exec-lookbehind",
+          "opcode": 167,
+          "outputs": [],
+          "result": [
+            {
+              "groups": {
+                "kind": "undefined"
+              },
+              "index": {
+                "kind": "number",
+                "value": 1
+              },
+              "input": {
+                "kind": "string",
+                "units": [
+                  97,
+                  98
+                ]
+              },
+              "kind": "array",
+              "values": [
+                {
+                  "kind": "string",
+                  "units": [
+                    98
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "opcode": 167,
+      "source": "function(n,e,a,v,i,o){var r=e(n),l=e(n),u=e(n),_=o[4];if(l[_]\u0026\u0026l[_].u===l){var h;n.R=[l[_].X,{_:r,T:l,R:n.R,v:[],O:l[_].O,I:(h=n.s)===null||h===void 0?void 0:h.get(l[_].I)},void 0,function(){return arguments}.apply(void 0,u)];for(var t=0;t\u003cu.length;t++)n.R.push(u[t])}else n.R[2]=l.apply(r,u)}"
+    }
+  ],
+  "limitation": "Original RegExp construction and native String.replace/RegExp.test/exec through original handlers. Node baseline; entire other-runtime profiles retained. UTF-16, substitution/capture data and observable coercion/callback order remain explicit. Synthetic inputs, not browser/SDK/header completion or full exotic/Unicode-set regex coverage.",
+  "original_runtimes": [
+    "Node",
+    "goja",
+    "Frida QJS (non-strict Function context)"
+  ],
+  "reference_sha256": "2273a255ca6d48407b53a138b76380e9b0ac9ceeeb4208570194dce5fea6d2f0",
+  "runtime_comparison": "Profiles are separate original observations. No equivalence across runtimes is asserted; Go compares every field with the explicit Node baseline.",
+  "runtime_profiles": {
+    "frida.json": [
+      {
+        "opcode": 122,
+        "mode": "construct-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              40,
+              63,
+              58,
+              41
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": []
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-source",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              97,
+              92,
+              47,
+              98,
+              92,
+              110
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": [
+              103,
+              105
+            ]
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-unicode",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              55357,
+              56832
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": [
+              117
+            ]
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-invalid-pattern",
+        "events": [
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "error": "error:SyntaxError",
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-duplicate-flags",
+        "events": [
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "error": "error:SyntaxError",
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-invalid-flags",
+        "events": [
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "error": "error:SyntaxError",
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-symbol",
+        "events": [
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "error": "error:TypeError",
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-coercion",
+        "events": [
+          "read:value",
+          "read:value",
+          "pattern:string",
+          "flags:string",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              97
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": [
+              103
+            ]
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-flags-throw",
+        "events": [
+          "read:value",
+          "read:value",
+          "flags:string"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "error": "number:53",
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-clone",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              97
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": [
+              103,
+              105
+            ]
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-clone-flags",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              97
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": [
+              109
+            ]
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-custom-match",
+        "events": [
+          "read:value",
+          "read:value",
+          "source:get",
+          "flags:get",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              97
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": [
+              103
+            ]
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-simple",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              88,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-no-match",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              98,
+              99,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-empty-search",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              88,
+              97,
+              98,
+              99,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-tokens",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              91,
+              36,
+              93,
+              91,
+              98,
+              99,
+              93,
+              91,
+              97,
+              93,
+              91,
+              32,
+              97,
+              98,
+              99,
+              93,
+              91,
+              36,
+              49,
+              93,
+              91,
+              36,
+              48,
+              49,
+              93,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-surrogate",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              88,
+              56832
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-undefined",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              32,
+              117,
+              110,
+              100,
+              101,
+              102,
+              105,
+              110,
+              101,
+              100,
+              32,
+              98
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "error:TypeError",
+        "result": []
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-no-match-coercion",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "replacement:string"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              98,
+              99,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-receiver-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "receiver:string"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              88
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-search-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "search:string"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              88,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-function",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "callback:undefined",
+          {
+            "args": [
+              {
+                "kind": "string",
+                "units": [
+                  98,
+                  99
+                ]
+              },
+              {
+                "kind": "number",
+                "value": 1
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97,
+                  98,
+                  99,
+                  32,
+                  97,
+                  98,
+                  99
+                ]
+              }
+            ]
+          },
+          "callback-result:string"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              88,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-function-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "callback:undefined"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "number:53",
+        "result": []
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-symbol-hook",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "hook:true:true"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "number",
+            "value": 73
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-symbol-getter",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "hook:get",
+          "hook:invoke"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              99,
+              117,
+              115,
+              116,
+              111,
+              109
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-invalid-hook",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "hook:get"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "error:TypeError",
+        "result": []
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-null-receiver",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "error:TypeError",
+        "result": []
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-first",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              88,
+              32,
+              97,
+              98
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-global",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              88,
+              32,
+              97,
+              88
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-captures",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              58,
+              97,
+              58,
+              97,
+              58,
+              36,
+              32,
+              98,
+              58,
+              97,
+              58,
+              97,
+              98,
+              58,
+              36
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-named",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              58,
+              32,
+              97,
+              58,
+              98
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-zero",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              45,
+              55357,
+              45,
+              56832,
+              45
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-unicode-zero",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              45,
+              55357,
+              56832,
+              45
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-function",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "callback:undefined",
+          {
+            "args": [
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              {
+                "kind": "undefined"
+              },
+              {
+                "kind": "number",
+                "value": 0
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97,
+                  32,
+                  97,
+                  98
+                ]
+              }
+            ]
+          },
+          "callback:undefined",
+          {
+            "args": [
+              {
+                "kind": "string",
+                "units": [
+                  97,
+                  98
+                ]
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              {
+                "kind": "string",
+                "units": [
+                  98
+                ]
+              },
+              {
+                "kind": "number",
+                "value": 2
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97,
+                  32,
+                  97,
+                  98
+                ]
+              }
+            ]
+          }
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              88,
+              32,
+              88
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-nonempty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": false
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-multiline",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-dot-line",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": false
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-dotall",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-ignorecase",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-global-repeat",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "read:value",
+          "read:value",
+          "read:value",
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 9,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          },
+          {
+            "kind": "boolean",
+            "value": false
+          },
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 1
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-sticky-pass",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 2
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-sticky-fail",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": false
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-global-past-end",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": false
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-lastIndex-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "index:convert"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "object"
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-lastIndex-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "index:convert"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "number:53",
+        "result": [],
+        "lastIndex": {
+          "kind": "object"
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-readonly-index",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "error:TypeError",
+        "result": [],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-exec-override",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "exec:a"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-exec-null",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "exec:a"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": false
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-exec-primitive",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "exec:a"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "error:TypeError",
+        "result": [],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-generic-invalid",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "error:TypeError",
+        "result": [],
+        "lastIndex": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-input-coercion",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "input:string"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-captures",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "array",
+            "values": [
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              {
+                "kind": "undefined"
+              }
+            ],
+            "index": {
+              "kind": "number",
+              "value": 0
+            },
+            "input": {
+              "kind": "string",
+              "units": [
+                97
+              ]
+            },
+            "groups": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-named-indices",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "array",
+            "values": [
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              {
+                "kind": "undefined"
+              }
+            ],
+            "index": {
+              "kind": "number",
+              "value": 0
+            },
+            "input": {
+              "kind": "string",
+              "units": [
+                97
+              ]
+            },
+            "groups": {
+              "name": {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              }
+            },
+            "indices": {
+              "kind": "array",
+              "values": [
+                {
+                  "kind": "array",
+                  "values": [
+                    {
+                      "kind": "number",
+                      "value": 0
+                    },
+                    {
+                      "kind": "number",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "array",
+                  "values": [
+                    {
+                      "kind": "number",
+                      "value": 0
+                    },
+                    {
+                      "kind": "number",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "undefined"
+                }
+              ],
+              "groups": {
+                "name": {
+                  "kind": "object"
+                }
+              }
+            }
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 1
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-dot-astral",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "array",
+            "values": [
+              {
+                "kind": "string",
+                "units": [
+                  55357
+                ]
+              }
+            ],
+            "index": {
+              "kind": "number",
+              "value": 0
+            },
+            "input": {
+              "kind": "string",
+              "units": [
+                55357,
+                56832
+              ]
+            },
+            "groups": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-dot-unicode",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "array",
+            "values": [
+              {
+                "kind": "string",
+                "units": [
+                  55357,
+                  56832
+                ]
+              }
+            ],
+            "index": {
+              "kind": "number",
+              "value": 0
+            },
+            "input": {
+              "kind": "string",
+              "units": [
+                55357,
+                56832
+              ]
+            },
+            "groups": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-mid-surrogate",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "array",
+            "values": [
+              {
+                "kind": "string",
+                "units": [
+                  56832
+                ]
+              }
+            ],
+            "index": {
+              "kind": "number",
+              "value": 1
+            },
+            "input": {
+              "kind": "string",
+              "units": [
+                55357,
+                56832
+              ]
+            },
+            "groups": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 2
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-backreference",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "array",
+            "values": [
+              {
+                "kind": "string",
+                "units": [
+                  97,
+                  97
+                ]
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              }
+            ],
+            "index": {
+              "kind": "number",
+              "value": 0
+            },
+            "input": {
+              "kind": "string",
+              "units": [
+                97,
+                97
+              ]
+            },
+            "groups": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-lookbehind",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "array",
+            "values": [
+              {
+                "kind": "string",
+                "units": [
+                  98
+                ]
+              }
+            ],
+            "index": {
+              "kind": "number",
+              "value": 1
+            },
+            "input": {
+              "kind": "string",
+              "units": [
+                97,
+                98
+              ]
+            },
+            "groups": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      }
+    ],
+    "goja.json": [
+      {
+        "opcode": 122,
+        "mode": "construct-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              40,
+              63,
+              58,
+              41
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": []
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-source",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              97,
+              92,
+              117,
+              48,
+              48,
+              50,
+              102,
+              98,
+              92,
+              110
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": [
+              103,
+              105
+            ]
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-unicode",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              55357,
+              56832
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": [
+              117
+            ]
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-invalid-pattern",
+        "events": [
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "error": "error:SyntaxError",
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-duplicate-flags",
+        "events": [
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "error": "error:SyntaxError",
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-invalid-flags",
+        "events": [
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "error": "error:SyntaxError",
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-symbol",
+        "events": [
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "error": "error:TypeError",
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-coercion",
+        "events": [
+          "read:value",
+          "read:value",
+          "pattern:string",
+          "flags:string",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              97
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": [
+              103
+            ]
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-flags-throw",
+        "events": [
+          "read:value",
+          "read:value",
+          "flags:string"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "error": "number:53",
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-clone",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              97
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": [
+              103,
+              105
+            ]
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-clone-flags",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              97
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": [
+              109
+            ]
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-custom-match",
+        "events": [
+          "read:value",
+          "read:value",
+          "source:get",
+          "flags:get",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              97
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": [
+              103
+            ]
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-simple",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              88,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-no-match",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              98,
+              99,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-empty-search",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              88,
+              97,
+              98,
+              99,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-tokens",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              91,
+              36,
+              93,
+              91,
+              98,
+              99,
+              93,
+              91,
+              97,
+              93,
+              91,
+              32,
+              97,
+              98,
+              99,
+              93,
+              91,
+              36,
+              49,
+              93,
+              91,
+              36,
+              48,
+              49,
+              93,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-surrogate",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              88,
+              56832
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-undefined",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              32,
+              117,
+              110,
+              100,
+              101,
+              102,
+              105,
+              110,
+              101,
+              100,
+              32,
+              98
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "error:TypeError",
+        "result": []
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-no-match-coercion",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "replacement:string"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              98,
+              99,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-receiver-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "receiver:string"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              88
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-search-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "search:string"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              88,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-function",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "callback:undefined",
+          {
+            "args": [
+              {
+                "kind": "string",
+                "units": [
+                  98,
+                  99
+                ]
+              },
+              {
+                "kind": "number",
+                "value": 1
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97,
+                  98,
+                  99,
+                  32,
+                  97,
+                  98,
+                  99
+                ]
+              }
+            ]
+          },
+          "callback-result:string"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              88,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-function-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "callback:undefined"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "number:53",
+        "result": []
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-symbol-hook",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "hook:true:true"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "number",
+            "value": 73
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-symbol-getter",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "hook:get",
+          "hook:invoke"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              99,
+              117,
+              115,
+              116,
+              111,
+              109
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-invalid-hook",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "hook:get"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "error:TypeError",
+        "result": []
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-null-receiver",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "error:TypeError",
+        "result": []
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-first",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              88,
+              32,
+              97,
+              98
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-global",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              88,
+              32,
+              97,
+              88
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-captures",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              58,
+              97,
+              58,
+              97,
+              58,
+              36,
+              32,
+              98,
+              58,
+              97,
+              58,
+              97,
+              98,
+              58,
+              36
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-named",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              58,
+              32,
+              97,
+              58,
+              98
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-zero",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              45,
+              55357,
+              45,
+              56832,
+              45
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-unicode-zero",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              45,
+              55357,
+              56832,
+              45
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-function",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "callback:undefined",
+          {
+            "args": [
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              {
+                "kind": "undefined"
+              },
+              {
+                "kind": "number",
+                "value": 0
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97,
+                  32,
+                  97,
+                  98
+                ]
+              }
+            ]
+          },
+          "callback:undefined",
+          {
+            "args": [
+              {
+                "kind": "string",
+                "units": [
+                  97,
+                  98
+                ]
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              {
+                "kind": "string",
+                "units": [
+                  98
+                ]
+              },
+              {
+                "kind": "number",
+                "value": 2
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97,
+                  32,
+                  97,
+                  98
+                ]
+              }
+            ]
+          }
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              88,
+              32,
+              88
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-nonempty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": false
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-multiline",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-dot-line",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": false
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-dotall",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-ignorecase",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-global-repeat",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "read:value",
+          "read:value",
+          "read:value",
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 9,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          },
+          {
+            "kind": "boolean",
+            "value": false
+          },
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 1
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-sticky-pass",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 2
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-sticky-fail",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": false
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-global-past-end",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": false
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-lastIndex-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "index:convert"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "object"
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-lastIndex-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "index:convert"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "number:53",
+        "result": [],
+        "lastIndex": {
+          "kind": "object"
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-readonly-index",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "error:TypeError",
+        "result": [],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-exec-override",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "error:TypeError",
+        "result": [],
+        "lastIndex": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-exec-null",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-exec-primitive",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-generic-invalid",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "error:TypeError",
+        "result": [],
+        "lastIndex": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-input-coercion",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "input:string"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-captures",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "array",
+            "values": [
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              {
+                "kind": "undefined"
+              }
+            ],
+            "index": {
+              "kind": "number",
+              "value": 0
+            },
+            "input": {
+              "kind": "string",
+              "units": [
+                97
+              ]
+            },
+            "groups": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-named-indices",
+        "setup_error": "error:SyntaxError"
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-dot-astral",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "array",
+            "values": [
+              {
+                "kind": "string",
+                "units": [
+                  55357
+                ]
+              }
+            ],
+            "index": {
+              "kind": "number",
+              "value": 0
+            },
+            "input": {
+              "kind": "string",
+              "units": [
+                55357,
+                56832
+              ]
+            },
+            "groups": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-dot-unicode",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "array",
+            "values": [
+              {
+                "kind": "string",
+                "units": [
+                  55357,
+                  56832
+                ]
+              }
+            ],
+            "index": {
+              "kind": "number",
+              "value": 0
+            },
+            "input": {
+              "kind": "string",
+              "units": [
+                55357,
+                56832
+              ]
+            },
+            "groups": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-mid-surrogate",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "null"
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-backreference",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "array",
+            "values": [
+              {
+                "kind": "string",
+                "units": [
+                  97,
+                  97
+                ]
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              }
+            ],
+            "index": {
+              "kind": "number",
+              "value": 0
+            },
+            "input": {
+              "kind": "string",
+              "units": [
+                97,
+                97
+              ]
+            },
+            "groups": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-lookbehind",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "array",
+            "values": [
+              {
+                "kind": "string",
+                "units": [
+                  98
+                ]
+              }
+            ],
+            "index": {
+              "kind": "number",
+              "value": 1
+            },
+            "input": {
+              "kind": "string",
+              "units": [
+                97,
+                98
+              ]
+            },
+            "groups": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      }
+    ],
+    "node.json": [
+      {
+        "opcode": 122,
+        "mode": "construct-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              40,
+              63,
+              58,
+              41
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": []
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-source",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              97,
+              92,
+              47,
+              98,
+              92,
+              110
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": [
+              103,
+              105
+            ]
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-unicode",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              55357,
+              56832
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": [
+              117
+            ]
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-invalid-pattern",
+        "events": [
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "error": "error:SyntaxError",
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-duplicate-flags",
+        "events": [
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "error": "error:SyntaxError",
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-invalid-flags",
+        "events": [
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "error": "error:SyntaxError",
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-symbol",
+        "events": [
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "error": "error:TypeError",
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-coercion",
+        "events": [
+          "read:value",
+          "read:value",
+          "pattern:string",
+          "flags:string",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              97
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": [
+              103
+            ]
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-flags-throw",
+        "events": [
+          "read:value",
+          "read:value",
+          "flags:string"
+        ],
+        "outputs": [],
+        "consumed": 2,
+        "error": "number:53",
+        "result": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-clone",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              97
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": [
+              103,
+              105
+            ]
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-clone-flags",
+        "events": [
+          "read:value",
+          "read:value",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              97
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": [
+              109
+            ]
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 122,
+        "mode": "construct-custom-match",
+        "events": [
+          "read:value",
+          "read:value",
+          "source:get",
+          "flags:get",
+          "store"
+        ],
+        "outputs": [
+          {
+            "kind": "object"
+          }
+        ],
+        "consumed": 2,
+        "error": "",
+        "result": {
+          "kind": "object"
+        },
+        "regexp": {
+          "source": {
+            "kind": "string",
+            "units": [
+              97
+            ]
+          },
+          "flags": {
+            "kind": "string",
+            "units": [
+              103
+            ]
+          },
+          "lastIndex": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-simple",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              88,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-no-match",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              98,
+              99,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-empty-search",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              88,
+              97,
+              98,
+              99,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-tokens",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              91,
+              36,
+              93,
+              91,
+              98,
+              99,
+              93,
+              91,
+              97,
+              93,
+              91,
+              32,
+              97,
+              98,
+              99,
+              93,
+              91,
+              36,
+              49,
+              93,
+              91,
+              36,
+              48,
+              49,
+              93,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-surrogate",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              88,
+              56832
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-undefined",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              32,
+              117,
+              110,
+              100,
+              101,
+              102,
+              105,
+              110,
+              101,
+              100,
+              32,
+              98
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-symbol",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "error:TypeError",
+        "result": []
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-no-match-coercion",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "replacement:string"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              98,
+              99,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-receiver-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "receiver:string"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              88
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-search-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "search:string"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              88,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-function",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "callback:undefined",
+          {
+            "args": [
+              {
+                "kind": "string",
+                "units": [
+                  98,
+                  99
+                ]
+              },
+              {
+                "kind": "number",
+                "value": 1
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97,
+                  98,
+                  99,
+                  32,
+                  97,
+                  98,
+                  99
+                ]
+              }
+            ]
+          },
+          "callback-result:string"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              88,
+              32,
+              97,
+              98,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-function-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "callback:undefined"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "number:53",
+        "result": []
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-symbol-hook",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "hook:true:true"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "number",
+            "value": 73
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-symbol-getter",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "hook:get",
+          "hook:invoke"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              99,
+              117,
+              115,
+              116,
+              111,
+              109
+            ]
+          }
+        ]
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-invalid-hook",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "hook:get"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "error:TypeError",
+        "result": []
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-null-receiver",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "error:TypeError",
+        "result": []
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-first",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              88,
+              32,
+              97,
+              98
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-global",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              88,
+              32,
+              97,
+              88
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-captures",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              58,
+              97,
+              58,
+              97,
+              58,
+              36,
+              32,
+              98,
+              58,
+              97,
+              58,
+              97,
+              98,
+              58,
+              36
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-named",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              97,
+              58,
+              32,
+              97,
+              58,
+              98
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-zero",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              45,
+              55357,
+              45,
+              56832,
+              45
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-unicode-zero",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              45,
+              55357,
+              56832,
+              45
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "replace-regex-function",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "callback:undefined",
+          {
+            "args": [
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              {
+                "kind": "undefined"
+              },
+              {
+                "kind": "number",
+                "value": 0
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97,
+                  32,
+                  97,
+                  98
+                ]
+              }
+            ]
+          },
+          "callback:undefined",
+          {
+            "args": [
+              {
+                "kind": "string",
+                "units": [
+                  97,
+                  98
+                ]
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              {
+                "kind": "string",
+                "units": [
+                  98
+                ]
+              },
+              {
+                "kind": "number",
+                "value": 2
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97,
+                  32,
+                  97,
+                  98
+                ]
+              }
+            ]
+          }
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "string",
+            "units": [
+              88,
+              32,
+              88
+            ]
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-empty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-nonempty",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": false
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-multiline",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-dot-line",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": false
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-dotall",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-ignorecase",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-global-repeat",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "read:value",
+          "read:value",
+          "read:value",
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 9,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          },
+          {
+            "kind": "boolean",
+            "value": false
+          },
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 1
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-sticky-pass",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 2
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-sticky-fail",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": false
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-global-past-end",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": false
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-lastIndex-object",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "index:convert"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "object"
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-lastIndex-throws",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "index:convert"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "number:53",
+        "result": [],
+        "lastIndex": {
+          "kind": "object"
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-readonly-index",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "error:TypeError",
+        "result": [],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-exec-override",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "exec:a"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-exec-null",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "exec:a"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": false
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-exec-primitive",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "exec:a"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "error:TypeError",
+        "result": [],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-generic-invalid",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "input:string"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "error:TypeError",
+        "result": [],
+        "lastIndex": {
+          "kind": "undefined"
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "test-input-coercion",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value",
+          "input:string"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "boolean",
+            "value": true
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-captures",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "array",
+            "values": [
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              {
+                "kind": "undefined"
+              }
+            ],
+            "index": {
+              "kind": "number",
+              "value": 0
+            },
+            "input": {
+              "kind": "string",
+              "units": [
+                97
+              ]
+            },
+            "groups": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-named-indices",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "array",
+            "values": [
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              },
+              {
+                "kind": "undefined"
+              }
+            ],
+            "index": {
+              "kind": "number",
+              "value": 0
+            },
+            "input": {
+              "kind": "string",
+              "units": [
+                97
+              ]
+            },
+            "groups": {
+              "name": {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              }
+            },
+            "indices": {
+              "kind": "array",
+              "values": [
+                {
+                  "kind": "array",
+                  "values": [
+                    {
+                      "kind": "number",
+                      "value": 0
+                    },
+                    {
+                      "kind": "number",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "array",
+                  "values": [
+                    {
+                      "kind": "number",
+                      "value": 0
+                    },
+                    {
+                      "kind": "number",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "undefined"
+                }
+              ],
+              "groups": {
+                "name": {
+                  "kind": "object"
+                }
+              }
+            }
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 1
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-dot-astral",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "array",
+            "values": [
+              {
+                "kind": "string",
+                "units": [
+                  55357
+                ]
+              }
+            ],
+            "index": {
+              "kind": "number",
+              "value": 0
+            },
+            "input": {
+              "kind": "string",
+              "units": [
+                55357,
+                56832
+              ]
+            },
+            "groups": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-dot-unicode",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "array",
+            "values": [
+              {
+                "kind": "string",
+                "units": [
+                  55357,
+                  56832
+                ]
+              }
+            ],
+            "index": {
+              "kind": "number",
+              "value": 0
+            },
+            "input": {
+              "kind": "string",
+              "units": [
+                55357,
+                56832
+              ]
+            },
+            "groups": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-mid-surrogate",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "array",
+            "values": [
+              {
+                "kind": "string",
+                "units": [
+                  55357,
+                  56832
+                ]
+              }
+            ],
+            "index": {
+              "kind": "number",
+              "value": 0
+            },
+            "input": {
+              "kind": "string",
+              "units": [
+                55357,
+                56832
+              ]
+            },
+            "groups": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 2
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-backreference",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "array",
+            "values": [
+              {
+                "kind": "string",
+                "units": [
+                  97,
+                  97
+                ]
+              },
+              {
+                "kind": "string",
+                "units": [
+                  97
+                ]
+              }
+            ],
+            "index": {
+              "kind": "number",
+              "value": 0
+            },
+            "input": {
+              "kind": "string",
+              "units": [
+                97,
+                97
+              ]
+            },
+            "groups": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      },
+      {
+        "opcode": 167,
+        "mode": "exec-lookbehind",
+        "events": [
+          "read:value",
+          "read:value",
+          "read:value"
+        ],
+        "outputs": [],
+        "consumed": 3,
+        "error": "",
+        "result": [
+          {
+            "kind": "array",
+            "values": [
+              {
+                "kind": "string",
+                "units": [
+                  98
+                ]
+              }
+            ],
+            "index": {
+              "kind": "number",
+              "value": 1
+            },
+            "input": {
+              "kind": "string",
+              "units": [
+                97,
+                98
+              ]
+            },
+            "groups": {
+              "kind": "undefined"
+            }
+          }
+        ],
+        "lastIndex": {
+          "kind": "number",
+          "value": 0
+        }
+      }
+    ]
+  },
+  "runtime_sha256": {
+    "frida.json": "966f7d19a8dc140fcfe2e8b483bcb55f6d97a17312c4cc324ab9dd9db42d4a82",
+    "goja.json": "d7436ef01bf4d540b4c3c4237f03735e7f086feee204aae5d8606c73d3cd79fd",
+    "node.json": "69ca551d184e42c19ecf86e1e0bbfbb86f745457489d9b3a1d17ffdf3be3b1f4"
+  },
+  "script_sha256": "e6738eb4de04ee741a86aee07a60fd7e5dfc4b2d1fe60a359b9d2b93220f3548",
+  "source_sha256": "9fd92d127eed8bbef45722d431f6d50306b5300ba0c4fefd75cde4f9bae9e88f"
+}

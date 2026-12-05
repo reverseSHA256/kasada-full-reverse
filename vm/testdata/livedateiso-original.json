@@ -1,0 +1,302 @@
+[
+  {
+    "engine": "v24.21.0",
+    "zone": "UTC",
+    "cases": [
+      {
+        "text": "1883-07-15T00:00:00",
+        "time": "-2728598400000",
+        "offset": "0",
+        "string": "Sun Jul 15 1883 00:00:00 GMT+0000 (Coordinated Universal Time)"
+      },
+      {
+        "text": "1900-01-01T00:00:00",
+        "time": "-2208988800000",
+        "offset": "0",
+        "string": "Mon Jan 01 1900 00:00:00 GMT+0000 (Coordinated Universal Time)"
+      },
+      {
+        "text": "1943-07-15T00:00:00",
+        "time": "-835228800000",
+        "offset": "0",
+        "string": "Thu Jul 15 1943 00:00:00 GMT+0000 (Coordinated Universal Time)"
+      },
+      {
+        "text": "2026-10-21T00:00:00",
+        "time": "1792540800000",
+        "offset": "0",
+        "string": "Wed Oct 21 2026 00:00:00 GMT+0000 (Coordinated Universal Time)"
+      },
+      {
+        "text": "1883-07-15",
+        "time": "-2728598400000",
+        "offset": "0",
+        "string": "Sun Jul 15 1883 00:00:00 GMT+0000 (Coordinated Universal Time)"
+      },
+      {
+        "text": "2026",
+        "time": "1767225600000",
+        "offset": "0",
+        "string": "Thu Jan 01 2026 00:00:00 GMT+0000 (Coordinated Universal Time)"
+      },
+      {
+        "text": "2026-10",
+        "time": "1790812800000",
+        "offset": "0",
+        "string": "Thu Oct 01 2026 00:00:00 GMT+0000 (Coordinated Universal Time)"
+      },
+      {
+        "text": "1970-01-01T00:00Z",
+        "time": "0",
+        "offset": "0",
+        "string": "Thu Jan 01 1970 00:00:00 GMT+0000 (Coordinated Universal Time)"
+      },
+      {
+        "text": "2020-02-30T00:00:00",
+        "time": "1583020800000",
+        "offset": "0",
+        "string": "Sun Mar 01 2020 00:00:00 GMT+0000 (Coordinated Universal Time)"
+      },
+      {
+        "text": "2020-01-01T24:00:00",
+        "time": "1577923200000",
+        "offset": "0",
+        "string": "Thu Jan 02 2020 00:00:00 GMT+0000 (Coordinated Universal Time)"
+      },
+      {
+        "text": "2020-01-01T00:00:00.123456",
+        "time": "1577836800123",
+        "offset": "0",
+        "string": "Wed Jan 01 2020 00:00:00 GMT+0000 (Coordinated Universal Time)"
+      },
+      {
+        "text": "2020-01-01T00:00:00+05:30",
+        "time": "1577817000000",
+        "offset": "0",
+        "string": "Tue Dec 31 2019 18:30:00 GMT+0000 (Coordinated Universal Time)"
+      },
+      {
+        "text": "2020-01-01T00:00:00-05:30",
+        "time": "1577856600000",
+        "offset": "0",
+        "string": "Wed Jan 01 2020 05:30:00 GMT+0000 (Coordinated Universal Time)"
+      },
+      {
+        "text": "2020-01-01T00:00:00Z",
+        "time": "1577836800000",
+        "offset": "0",
+        "string": "Wed Jan 01 2020 00:00:00 GMT+0000 (Coordinated Universal Time)"
+      },
+      {
+        "text": "0000-01-01T00:00:00Z",
+        "time": "-62167219200000",
+        "offset": "0",
+        "string": "Sat Jan 01 0000 00:00:00 GMT+0000 (Coordinated Universal Time)"
+      },
+      {
+        "text": "+275760-09-13T00:00:00.000Z",
+        "time": "8640000000000000",
+        "offset": "0",
+        "string": "Sat Sep 13 275760 00:00:00 GMT+0000 (Coordinated Universal Time)"
+      },
+      {
+        "text": "+275760-09-13T00:00:00.001Z",
+        "time": "NaN",
+        "offset": "NaN",
+        "string": "Invalid Date"
+      },
+      {
+        "text": "2020-13-01T00:00:00",
+        "time": "NaN",
+        "offset": "NaN",
+        "string": "Invalid Date"
+      },
+      {
+        "text": "2020-01-32T00:00:00",
+        "time": "NaN",
+        "offset": "NaN",
+        "string": "Invalid Date"
+      },
+      {
+        "text": "2020-01-01T24:01:00",
+        "time": "NaN",
+        "offset": "NaN",
+        "string": "Invalid Date"
+      },
+      {
+        "text": "2020-01-01T00:60:00",
+        "time": "NaN",
+        "offset": "NaN",
+        "string": "Invalid Date"
+      },
+      {
+        "text": "2020-01-01T00:00:60",
+        "time": "NaN",
+        "offset": "NaN",
+        "string": "Invalid Date"
+      },
+      {
+        "text": "2020-01-01T00:00:00+24:00",
+        "time": "NaN",
+        "offset": "NaN",
+        "string": "Invalid Date"
+      },
+      {
+        "text": "-000000-01-01T00:00:00Z",
+        "time": "NaN",
+        "offset": "NaN",
+        "string": "Invalid Date"
+      }
+    ]
+  },
+  {
+    "engine": "v24.21.0",
+    "zone": "Asia/Calcutta",
+    "cases": [
+      {
+        "text": "1883-07-15T00:00:00",
+        "time": "-2728617670000",
+        "offset": "-321",
+        "string": "Sun Jul 15 1883 00:00:00 GMT+0521 (India Standard Time)"
+      },
+      {
+        "text": "1900-01-01T00:00:00",
+        "time": "-2209008070000",
+        "offset": "-321",
+        "string": "Mon Jan 01 1900 00:00:00 GMT+0521 (India Standard Time)"
+      },
+      {
+        "text": "1943-07-15T00:00:00",
+        "time": "-835252200000",
+        "offset": "-390",
+        "string": "Thu Jul 15 1943 00:00:00 GMT+0630 (India Standard Time)"
+      },
+      {
+        "text": "2026-10-21T00:00:00",
+        "time": "1792521000000",
+        "offset": "-330",
+        "string": "Wed Oct 21 2026 00:00:00 GMT+0530 (India Standard Time)"
+      },
+      {
+        "text": "1883-07-15",
+        "time": "-2728598400000",
+        "offset": "-321",
+        "string": "Sun Jul 15 1883 05:21:10 GMT+0521 (India Standard Time)"
+      },
+      {
+        "text": "2026",
+        "time": "1767225600000",
+        "offset": "-330",
+        "string": "Thu Jan 01 2026 05:30:00 GMT+0530 (India Standard Time)"
+      },
+      {
+        "text": "2026-10",
+        "time": "1790812800000",
+        "offset": "-330",
+        "string": "Thu Oct 01 2026 05:30:00 GMT+0530 (India Standard Time)"
+      },
+      {
+        "text": "1970-01-01T00:00Z",
+        "time": "0",
+        "offset": "-330",
+        "string": "Thu Jan 01 1970 05:30:00 GMT+0530 (India Standard Time)"
+      },
+      {
+        "text": "2020-02-30T00:00:00",
+        "time": "1583001000000",
+        "offset": "-330",
+        "string": "Sun Mar 01 2020 00:00:00 GMT+0530 (India Standard Time)"
+      },
+      {
+        "text": "2020-01-01T24:00:00",
+        "time": "1577903400000",
+        "offset": "-330",
+        "string": "Thu Jan 02 2020 00:00:00 GMT+0530 (India Standard Time)"
+      },
+      {
+        "text": "2020-01-01T00:00:00.123456",
+        "time": "1577817000123",
+        "offset": "-330",
+        "string": "Wed Jan 01 2020 00:00:00 GMT+0530 (India Standard Time)"
+      },
+      {
+        "text": "2020-01-01T00:00:00+05:30",
+        "time": "1577817000000",
+        "offset": "-330",
+        "string": "Wed Jan 01 2020 00:00:00 GMT+0530 (India Standard Time)"
+      },
+      {
+        "text": "2020-01-01T00:00:00-05:30",
+        "time": "1577856600000",
+        "offset": "-330",
+        "string": "Wed Jan 01 2020 11:00:00 GMT+0530 (India Standard Time)"
+      },
+      {
+        "text": "2020-01-01T00:00:00Z",
+        "time": "1577836800000",
+        "offset": "-330",
+        "string": "Wed Jan 01 2020 05:30:00 GMT+0530 (India Standard Time)"
+      },
+      {
+        "text": "0000-01-01T00:00:00Z",
+        "time": "-62167219200000",
+        "offset": "-353",
+        "string": "Sat Jan 01 0000 05:53:28 GMT+0553 (India Standard Time)"
+      },
+      {
+        "text": "+275760-09-13T00:00:00.000Z",
+        "time": "8640000000000000",
+        "offset": "-330",
+        "string": "Sat Sep 13 275760 05:30:00 GMT+0530 (India Standard Time)"
+      },
+      {
+        "text": "+275760-09-13T00:00:00.001Z",
+        "time": "NaN",
+        "offset": "NaN",
+        "string": "Invalid Date"
+      },
+      {
+        "text": "2020-13-01T00:00:00",
+        "time": "NaN",
+        "offset": "NaN",
+        "string": "Invalid Date"
+      },
+      {
+        "text": "2020-01-32T00:00:00",
+        "time": "NaN",
+        "offset": "NaN",
+        "string": "Invalid Date"
+      },
+      {
+        "text": "2020-01-01T24:01:00",
+        "time": "NaN",
+        "offset": "NaN",
+        "string": "Invalid Date"
+      },
+      {
+        "text": "2020-01-01T00:60:00",
+        "time": "NaN",
+        "offset": "NaN",
+        "string": "Invalid Date"
+      },
+      {
+        "text": "2020-01-01T00:00:60",
+        "time": "NaN",
+        "offset": "NaN",
+        "string": "Invalid Date"
+      },
+      {
+        "text": "2020-01-01T00:00:00+24:00",
+        "time": "NaN",
+        "offset": "NaN",
+        "string": "Invalid Date"
+      },
+      {
+        "text": "-000000-01-01T00:00:00Z",
+        "time": "NaN",
+        "offset": "NaN",
+        "string": "Invalid Date"
+      }
+    ]
+  }
+]

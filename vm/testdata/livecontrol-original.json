@@ -1,0 +1,2015 @@
+{
+  "handlers": [
+    {
+      "cases": [
+        {
+          "opcode": 13,
+          "scenario": "normal",
+          "events": [
+            "store"
+          ],
+          "outputs": [
+            "string:dispatch"
+          ],
+          "consumed": 0,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 13,
+      "source": "function(n,e,a,v,i,o){a(n,i[3])}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 14,
+          "scenario": "normal",
+          "events": [
+            "read"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "number:77",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 14,
+      "source": "function(n,e,a,v,i,o){var a=e(n);n.R[1].y=a}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 35,
+          "scenario": "normal",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 35,
+          "scenario": "restore",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": {
+              "$": "number:29"
+            },
+            "j": "number:92",
+            "p": "number:2",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 35,
+          "scenario": "restore-pending",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": {
+            "$": "number:41"
+          },
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 35,
+          "scenario": "restore-return",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": {
+              "$": "number:31"
+            },
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 35,
+          "scenario": "restore-jump",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "number:71",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 35,
+      "source": "function(n,e,a,v,i,o){var i=e(n),o=v(n);if(o){var r=o.v[i];o.v[i]=void 0;var l=o.g!==void 0||o.j!==void 0||n.U!==void 0;l||!r||(o.g=r.a,o.j=r.o,o.p=r.i)}}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 37,
+          "scenario": "normal",
+          "events": [
+            "store"
+          ],
+          "outputs": [
+            "string:regenerator"
+          ],
+          "consumed": 0,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 37,
+      "source": "function(n,e,a,v,i,o){a(n,i[1][1])}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 39,
+          "scenario": "normal",
+          "events": [
+            "read"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "caller",
+          "pc": "number:19",
+          "r2": "number:23",
+          "pending": "undefined",
+          "child": {
+            "g": {
+              "$": "number:23"
+            },
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 39,
+          "scenario": "finally",
+          "events": [
+            "read"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:77",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": {
+              "$": "number:23"
+            },
+            "j": "undefined",
+            "p": "undefined",
+            "y": "number:77",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 39,
+          "scenario": "zero-finally",
+          "events": [
+            "read"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "caller",
+          "pc": "number:19",
+          "r2": "number:23",
+          "pending": "undefined",
+          "child": {
+            "g": {
+              "$": "number:23"
+            },
+            "j": "undefined",
+            "p": "undefined",
+            "y": "number:0",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 39,
+          "scenario": "pending",
+          "events": [
+            "read"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "caller",
+          "pc": "number:19",
+          "r2": "number:23",
+          "pending": {
+            "$": "number:41"
+          },
+          "child": {
+            "g": {
+              "$": "number:23"
+            },
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 39,
+          "scenario": "parked-jump",
+          "events": [
+            "read"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:77",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": {
+              "$": "number:23"
+            },
+            "j": "undefined",
+            "p": "undefined",
+            "y": "number:77",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 39,
+      "source": "function(n,e,a,v,i,o){var r=o[0],l=e(n);r(n,l)}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 58,
+          "scenario": "normal",
+          "events": [
+            "store"
+          ],
+          "outputs": [
+            "string:global"
+          ],
+          "consumed": 0,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 58,
+      "source": "function(n,e,a,v,i,o){a(n,i[0])}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 62,
+          "scenario": "normal",
+          "events": [
+            "store"
+          ],
+          "outputs": [
+            "string:child-this"
+          ],
+          "consumed": 0,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 62,
+      "source": "function(n,e,a,v,i,o){a(n,n.R[1]._)}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 66,
+          "scenario": "normal",
+          "events": [
+            "read"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "number:23",
+          "result": "undefined",
+          "active": "trampoline",
+          "pc": "number:0",
+          "r2": "undefined",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 66,
+          "scenario": "parent-catch",
+          "events": [
+            "read"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "caller",
+          "pc": "number:88",
+          "r2": "string:old-result",
+          "pending": {
+            "$": "number:23"
+          },
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "number:88",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 66,
+          "scenario": "local-catch",
+          "events": [
+            "read"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:66",
+          "r2": "string:child-result",
+          "pending": {
+            "$": "number:23"
+          },
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "number:66",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 66,
+          "scenario": "finally-only",
+          "events": [
+            "read"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "caller",
+          "pc": "number:88",
+          "r2": "string:old-result",
+          "pending": {
+            "$": "number:23"
+          },
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "number:77",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "number:88",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 66,
+      "source": "function(n,e,a,v,i,o){var r=o[1],l=e(n);r(n,l)}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 74,
+          "scenario": "normal",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": {
+              "a": "undefined",
+              "o": "undefined",
+              "i": "undefined"
+            }
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 74,
+          "scenario": "save",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": {
+              "a": {
+                "$": "number:29"
+              },
+              "o": "number:92",
+              "i": "number:2"
+            }
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 74,
+      "source": "function(n,e,a,v,i,o){var i=e(n),o=v(n);o.v[i]={a:o.g,o:o.j,i:o.p},o.g=void 0,o.j=void 0,o.p=void 0}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 76,
+          "scenario": "normal",
+          "events": [
+            "store"
+          ],
+          "outputs": [
+            "state"
+          ],
+          "consumed": 0,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 76,
+      "source": "function(n,e,a,v,i,o){a(n,n)}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 77,
+          "scenario": "normal",
+          "events": [],
+          "outputs": [],
+          "consumed": 0,
+          "error": "",
+          "result": "undefined",
+          "active": "caller",
+          "pc": "number:19",
+          "r2": "undefined",
+          "pending": "undefined",
+          "child": {
+            "g": {
+              "$": "undefined"
+            },
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 77,
+          "scenario": "finally",
+          "events": [],
+          "outputs": [],
+          "consumed": 0,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:77",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": {
+              "$": "undefined"
+            },
+            "j": "undefined",
+            "p": "undefined",
+            "y": "number:77",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 77,
+          "scenario": "pending",
+          "events": [],
+          "outputs": [],
+          "consumed": 0,
+          "error": "",
+          "result": "undefined",
+          "active": "caller",
+          "pc": "number:19",
+          "r2": "undefined",
+          "pending": {
+            "$": "number:41"
+          },
+          "child": {
+            "g": {
+              "$": "undefined"
+            },
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 77,
+      "source": "function(n,e,a,v,i,o){var r=o[0];r(n,void 0)}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 86,
+          "scenario": "normal",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 86,
+          "scenario": "pending",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "number:41",
+          "result": "undefined",
+          "active": "trampoline",
+          "pc": "number:0",
+          "r2": "undefined",
+          "pending": {
+            "$": "number:41"
+          },
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 86,
+          "scenario": "parked-return",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "caller",
+          "pc": "number:19",
+          "r2": "number:29",
+          "pending": "undefined",
+          "child": {
+            "g": {
+              "$": "number:29"
+            },
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 86,
+          "scenario": "parked-jump",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:77",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "number:92",
+            "p": "number:1",
+            "y": "number:77",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 86,
+          "scenario": "last-jump",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:92",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "number:77",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 86,
+          "scenario": "saved-throw",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "caller",
+          "pc": "number:88",
+          "r2": "string:old-result",
+          "pending": {
+            "$": "number:37"
+          },
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "number:88",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 86,
+          "scenario": "pending-and-jump",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "caller",
+          "pc": "number:88",
+          "r2": "string:old-result",
+          "pending": {
+            "$": "number:41"
+          },
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "number:77",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "number:88",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 86,
+          "scenario": "return-and-jump",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:92",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": {
+              "$": "number:29"
+            },
+            "j": "undefined",
+            "p": "undefined",
+            "y": "number:77",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 86,
+          "scenario": "return-and-saved-throw",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "caller",
+          "pc": "number:19",
+          "r2": "number:29",
+          "pending": "undefined",
+          "child": {
+            "g": {
+              "$": "number:29"
+            },
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "number:88",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 86,
+          "scenario": "pending-and-local-catch",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:66",
+          "r2": "string:child-result",
+          "pending": {
+            "$": "number:41"
+          },
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "number:66",
+            "slot_present": true,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 86,
+          "scenario": "null-pending",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "null",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 86,
+      "source": "function(n,e,a,v,i,o){var r=o[0],l=o[1],u=e(n),_=v(n),h=_==null?void 0:_.v[u];_\u0026\u0026(_.v[u]=void 0),n.U?(_\u0026\u0026(_.j=void 0,_.p=void 0),l(n,n.U.$)):(_==null?void 0:_.j)!==void 0?(_.p=_.p-1,_.p===0?(n.R[0]=_.j,_.j=void 0,_.p=void 0):n.R[0]=_.y):_!=null\u0026\u0026_.g?r(n,_.g.$):h\u0026\u0026l(n,h.$)}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 94,
+          "scenario": "normal",
+          "events": [],
+          "outputs": [],
+          "consumed": 0,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 94,
+          "scenario": "pending",
+          "events": [],
+          "outputs": [],
+          "consumed": 0,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 94,
+          "scenario": "null-pending",
+          "events": [],
+          "outputs": [],
+          "consumed": 0,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 94,
+      "source": "function(n,e,a,v,i,o){n.U=void 0}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 104,
+          "scenario": "normal",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": "string:child-callee"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 104,
+      "source": "function(n,e,a,v,i,o){var i=e(n),o=v(n),r=o.T;o.v[i]=r}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 113,
+          "scenario": "truthy",
+          "events": [
+            "read",
+            "read"
+          ],
+          "outputs": [],
+          "consumed": 2,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:91",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 113,
+          "scenario": "falsy",
+          "events": [
+            "read",
+            "read"
+          ],
+          "outputs": [],
+          "consumed": 2,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 113,
+      "source": "function(n,e,a,v,i,o){e(n)?n.R[0]=e(n):e(n)}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 115,
+          "scenario": "truthy",
+          "events": [
+            "read",
+            "read"
+          ],
+          "outputs": [],
+          "consumed": 2,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 115,
+          "scenario": "falsy",
+          "events": [
+            "read",
+            "read"
+          ],
+          "outputs": [],
+          "consumed": 2,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:91",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 115,
+      "source": "function(n,e,a,v,i,o){e(n)?e(n):n.R[0]=e(n)}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 125,
+          "scenario": "normal",
+          "events": [],
+          "outputs": [],
+          "consumed": 0,
+          "error": "",
+          "result": "null",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 125,
+      "source": "function(n,e,a,v,i,o){return null}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 140,
+          "scenario": "normal",
+          "events": [
+            "read"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:91",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 140,
+      "source": "function(n,e,a,v,i,o){n.R[0]=e(n)}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 160,
+          "scenario": "normal",
+          "events": [
+            "store"
+          ],
+          "outputs": [
+            "string:promise"
+          ],
+          "consumed": 0,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 160,
+      "source": "function(n,e,a,v,i,o){a(n,i[1][0])}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 165,
+          "scenario": "normal",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 165,
+          "scenario": "pending",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": {
+              "$": "number:41"
+            }
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 165,
+          "scenario": "null-pending",
+          "events": [
+            "read",
+            "scope"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": true,
+            "slot": "null"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 165,
+      "source": "function(n,e,a,v,i,o){var i=e(n),o=v(n);o.v[i]=n.U,n.U=void 0}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 168,
+          "scenario": "normal",
+          "events": [
+            "store"
+          ],
+          "outputs": [
+            "undefined"
+          ],
+          "consumed": 0,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 168,
+          "scenario": "pending",
+          "events": [
+            "store"
+          ],
+          "outputs": [
+            "number:41"
+          ],
+          "consumed": 0,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": {
+            "$": "number:41"
+          },
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        },
+        {
+          "opcode": 168,
+          "scenario": "null-pending",
+          "events": [
+            "store"
+          ],
+          "outputs": [
+            "null"
+          ],
+          "consumed": 0,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "null",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 168,
+      "source": "function(n,e,a,v,i,o){a(n,n.U\u0026\u0026n.U.$)}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 187,
+          "scenario": "normal",
+          "events": [
+            "read"
+          ],
+          "outputs": [],
+          "consumed": 1,
+          "error": "",
+          "result": "undefined",
+          "active": "child",
+          "pc": "number:17",
+          "r2": "string:child-result",
+          "pending": "undefined",
+          "child": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "number:77",
+            "slot_present": false,
+            "slot": "undefined"
+          },
+          "parent": {
+            "g": "undefined",
+            "j": "undefined",
+            "p": "undefined",
+            "y": "undefined",
+            "S": "undefined",
+            "slot_present": false,
+            "slot": "undefined"
+          }
+        }
+      ],
+      "opcode": 187,
+      "source": "function(n,e,a,v,i,o){var a=e(n);n.R[1].S=a}"
+    }
+  ],
+  "limitation": "Controlled plain frame/scope records and original helpers. Does not establish arbitrary replaced frame objects or browser behavior.",
+  "original_runtimes": [
+    "Node",
+    "goja",
+    "Frida QJS"
+  ],
+  "reference_sha256": "7a64a2f6f940d67e436f04c909ce41bc6c68a93257dc4179cab11106baa8e571"
+}

@@ -1,0 +1,16 @@
+**/.DS_Store
+**/.claude
+kasada
+api/solve-api
+api/example/example
+cmd/kasada/kasada
+cmd/reference
+cmd/vmtool
+docs
+source
+*.md
+config/*
+!config/sso.json
+!config/twitch.json
+api/dist
+api/bundle

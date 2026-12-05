@@ -1,0 +1,2908 @@
+{
+  "engine": "v24.21.0",
+  "source": "function imul() { [native code] }",
+  "descriptor": {
+    "name": "imul",
+    "length": 2,
+    "writable": true,
+    "enumerable": false,
+    "configurable": true,
+    "constructable": false
+  },
+  "cases": [
+    {
+      "args": [
+        "0000000000000000",
+        "0000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "0000000000000000",
+        "8000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "0000000000000000",
+        "3ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "0000000000000000",
+        "bff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "0000000000000000",
+        "3ffe666666666666"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "0000000000000000",
+        "bffe666666666666"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "0000000000000000",
+        "41dfffffffc00000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "0000000000000000",
+        "41e0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "0000000000000000",
+        "41efffffffe00000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "0000000000000000",
+        "41f0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "0000000000000000",
+        "41f0000000100000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "0000000000000000",
+        "7e37e43c8800759c"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "0000000000000000",
+        "7ff8000000000001"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "0000000000000000",
+        "7ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "0000000000000000",
+        "fff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "8000000000000000",
+        "0000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "8000000000000000",
+        "8000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "8000000000000000",
+        "3ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "8000000000000000",
+        "bff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "8000000000000000",
+        "3ffe666666666666"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "8000000000000000",
+        "bffe666666666666"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "8000000000000000",
+        "41dfffffffc00000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "8000000000000000",
+        "41e0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "8000000000000000",
+        "41efffffffe00000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "8000000000000000",
+        "41f0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "8000000000000000",
+        "41f0000000100000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "8000000000000000",
+        "7e37e43c8800759c"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "8000000000000000",
+        "7ff8000000000001"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "8000000000000000",
+        "7ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "8000000000000000",
+        "fff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ff0000000000000",
+        "0000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ff0000000000000",
+        "8000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ff0000000000000",
+        "3ff0000000000000"
+      ],
+      "result": 1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ff0000000000000",
+        "bff0000000000000"
+      ],
+      "result": -1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ff0000000000000",
+        "3ffe666666666666"
+      ],
+      "result": 1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ff0000000000000",
+        "bffe666666666666"
+      ],
+      "result": -1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ff0000000000000",
+        "41dfffffffc00000"
+      ],
+      "result": 2147483647,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ff0000000000000",
+        "41e0000000000000"
+      ],
+      "result": -2147483648,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ff0000000000000",
+        "41efffffffe00000"
+      ],
+      "result": -1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ff0000000000000",
+        "41f0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ff0000000000000",
+        "41f0000000100000"
+      ],
+      "result": 1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ff0000000000000",
+        "7e37e43c8800759c"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ff0000000000000",
+        "7ff8000000000001"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ff0000000000000",
+        "7ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ff0000000000000",
+        "fff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bff0000000000000",
+        "0000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bff0000000000000",
+        "8000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bff0000000000000",
+        "3ff0000000000000"
+      ],
+      "result": -1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bff0000000000000",
+        "bff0000000000000"
+      ],
+      "result": 1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bff0000000000000",
+        "3ffe666666666666"
+      ],
+      "result": -1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bff0000000000000",
+        "bffe666666666666"
+      ],
+      "result": 1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bff0000000000000",
+        "41dfffffffc00000"
+      ],
+      "result": -2147483647,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bff0000000000000",
+        "41e0000000000000"
+      ],
+      "result": -2147483648,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bff0000000000000",
+        "41efffffffe00000"
+      ],
+      "result": 1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bff0000000000000",
+        "41f0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bff0000000000000",
+        "41f0000000100000"
+      ],
+      "result": -1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bff0000000000000",
+        "7e37e43c8800759c"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bff0000000000000",
+        "7ff8000000000001"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bff0000000000000",
+        "7ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bff0000000000000",
+        "fff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ffe666666666666",
+        "0000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ffe666666666666",
+        "8000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ffe666666666666",
+        "3ff0000000000000"
+      ],
+      "result": 1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ffe666666666666",
+        "bff0000000000000"
+      ],
+      "result": -1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ffe666666666666",
+        "3ffe666666666666"
+      ],
+      "result": 1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ffe666666666666",
+        "bffe666666666666"
+      ],
+      "result": -1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ffe666666666666",
+        "41dfffffffc00000"
+      ],
+      "result": 2147483647,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ffe666666666666",
+        "41e0000000000000"
+      ],
+      "result": -2147483648,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ffe666666666666",
+        "41efffffffe00000"
+      ],
+      "result": -1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ffe666666666666",
+        "41f0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ffe666666666666",
+        "41f0000000100000"
+      ],
+      "result": 1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ffe666666666666",
+        "7e37e43c8800759c"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ffe666666666666",
+        "7ff8000000000001"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ffe666666666666",
+        "7ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "3ffe666666666666",
+        "fff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bffe666666666666",
+        "0000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bffe666666666666",
+        "8000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bffe666666666666",
+        "3ff0000000000000"
+      ],
+      "result": -1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bffe666666666666",
+        "bff0000000000000"
+      ],
+      "result": 1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bffe666666666666",
+        "3ffe666666666666"
+      ],
+      "result": -1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bffe666666666666",
+        "bffe666666666666"
+      ],
+      "result": 1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bffe666666666666",
+        "41dfffffffc00000"
+      ],
+      "result": -2147483647,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bffe666666666666",
+        "41e0000000000000"
+      ],
+      "result": -2147483648,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bffe666666666666",
+        "41efffffffe00000"
+      ],
+      "result": 1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bffe666666666666",
+        "41f0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bffe666666666666",
+        "41f0000000100000"
+      ],
+      "result": -1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bffe666666666666",
+        "7e37e43c8800759c"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bffe666666666666",
+        "7ff8000000000001"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bffe666666666666",
+        "7ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "bffe666666666666",
+        "fff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41dfffffffc00000",
+        "0000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41dfffffffc00000",
+        "8000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41dfffffffc00000",
+        "3ff0000000000000"
+      ],
+      "result": 2147483647,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41dfffffffc00000",
+        "bff0000000000000"
+      ],
+      "result": -2147483647,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41dfffffffc00000",
+        "3ffe666666666666"
+      ],
+      "result": 2147483647,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41dfffffffc00000",
+        "bffe666666666666"
+      ],
+      "result": -2147483647,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41dfffffffc00000",
+        "41dfffffffc00000"
+      ],
+      "result": 1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41dfffffffc00000",
+        "41e0000000000000"
+      ],
+      "result": -2147483648,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41dfffffffc00000",
+        "41efffffffe00000"
+      ],
+      "result": -2147483647,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41dfffffffc00000",
+        "41f0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41dfffffffc00000",
+        "41f0000000100000"
+      ],
+      "result": 2147483647,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41dfffffffc00000",
+        "7e37e43c8800759c"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41dfffffffc00000",
+        "7ff8000000000001"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41dfffffffc00000",
+        "7ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41dfffffffc00000",
+        "fff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e0000000000000",
+        "0000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e0000000000000",
+        "8000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e0000000000000",
+        "3ff0000000000000"
+      ],
+      "result": -2147483648,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e0000000000000",
+        "bff0000000000000"
+      ],
+      "result": -2147483648,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e0000000000000",
+        "3ffe666666666666"
+      ],
+      "result": -2147483648,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e0000000000000",
+        "bffe666666666666"
+      ],
+      "result": -2147483648,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e0000000000000",
+        "41dfffffffc00000"
+      ],
+      "result": -2147483648,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e0000000000000",
+        "41e0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e0000000000000",
+        "41efffffffe00000"
+      ],
+      "result": -2147483648,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e0000000000000",
+        "41f0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e0000000000000",
+        "41f0000000100000"
+      ],
+      "result": -2147483648,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e0000000000000",
+        "7e37e43c8800759c"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e0000000000000",
+        "7ff8000000000001"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e0000000000000",
+        "7ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e0000000000000",
+        "fff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41efffffffe00000",
+        "0000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41efffffffe00000",
+        "8000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41efffffffe00000",
+        "3ff0000000000000"
+      ],
+      "result": -1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41efffffffe00000",
+        "bff0000000000000"
+      ],
+      "result": 1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41efffffffe00000",
+        "3ffe666666666666"
+      ],
+      "result": -1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41efffffffe00000",
+        "bffe666666666666"
+      ],
+      "result": 1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41efffffffe00000",
+        "41dfffffffc00000"
+      ],
+      "result": -2147483647,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41efffffffe00000",
+        "41e0000000000000"
+      ],
+      "result": -2147483648,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41efffffffe00000",
+        "41efffffffe00000"
+      ],
+      "result": 1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41efffffffe00000",
+        "41f0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41efffffffe00000",
+        "41f0000000100000"
+      ],
+      "result": -1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41efffffffe00000",
+        "7e37e43c8800759c"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41efffffffe00000",
+        "7ff8000000000001"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41efffffffe00000",
+        "7ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41efffffffe00000",
+        "fff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000000000",
+        "0000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000000000",
+        "8000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000000000",
+        "3ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000000000",
+        "bff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000000000",
+        "3ffe666666666666"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000000000",
+        "bffe666666666666"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000000000",
+        "41dfffffffc00000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000000000",
+        "41e0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000000000",
+        "41efffffffe00000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000000000",
+        "41f0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000000000",
+        "41f0000000100000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000000000",
+        "7e37e43c8800759c"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000000000",
+        "7ff8000000000001"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000000000",
+        "7ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000000000",
+        "fff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000100000",
+        "0000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000100000",
+        "8000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000100000",
+        "3ff0000000000000"
+      ],
+      "result": 1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000100000",
+        "bff0000000000000"
+      ],
+      "result": -1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000100000",
+        "3ffe666666666666"
+      ],
+      "result": 1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000100000",
+        "bffe666666666666"
+      ],
+      "result": -1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000100000",
+        "41dfffffffc00000"
+      ],
+      "result": 2147483647,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000100000",
+        "41e0000000000000"
+      ],
+      "result": -2147483648,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000100000",
+        "41efffffffe00000"
+      ],
+      "result": -1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000100000",
+        "41f0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000100000",
+        "41f0000000100000"
+      ],
+      "result": 1,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000100000",
+        "7e37e43c8800759c"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000100000",
+        "7ff8000000000001"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000100000",
+        "7ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41f0000000100000",
+        "fff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7e37e43c8800759c",
+        "0000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7e37e43c8800759c",
+        "8000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7e37e43c8800759c",
+        "3ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7e37e43c8800759c",
+        "bff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7e37e43c8800759c",
+        "3ffe666666666666"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7e37e43c8800759c",
+        "bffe666666666666"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7e37e43c8800759c",
+        "41dfffffffc00000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7e37e43c8800759c",
+        "41e0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7e37e43c8800759c",
+        "41efffffffe00000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7e37e43c8800759c",
+        "41f0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7e37e43c8800759c",
+        "41f0000000100000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7e37e43c8800759c",
+        "7e37e43c8800759c"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7e37e43c8800759c",
+        "7ff8000000000001"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7e37e43c8800759c",
+        "7ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7e37e43c8800759c",
+        "fff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff8000000000001",
+        "0000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff8000000000001",
+        "8000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff8000000000001",
+        "3ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff8000000000001",
+        "bff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff8000000000001",
+        "3ffe666666666666"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff8000000000001",
+        "bffe666666666666"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff8000000000001",
+        "41dfffffffc00000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff8000000000001",
+        "41e0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff8000000000001",
+        "41efffffffe00000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff8000000000001",
+        "41f0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff8000000000001",
+        "41f0000000100000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff8000000000001",
+        "7e37e43c8800759c"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff8000000000001",
+        "7ff8000000000001"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff8000000000001",
+        "7ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff8000000000001",
+        "fff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff0000000000000",
+        "0000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff0000000000000",
+        "8000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff0000000000000",
+        "3ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff0000000000000",
+        "bff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff0000000000000",
+        "3ffe666666666666"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff0000000000000",
+        "bffe666666666666"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff0000000000000",
+        "41dfffffffc00000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff0000000000000",
+        "41e0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff0000000000000",
+        "41efffffffe00000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff0000000000000",
+        "41f0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff0000000000000",
+        "41f0000000100000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff0000000000000",
+        "7e37e43c8800759c"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff0000000000000",
+        "7ff8000000000001"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff0000000000000",
+        "7ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "7ff0000000000000",
+        "fff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "fff0000000000000",
+        "0000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "fff0000000000000",
+        "8000000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "fff0000000000000",
+        "3ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "fff0000000000000",
+        "bff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "fff0000000000000",
+        "3ffe666666666666"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "fff0000000000000",
+        "bffe666666666666"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "fff0000000000000",
+        "41dfffffffc00000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "fff0000000000000",
+        "41e0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "fff0000000000000",
+        "41efffffffe00000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "fff0000000000000",
+        "41f0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "fff0000000000000",
+        "41f0000000100000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "fff0000000000000",
+        "7e37e43c8800759c"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "fff0000000000000",
+        "7ff8000000000001"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "fff0000000000000",
+        "7ff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "fff0000000000000",
+        "fff0000000000000"
+      ],
+      "result": 0,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41d378515ac00000",
+        "41d1ed3af7400000"
+      ],
+      "result": -2106710433,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41dce8d02f800000",
+        "41de84bc41400000"
+      ],
+      "result": 192881078,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e09d45d4000000",
+        "41eb10e22fe00000"
+      ],
+      "result": 329630048,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e8354e1a400000",
+        "41eff18b41200000"
+      ],
+      "result": -1686123678,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41edaa037a800000",
+        "41ed895aa4600000"
+      ],
+      "result": -1805438468,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41ebb25704c00000",
+        "41edbeee29a00000"
+      ],
+      "result": 1125394798,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41ef352c49000000",
+        "414cd08380000000"
+      ],
+      "result": 1014560760,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41ede67d57400000",
+        "41efb83f5a200000"
+      ],
+      "result": -992590374,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41ecf41ebf800000",
+        "41c39cec95800000"
+      ],
+      "result": -2119701164,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41df064723800000",
+        "41d53cfea5400000"
+      ],
+      "result": 1934248614,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41cd9b8578000000",
+        "41cf0310c7800000"
+      ],
+      "result": -1916269552,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41bb14a1a2000000",
+        "41e3b67693200000"
+      ],
+      "result": 255885778,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41dedd4549000000",
+        "41cc28af19800000"
+      ],
+      "result": 645557804,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e6e281bec00000",
+        "41ec61359ba00000"
+      ],
+      "result": 626480478,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e00c3913000000",
+        "41d38aacc5c00000"
+      ],
+      "result": 553340328,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e6a686b1400000",
+        "41ddf929d8400000"
+      ],
+      "result": -1935847606,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e8c6a329800000",
+        "41edb43087600000"
+      ],
+      "result": 1410598020,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e242a58bc00000",
+        "41db176a09400000"
+      ],
+      "result": -934078058,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41de730ed0000000",
+        "41e2952eb3e00000"
+      ],
+      "result": 439160000,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e94dc8ce400000",
+        "41d54efcca400000"
+      ],
+      "result": 785219138,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41c92ed13a000000",
+        "41eee7cd68600000"
+      ],
+      "result": -1786773412,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41c1710be3000000",
+        "41da6e431b400000"
+      ],
+      "result": -680040626,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e18da05d000000",
+        "41b5c88927000000"
+      ],
+      "result": 141138264,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e4624e8b400000",
+        "41cdc25bf8800000"
+      ],
+      "result": 1911807674,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41b9ff509c000000",
+        "41c3e019a5800000"
+      ],
+      "result": -1277447756,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41eafe8e05c00000",
+        "41e1a11f36a00000"
+      ],
+      "result": 1214254726,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41d703afe4000000",
+        "41dfa4836bc00000"
+      ],
+      "result": -839957648,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41c8b22fa1000000",
+        "41a3dc2b72000000"
+      ],
+      "result": -826982222,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e727d878800000",
+        "41e8985f8a600000"
+      ],
+      "result": 1117153420,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e1df3ab2c00000",
+        "41ecbbd1ffa00000"
+      ],
+      "result": 1095425854,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e4ba0227000000",
+        "41ceaa119b800000"
+      ],
+      "result": 275667720,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41d406e9ca800000",
+        "41e4b16590200000"
+      ],
+      "result": -193432534,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41dc3526fb000000",
+        "41ececdccb600000"
+      ],
+      "result": 867267812,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41ded4f9ff800000",
+        "41e2bddde8a00000"
+      ],
+      "result": 391620982,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41daa8e5f8000000",
+        "41e5441d37e00000"
+      ],
+      "result": 826880032,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41ea1c7d82400000",
+        "41e6ba6389200000"
+      ],
+      "result": -878294750,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41d6235e45000000",
+        "41ed9a022c600000"
+      ],
+      "result": 1946166972,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41eb9308ecc00000",
+        "41b593378d000000"
+      ],
+      "result": -1798816466,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41da73fce2000000",
+        "41cfa740a3800000"
+      ],
+      "result": -841739592,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41d6b7337e800000",
+        "41ee2420a2200000"
+      ],
+      "result": 1072271258,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41c0e4fd9e000000",
+        "41eed4d3ad600000"
+      ],
+      "result": -1889022444,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e0a21279c00000",
+        "41a09111aa000000"
+      ],
+      "result": -2025821594,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41ed6df886000000",
+        "41ec3ee139e00000"
+      ],
+      "result": -946515248,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41b919ece2000000",
+        "41ef2680db200000"
+      ],
+      "result": -764471406,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41d27fb099000000",
+        "41dee5aa9cc00000"
+      ],
+      "result": 1562360556,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41c81d369b000000",
+        "41e4260063a00000"
+      ],
+      "result": -1777991394,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41eb5e353b000000",
+        "41cd3c51ab800000"
+      ],
+      "result": -729464728,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41cc917465000000",
+        "41e8f5e834200000"
+      ],
+      "result": -198856438,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e3a68dd1800000",
+        "41ecfa0b0f600000"
+      ],
+      "result": -1276035772,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e528ee73c00000",
+        "41e2f1d8cca00000"
+      ],
+      "result": 1614860630,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41c8cc2240000000",
+        "41bcf56ddf000000"
+      ],
+      "result": -1756484736,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41ccb9b0d9000000",
+        "41e5533aad200000"
+      ],
+      "result": 670968834,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41a10f3f68000000",
+        "41d361f1e0c00000"
+      ],
+      "result": 645375260,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e833a8e0c00000",
+        "41e569be55a00000"
+      ],
+      "result": -482694386,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e61f4685000000",
+        "417d389670000000"
+      ],
+      "result": 1066165272,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "419febde68000000",
+        "41ea1bdc46200000"
+      ],
+      "result": -315926406,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e7951ebb800000",
+        "41c2ba8bc5800000"
+      ],
+      "result": -949992844,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41b755876e000000",
+        "41e72f54fea00000"
+      ],
+      "result": 681532998,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41edb0431a000000",
+        "41e1c7a2bde00000"
+      ],
+      "result": -1307690448,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41ee13a950400000",
+        "41d9b361fe400000"
+      ],
+      "result": 1902249586,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e40ba220800000",
+        "41bf546893000000"
+      ],
+      "result": -173382324,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e577ba9ac00000",
+        "41d831818f400000"
+      ],
+      "result": 1019001598,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e51dd24f000000",
+        "41c65019bb800000"
+      ],
+      "result": 957611464,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41d6ec7e9a800000",
+        "41d0a639b0400000"
+      ],
+      "result": 186189290,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41b2fc912c000000",
+        "41832ed4d8000000"
+      ],
+      "result": 820469156,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41d275f3cf800000",
+        "41cb0296c2800000"
+      ],
+      "result": 1824690486,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41df349048000000",
+        "41e6a5e03fe00000"
+      ],
+      "result": -1131413792,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41d72129d4800000",
+        "41c06c0f44800000"
+      ],
+      "result": 2076780258,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41efde82ca800000",
+        "41e3bdb1b4600000"
+      ],
+      "result": -176522372,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e79b22d4c00000",
+        "41e11627b9a00000"
+      ],
+      "result": -855461650,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41eaa27899000000",
+        "41c32fd0c3800000"
+      ],
+      "result": -2107208328,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41afa9e274000000",
+        "41dc4193d4400000"
+      ],
+      "result": -97699494,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41ce22203e000000",
+        "41e9367435600000"
+      ],
+      "result": -1596387628,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41ead56961c00000",
+        "41e6eceae2a00000"
+      ],
+      "result": 120646182,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41cd36deb8000000",
+        "41db5b0c83c00000"
+      ],
+      "result": 1991113104,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e94acf04400000",
+        "41e6405323200000"
+      ],
+      "result": 75631954,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41d0c06be9000000",
+        "41dda10dacc00000"
+      ],
+      "result": 1573545900,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41d19b031d800000",
+        "41b468995d000000"
+      ],
+      "result": 1889733854,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41ed9dd963000000",
+        "41cf6969cb800000"
+      ],
+      "result": -68250840,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41b730dc0a000000",
+        "41d7a406f8400000"
+      ],
+      "result": -87657782,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41c6ea81e6000000",
+        "41e9d5ed97600000"
+      ],
+      "result": 413652484,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41cf767d6f000000",
+        "41d6868929400000"
+      ],
+      "result": 1754327318,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e9cf31b8000000",
+        "41efdab4c3e00000"
+      ],
+      "result": 1130539584,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e0cff79e400000",
+        "41da757dea400000"
+      ],
+      "result": -2131019326,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41a8f5b9e8000000",
+        "41d9a258f0c00000"
+      ],
+      "result": 2073864668,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41eda676c8c00000",
+        "41e5f0a31da00000"
+      ],
+      "result": -28029234,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e3a894ad000000",
+        "41e73f5934e00000"
+      ],
+      "result": 758550232,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41d2f4aeb6800000",
+        "41d2f7d31c400000"
+      ],
+      "result": -1453116870,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e0c87b63800000",
+        "41df3a8ef2c00000"
+      ],
+      "result": -219794636,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e7df3bd5c00000",
+        "41ce6b4b1a800000"
+      ],
+      "result": -542568954,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41df96ac84000000",
+        "41c6c62f17800000"
+      ],
+      "result": -1329032976,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e595aeb8400000",
+        "41e3c36747200000"
+      ],
+      "result": -423416782,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e99293c8800000",
+        "41d2eb8534c00000"
+      ],
+      "result": -1189887476,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41de4b4505800000",
+        "41d3f7ef1f400000"
+      ],
+      "result": -1897072962,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41eb034a77000000",
+        "41ec031076e00000"
+      ],
+      "result": -857145208,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41cf83c6d5000000",
+        "41d1f73840400000"
+      ],
+      "result": -962463830,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41ebacb8cd800000",
+        "41da0d43b6c00000"
+      ],
+      "result": -347691420,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41be6ef67e000000",
+        "41b095abc5000000"
+      ],
+      "result": -513812234,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41df2d8a98000000",
+        "41d27c568fc00000"
+      ],
+      "result": 1715616,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41eef99452400000",
+        "41cd6db064800000"
+      ],
+      "result": 1938318498,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41b5c3f394000000",
+        "41c9f1a4f1800000"
+      ],
+      "result": -1519243204,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e4b2a4bcc00000",
+        "41e8b23081a00000"
+      ],
+      "result": -983333714,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41c25a6b04000000",
+        "41ab5a038e000000"
+      ],
+      "result": 1221617720,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41a2b8a8f4000000",
+        "41e7f63b32200000"
+      ],
+      "result": -12500198,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41b44fc5bc000000",
+        "41d728397ac00000"
+      ],
+      "result": 647737236,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e0052849c00000",
+        "41e5120caaa00000"
+      ],
+      "result": 1354484198,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41ccb87b58000000",
+        "41d0296693c00000"
+      ],
+      "result": -1380843440,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e241486c400000",
+        "41d497dad6400000"
+      ],
+      "result": 1964598034,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41ed77bb9c800000",
+        "41db5680bcc00000"
+      ],
+      "result": -48597908,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41ee1d1d76c00000",
+        "41d2bcdbe7400000"
+      ],
+      "result": 382630046,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41edf3258b000000",
+        "41e86f287ae00000"
+      ],
+      "result": 1305953768,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41ba9e0f4a000000",
+        "41ad8e6c42000000"
+      ],
+      "result": -1272998774,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e4aadb21800000",
+        "41db9fb03ec00000"
+      ],
+      "result": 987221700,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41c922e10f000000",
+        "41e147f85ca00000"
+      ],
+      "result": -958177066,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e63602e0000000",
+        "41e55143cbe00000"
+      ],
+      "result": -116750080,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41ec9a6b06400000",
+        "41e5a60b3d200000"
+      ],
+      "result": 291809154,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41b3775a34000000",
+        "41e2d06800600000"
+      ],
+      "result": -1316024676,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41db395961800000",
+        "41b49e7f2d000000"
+      ],
+      "result": 308564622,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41eb518ad5000000",
+        "41e6cfc93ce00000"
+      ],
+      "result": 1342708120,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41a3b37c34000000",
+        "41ad8bed62000000"
+      ],
+      "result": -1036293126,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41ee82000b800000",
+        "41a4bf4016000000"
+      ],
+      "result": 923632628,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41df885d7b800000",
+        "41df57311d400000"
+      ],
+      "result": -618848826,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e7fb116a000000",
+        "41eb97fccde00000"
+      ],
+      "result": 1824409520,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41da353840800000",
+        "41d685cb1e400000"
+      ],
+      "result": 242790898,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41d8c95ae1000000",
+        "41e5c20022600000"
+      ],
+      "result": -244154676,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e1d0f26ac00000",
+        "41ec2d7657a00000"
+      ],
+      "result": -1451519362,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41a926a9f0000000",
+        "41ebffa27ee00000"
+      ],
+      "result": 311255880,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41d957183a800000",
+        "41e4f2e368200000"
+      ],
+      "result": 1253263722,
+      "negative_zero": false
+    },
+    {
+      "args": [
+        "41e3aa0775800000",
+        "4194520c6c000000"
+      ],
+      "result": -1418768604,
+      "negative_zero": false
+    }
+  ],
+  "coercion": [
+    {
+      "mode": "ordered",
+      "events": [
+        "left",
+        "right"
+      ],
+      "result": -5,
+      "error": ""
+    },
+    {
+      "mode": "left-throws",
+      "events": [
+        "left"
+      ],
+      "result": null,
+      "error": "53"
+    },
+    {
+      "mode": "right-throws",
+      "events": [
+        "left",
+        "right"
+      ],
+      "result": null,
+      "error": "53"
+    },
+    {
+      "mode": "left-symbol",
+      "events": [],
+      "result": null,
+      "error": "TypeError"
+    },
+    {
+      "mode": "right-symbol",
+      "events": [
+        "left"
+      ],
+      "result": null,
+      "error": "TypeError"
+    },
+    {
+      "mode": "left-bigint",
+      "events": [],
+      "result": null,
+      "error": "TypeError"
+    },
+    {
+      "mode": "right-bigint",
+      "events": [
+        "left"
+      ],
+      "result": null,
+      "error": "TypeError"
+    },
+    {
+      "mode": "missing",
+      "events": [],
+      "result": 0,
+      "error": ""
+    }
+  ]
+}

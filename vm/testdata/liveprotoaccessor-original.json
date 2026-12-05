@@ -1,0 +1,227 @@
+{
+  "baseline": "node",
+  "engine_differences": [
+    {
+      "case": "undefined-receiver",
+      "engine": "goja",
+      "node": {
+        "error": "error:TypeError:Cannot read properties of undefined (reading '__proto__')",
+        "name": "undefined-receiver",
+        "result": null
+      },
+      "observed": {
+        "error": "error:TypeError:Cannot read property '__proto__' of undefined",
+        "name": "undefined-receiver",
+        "result": null
+      }
+    },
+    {
+      "case": "null-receiver",
+      "engine": "goja",
+      "node": {
+        "error": "error:TypeError:Cannot read properties of null (reading '__proto__')",
+        "name": "null-receiver",
+        "result": null
+      },
+      "observed": {
+        "error": "error:TypeError:Cannot read property '__proto__' of undefined",
+        "name": "null-receiver",
+        "result": null
+      }
+    },
+    {
+      "case": "set-on-frozen",
+      "engine": "goja",
+      "node": {
+        "error": "error:TypeError:#\u003cObject\u003e is not extensible",
+        "name": "set-on-frozen",
+        "result": null
+      },
+      "observed": {
+        "error": "error:TypeError:[object Object] is not extensible",
+        "name": "set-on-frozen",
+        "result": null
+      }
+    }
+  ],
+  "goja_sha256": "c12123242e2da5f1a0a2f3b8dc71b6d6328b20542652f0c6a5a4a40f89a9154e",
+  "node_sha256": "2a1a3034d4b8ddfb66cd5529647a02d958b0e06212d0b4215ee14cf5ccf891cc",
+  "results": [
+    {
+      "error": "",
+      "name": "descriptor",
+      "result": {
+        "kind": "record",
+        "record": {
+          "accessor": true,
+          "configurable": true,
+          "enumerable": false,
+          "getLength": 0,
+          "getName": "get __proto__",
+          "hasGet": true,
+          "hasSet": true,
+          "present": true,
+          "setLength": 1,
+          "setName": "set __proto__"
+        }
+      }
+    },
+    {
+      "error": "",
+      "name": "object-proto",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "array-proto",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "function-proto",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "object-prototype-proto",
+      "result": {
+        "kind": "null"
+      }
+    },
+    {
+      "error": "",
+      "name": "null-prototype",
+      "result": {
+        "kind": "undefined"
+      }
+    },
+    {
+      "error": "",
+      "name": "nested-proto",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "number-receiver",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "string-receiver",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "",
+      "name": "boolean-receiver",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "error:TypeError:Cannot read properties of undefined (reading '__proto__')",
+      "name": "undefined-receiver",
+      "result": null
+    },
+    {
+      "error": "error:TypeError:Cannot read properties of null (reading '__proto__')",
+      "name": "null-receiver",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "get-via-reflect",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "error:TypeError:Cannot convert undefined or null to object",
+      "name": "get-on-undefined-via-call",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "set-to-object",
+      "result": {
+        "kind": "number",
+        "text": "1"
+      }
+    },
+    {
+      "error": "",
+      "name": "set-to-null",
+      "result": {
+        "kind": "null"
+      }
+    },
+    {
+      "error": "",
+      "name": "set-to-primitive-ignored",
+      "result": {
+        "boolean": true,
+        "kind": "boolean"
+      }
+    },
+    {
+      "error": "error:TypeError:Cyclic __proto__ value",
+      "name": "set-cyclic",
+      "result": null
+    },
+    {
+      "error": "error:TypeError:#\u003cObject\u003e is not extensible",
+      "name": "set-on-frozen",
+      "result": null
+    },
+    {
+      "error": "",
+      "name": "descriptor-of-proto-on-instance",
+      "result": {
+        "kind": "undefined"
+      }
+    },
+    {
+      "error": "",
+      "name": "navigator-style-getter",
+      "result": {
+        "kind": "record",
+        "record": {
+          "found": true,
+          "getNative": false,
+          "hasGet": true
+        }
+      }
+    },
+    {
+      "error": "",
+      "name": "descriptor-missing-property",
+      "result": {
+        "kind": "undefined"
+      }
+    },
+    {
+      "error": "error:TypeError:Cannot convert undefined or null to object",
+      "name": "descriptor-undefined-target",
+      "result": null
+    }
+  ]
+}

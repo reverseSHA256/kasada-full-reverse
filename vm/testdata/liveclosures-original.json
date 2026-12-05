@@ -1,0 +1,2897 @@
+{
+  "handlers": [
+    {
+      "cases": [
+        {
+          "opcode": 10,
+          "mode": "normal",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "read:value"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 10,
+          "mode": "invoke-created",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "read:value",
+            "vm-run",
+            "closure-result:number:42"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "global",
+              "parent_scope": "child-scope",
+              "callee": "created-function",
+              "dispatch_key": "string:alpha",
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ]
+            }
+          ],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 10,
+          "mode": "define-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "define-throw",
+            "new-array:undefined",
+            "store:function",
+            "read:value"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "p",
+            "length": 0,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 10,
+          "mode": "define-second-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "define:length",
+            "define:name",
+            "new-array:undefined",
+            "store:function",
+            "read:value"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "p",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 10,
+          "mode": "define-mutates-dispatch",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "define:length",
+            "define:name",
+            "new-array:undefined",
+            "store:function",
+            "read:value"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:beta",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:456"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 10,
+          "mode": "null-scope",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "store:function",
+            "read:value",
+            "vm-run",
+            "closure-result:number:42"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "null",
+            "self": true,
+            "dispatch_key": "undefined"
+          },
+          "invocations": [
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "global",
+              "parent_scope": "null",
+              "callee": "created-function",
+              "dispatch_key": "undefined",
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ]
+            }
+          ],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 10,
+          "mode": "undefined-dispatch",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "store:function",
+            "read:value"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "undefined",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "undefined"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 10,
+          "mode": "null-dispatch",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "read:value"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "null",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 10,
+          "mode": "zero-dispatch",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "read:value"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "number:0",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 10,
+          "mode": "null-registry",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "read:value"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "undefined"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 10,
+          "mode": "duplicate-registry",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "read:value"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:456"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 10,
+          "mode": "array-from-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "array-from-throw"
+          ],
+          "outputs": [],
+          "output_details": [],
+          "error": "number:53",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": null,
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 10,
+          "mode": "read-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "read:value"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "number:53",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 10,
+          "mode": "store-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "number:53",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 10,
+          "mode": "store-swaps-frame",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "read:value"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "swapped",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:swapped-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 10,
+          "mode": "invoke-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "read:value",
+            "vm-run"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "number:53",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "global",
+              "parent_scope": "child-scope",
+              "callee": "created-function",
+              "dispatch_key": "string:alpha",
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ]
+            }
+          ],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 10,
+          "mode": "invoke-frame-replace",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "read:value",
+            "vm-run",
+            "closure-result:number:47"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "global",
+              "parent_scope": "child-scope",
+              "callee": "created-function",
+              "dispatch_key": "string:alpha",
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ]
+            }
+          ],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 10,
+          "mode": "capture-mutated",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "read:value",
+            "vm-run",
+            "closure-result:number:42"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:changed",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "global",
+              "parent_scope": "child-scope",
+              "callee": "created-function",
+              "dispatch_key": "string:changed",
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ]
+            }
+          ],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 10,
+          "mode": "invoke-twice",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "read:value",
+            "vm-run",
+            "closure-result:number:42",
+            "vm-run",
+            "closure-result:number:42"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "global",
+              "parent_scope": "child-scope",
+              "callee": "created-function",
+              "dispatch_key": "string:alpha",
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ]
+            },
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "target-object",
+              "parent_scope": "child-scope",
+              "callee": "created-function",
+              "dispatch_key": "string:alpha",
+              "argument_count": 1,
+              "arguments": [
+                "number:11"
+              ]
+            }
+          ],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 10,
+          "mode": "jump-reader-swap",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "read:value"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "swapped",
+          "frame": {
+            "pc": "number:999",
+            "result": "string:swapped-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        }
+      ],
+      "opcode": 10,
+      "source": "function(n,e,a,v,i,o){var r,l=e(n),u=e(n),_=e(n),h=v(n),t=o[2],b=o[3],d=o[4],p=function(){var f=t();f.R[3]=arguments;for(var s=0;s\u003carguments.length;s++)f.R[s+4]=arguments[s];return f.R[1]={_:this,R:[0],v:[],O:h,T:p,I:h==null?void 0:h.I},f.R[0]=l,b(f),f.R[2]};try{Object.defineProperty(p,\"length\",{value:_}),Object.defineProperty(p,\"name\",{value:u})}catch(w){}p[d]={X:l,O:h,u:p,I:(h==null?void 0:h.I)!==void 0?new Map(Array.from((r=n.s)!==null\u0026\u0026r!==void 0?r:[],function(w){return w.reverse()})).get(h==null?void 0:h.I):void 0},a(n,p),n.R[0]=e(n)}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 82,
+          "mode": "normal",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 82,
+          "mode": "invoke-created",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "vm-run",
+            "closure-result:number:42"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "global",
+              "parent_scope": "child-scope",
+              "callee": "created-function",
+              "dispatch_key": "string:alpha",
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ]
+            }
+          ],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 82,
+          "mode": "define-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "define-throw",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "p",
+            "length": 0,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 82,
+          "mode": "define-second-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "define:length",
+            "define:name",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "p",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 82,
+          "mode": "define-mutates-dispatch",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "define:length",
+            "define:name",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:beta",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:456"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 82,
+          "mode": "null-scope",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "store:function",
+            "vm-run",
+            "closure-result:number:42"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "null",
+            "self": true,
+            "dispatch_key": "undefined"
+          },
+          "invocations": [
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "global",
+              "parent_scope": "null",
+              "callee": "created-function",
+              "dispatch_key": "undefined",
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ]
+            }
+          ],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 82,
+          "mode": "undefined-dispatch",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "undefined",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "undefined"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 82,
+          "mode": "null-dispatch",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "null",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 82,
+          "mode": "zero-dispatch",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "number:0",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 82,
+          "mode": "null-registry",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "undefined"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 82,
+          "mode": "duplicate-registry",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:456"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 82,
+          "mode": "array-from-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "array-from-throw"
+          ],
+          "outputs": [],
+          "output_details": [],
+          "error": "number:53",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": null,
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 82,
+          "mode": "read-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "outputs": [],
+          "output_details": [],
+          "error": "number:53",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": null,
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 82,
+          "mode": "store-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "number:53",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 82,
+          "mode": "store-swaps-frame",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "swapped",
+          "frame": {
+            "pc": "number:999",
+            "result": "string:swapped-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 82,
+          "mode": "invoke-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "vm-run"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "number:53",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "global",
+              "parent_scope": "child-scope",
+              "callee": "created-function",
+              "dispatch_key": "string:alpha",
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ]
+            }
+          ],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 82,
+          "mode": "invoke-frame-replace",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "vm-run",
+            "closure-result:number:47"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "global",
+              "parent_scope": "child-scope",
+              "callee": "created-function",
+              "dispatch_key": "string:alpha",
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ]
+            }
+          ],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 82,
+          "mode": "capture-mutated",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "vm-run",
+            "closure-result:number:42"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:changed",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "global",
+              "parent_scope": "child-scope",
+              "callee": "created-function",
+              "dispatch_key": "string:changed",
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ]
+            }
+          ],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 82,
+          "mode": "invoke-twice",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "vm-run",
+            "closure-result:number:42",
+            "vm-run",
+            "closure-result:number:42"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:17",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:17",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "global",
+              "parent_scope": "child-scope",
+              "callee": "created-function",
+              "dispatch_key": "string:alpha",
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ]
+            },
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "target-object",
+              "parent_scope": "child-scope",
+              "callee": "created-function",
+              "dispatch_key": "string:alpha",
+              "argument_count": 1,
+              "arguments": [
+                "number:11"
+              ]
+            }
+          ],
+          "slot_present": false,
+          "property_present": true
+        }
+      ],
+      "opcode": 82,
+      "source": "function(n,e,a,v,i,o){var r,l=e(n),u=e(n),_=e(n),h=v(n),t=o[2],b=o[3],d=o[4],p=function(){var f=t();f.R[3]=arguments;for(var s=0;s\u003carguments.length;s++)f.R[s+4]=arguments[s];return f.R[1]={_:this,R:[0],v:[],O:h,T:p,I:h==null?void 0:h.I},f.R[0]=l,b(f),f.R[2]};try{Object.defineProperty(p,\"length\",{value:_}),Object.defineProperty(p,\"name\",{value:u})}catch(w){}p[d]={X:l,O:h,u:p,I:(h==null?void 0:h.I)!==void 0?new Map(Array.from((r=n.s)!==null\u0026\u0026r!==void 0?r:[],function(w){return w.reverse()})).get(h==null?void 0:h.I):void 0},a(n,p)}"
+    },
+    {
+      "cases": [
+        {
+          "opcode": 137,
+          "mode": "normal",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 137,
+          "mode": "invoke-created",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "vm-run",
+            "closure-result:number:42"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "global",
+              "parent_scope": "child-scope",
+              "callee": "created-function",
+              "dispatch_key": "string:alpha",
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ]
+            }
+          ],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 137,
+          "mode": "define-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "define-throw",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "p",
+            "length": 0,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 137,
+          "mode": "define-second-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "define:length",
+            "define:name",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "p",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 137,
+          "mode": "define-mutates-dispatch",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "define:length",
+            "define:name",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:beta",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:456"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 137,
+          "mode": "null-scope",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "store:function",
+            "vm-run",
+            "closure-result:number:42"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "null",
+            "self": true,
+            "dispatch_key": "undefined"
+          },
+          "invocations": [
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "global",
+              "parent_scope": "null",
+              "callee": "created-function",
+              "dispatch_key": "undefined",
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ]
+            }
+          ],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 137,
+          "mode": "undefined-dispatch",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "undefined",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "undefined"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 137,
+          "mode": "null-dispatch",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "null",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 137,
+          "mode": "zero-dispatch",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "number:0",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 137,
+          "mode": "null-registry",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "undefined"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 137,
+          "mode": "duplicate-registry",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:456"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 137,
+          "mode": "array-from-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "array-from-throw"
+          ],
+          "outputs": [],
+          "output_details": [],
+          "error": "number:53",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": null,
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 137,
+          "mode": "read-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value"
+          ],
+          "outputs": [],
+          "output_details": [],
+          "error": "number:53",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": null,
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 137,
+          "mode": "store-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "number:53",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 137,
+          "mode": "store-swaps-frame",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "swapped",
+          "frame": {
+            "pc": "number:999",
+            "result": "string:swapped-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 137,
+          "mode": "invoke-throw",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "vm-run"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "number:53",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "global",
+              "parent_scope": "child-scope",
+              "callee": "created-function",
+              "dispatch_key": "string:alpha",
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ]
+            }
+          ],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 137,
+          "mode": "invoke-frame-replace",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "vm-run",
+            "closure-result:number:47"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "global",
+              "parent_scope": "child-scope",
+              "callee": "created-function",
+              "dispatch_key": "string:alpha",
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ]
+            }
+          ],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 137,
+          "mode": "capture-mutated",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "vm-run",
+            "closure-result:number:42"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:changed",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "global",
+              "parent_scope": "child-scope",
+              "callee": "created-function",
+              "dispatch_key": "string:changed",
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ]
+            }
+          ],
+          "slot_present": false,
+          "property_present": true
+        },
+        {
+          "opcode": 137,
+          "mode": "invoke-twice",
+          "events": [
+            "read:value",
+            "read:value",
+            "read:value",
+            "read:value",
+            "scope",
+            "new-array:undefined",
+            "store:function",
+            "vm-run",
+            "closure-result:number:42",
+            "vm-run",
+            "closure-result:number:42"
+          ],
+          "outputs": [
+            "function"
+          ],
+          "output_details": [
+            null
+          ],
+          "error": "",
+          "returned": "undefined",
+          "active": "original",
+          "frame": {
+            "pc": "number:91",
+            "result": "string:old-result",
+            "this_value": "undefined",
+            "parent_scope": "parent-scope",
+            "callee": "undefined",
+            "dispatch_key": "string:alpha",
+            "argument_count": 0,
+            "arguments": []
+          },
+          "original_result": "string:old-result",
+          "original_pc": "number:91",
+          "closure": {
+            "name": "named",
+            "length": 2,
+            "entry": "number:100",
+            "parent": "child-scope",
+            "self": true,
+            "dispatch_key": "number:123"
+          },
+          "invocations": [
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "global",
+              "parent_scope": "child-scope",
+              "callee": "created-function",
+              "dispatch_key": "string:alpha",
+              "argument_count": 2,
+              "arguments": [
+                "number:7",
+                "number:9"
+              ]
+            },
+            {
+              "pc": "number:100",
+              "result": "undefined",
+              "this_value": "target-object",
+              "parent_scope": "child-scope",
+              "callee": "created-function",
+              "dispatch_key": "string:alpha",
+              "argument_count": 1,
+              "arguments": [
+                "number:11"
+              ]
+            }
+          ],
+          "slot_present": false,
+          "property_present": true
+        }
+      ],
+      "opcode": 137,
+      "source": "function(n,e,a,v,i,o){var r;n.R[0]=e(n);var l=e(n),u=e(n),_=e(n),h=v(n),t=o[2],b=o[3],d=o[4],p=function(){var f=t();f.R[3]=arguments;for(var s=0;s\u003carguments.length;s++)f.R[s+4]=arguments[s];return f.R[1]={_:this,R:[0],v:[],O:h,T:p,I:h==null?void 0:h.I},f.R[0]=l,b(f),f.R[2]};try{Object.defineProperty(p,\"length\",{value:_}),Object.defineProperty(p,\"name\",{value:u})}catch(w){}p[d]={X:l,O:h,u:p,I:(h==null?void 0:h.I)!==void 0?new Map(Array.from((r=n.s)!==null\u0026\u0026r!==void 0?r:[],function(w){return w.reverse()})).get(h==null?void 0:h.I):void 0},a(n,p)}"
+    }
+  ],
+  "limitation": "Original closure handlers and h helper; controlled realm functions and VM-run stub. Ordinary frame/scope records only, not independent application execution.",
+  "original_runtimes": [
+    "Node",
+    "goja",
+    "Frida QJS (non-strict Function context)"
+  ],
+  "reference_sha256": "2273a255ca6d48407b53a138b76380e9b0ac9ceeeb4208570194dce5fea6d2f0",
+  "runtime_sha256": {
+    "frida.json": "c09d067e3ea7b9e2e3a990ce745dae33c1cdaf20fb40d5a769848660d337713a",
+    "goja.json": "3fb3a9b9c50682af57f85b52ba3d7e3c653018a9b1bb4ab9b8fe58ab2fa0374d",
+    "node.json": "3fb3a9b9c50682af57f85b52ba3d7e3c653018a9b1bb4ab9b8fe58ab2fa0374d"
+  },
+  "script_sha256": "f08ff06a715b4843c17d6150f9dd9d59807ba92f768a9ccee8891ab745ea20ce",
+  "source_sha256": "9fd92d127eed8bbef45722d431f6d50306b5300ba0c4fefd75cde4f9bae9e88f"
+}
