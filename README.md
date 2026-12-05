@@ -1,8 +1,8 @@
 # Kasada Solver in Go: full reverse engineering of the Kasada SDK (`x-kpsdk-ct`, `x-kpsdk-cd`)
 
 [![CI](https://github.com/reverseSHA256/kasada-full-reverse/actions/workflows/ci.yml/badge.svg)](https://github.com/reverseSHA256/kasada-full-reverse/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/reverseSHA256/kasada-full-reverse)](https://github.com/reverseSHA256/kasada-full-reverse/releases/latest)
-[![Go](https://img.shields.io/github/go-mod/go-version/reverseSHA256/kasada-full-reverse)](go.mod)
+[![Release](https://img.shields.io/github/v/release/reverseSHA256/kasada-full-reverse?color=8957e5)](https://github.com/reverseSHA256/kasada-full-reverse/releases/latest)
+[![Go](https://img.shields.io/github/go-mod/go-version/reverseSHA256/kasada-full-reverse?logo=go&logoColor=white&color=00ADD8)](go.mod)
 [![License: BSD-3-Clause](https://img.shields.io/badge/license-BSD--3--Clause-blue.svg)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/reverseSHA256/kasada-full-reverse?style=social)](https://github.com/reverseSHA256/kasada-full-reverse/stargazers)
 
@@ -20,6 +20,7 @@ It needs no browser, no Puppeteer or Playwright, no Node.js and no CDP. A
 network-free HTTP API answers in about 0.4 s. **[Download a prebuilt binary](https://github.com/reverseSHA256/kasada-full-reverse/releases/latest)**
 for Windows, macOS or Linux, or run it in Docker.
 
+> [!WARNING]
 > **Research and education only.** This repository documents how a commercial
 > anti-bot system works. Use it only against systems you own or are authorised
 > to test, and follow the terms of service of every site you touch. The authors
@@ -95,8 +96,15 @@ for Windows, macOS or Linux, or run it in Docker.
 5. **`cd`**: the proof of work is solved locally, giving a single-use
    `x-kpsdk-cd`. Send the four headers on the protected request.
 
-Verdict codes (first byte of `x-kpsdk-r`): `7` pass, `0` challenge again,
-`1` reject. See [docs/USAGE.md §5](docs/USAGE.md).
+Verdict codes (first byte of `x-kpsdk-r`):
+
+| | meaning |
+| --- | --- |
+| ![7 pass](https://img.shields.io/badge/7-pass-2ea44f) | accepted, body `{"reload":true}` |
+| ![0 again](https://img.shields.io/badge/0-again-d4a72c) | solve again with a new `/fp` |
+| ![1 reject](https://img.shields.io/badge/1-reject-d73a49) | fingerprint or headers refused |
+
+More in [docs/USAGE.md §5](docs/USAGE.md).
 
 ## Download
 
@@ -114,8 +122,9 @@ The VM child is built in, so there is nothing else to install:
 
 Check the download against `SHA256SUMS.txt`, start the binary, then call
 `http://127.0.0.1:8088`. The full guide is in [docs/EXE.md](docs/EXE.md).
-On macOS and Linux, run `chmod +x` on the file first. On macOS, clear the
-quarantine flag: `xattr -d com.apple.quarantine solve-api-darwin-*`.
+> [!TIP]
+> On macOS and Linux, run `chmod +x` on the file first. On macOS, clear the
+> quarantine flag: `xattr -d com.apple.quarantine solve-api-darwin-*`.
 
 ## Quick start
 
@@ -154,7 +163,9 @@ contacts the site.
                        -> {x-kpsdk-ct, x-kpsdk-cd, x-kpsdk-v, x-kpsdk-h}
 ```
 
-Steps 1 and 3 must use the **same exit IP** and the **device's user agent**.
+> [!IMPORTANT]
+> Steps 1 and 3 must use the **same exit IP** and the **device's user agent**.
+
 `tz` is the IANA zone of that exit (`Europe/Berlin`). You can send `traceBody`
 instead (a `cloudflare.com/cdn-cgi/trace` fetched through the same exit).
 
@@ -186,7 +197,7 @@ Every field, the `/mfc` request shape and every error message are in
 | `POST /Solver/solve` + `/Solver/cd` | you | **default**; catmouse-compatible request shape |
 | `POST /solve` + `/cd` | you | the same thing with flat field names |
 | `POST /token`, `GET /ct` | the API, through the `proxy` you pass | one call that returns `{reload, user_agent, x-kpsdk-ct, -cd, -v, -h}` |
-| one-file exe | the API, through your proxy | Windows / macOS without Go or Docker: [docs/EXE.md](docs/EXE.md) |
+| one-file exe | the API, through your proxy | Windows / macOS / Linux without Go or Docker: [docs/EXE.md](docs/EXE.md) |
 
 ```bash
 curl -s http://127.0.0.1:8088/token -H 'Content-Type: application/json' -d '{
@@ -236,9 +247,11 @@ Shape:
 - Kasada hosts are **IPv4-only**. An IPv6-only exit fails on CONNECT.
 - Use a **sticky** session: `/fp`, `/tl` and `/mfc` must share one exit.
   The solver rewrites `sess-<id>` / `session-<id>` fields per solve.
-- Do not hammer one IP. About 1,000 solves an hour from one address got that
-  address refused (`429`, empty body) for hours.
 - Never commit proxy credentials. `config/proxies*.txt` is git-ignored.
+
+> [!CAUTION]
+> Do not hammer one IP. About 1,000 solves an hour from one address got that
+> address refused (`429`, empty body) for hours.
 
 ## Repository layout
 
