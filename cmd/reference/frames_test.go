@@ -30,7 +30,9 @@ func TestFrameExperimentsMatchDecoder(t *testing.T) {
 	}
 	checkFrameReport(t, image, []byte(out))
 	if node, err := exec.LookPath("node"); err == nil {
-		data, err := exec.Command(node, "-e", script.String()).CombinedOutput()
+		cmd := exec.Command(node, "-")
+		cmd.Stdin = strings.NewReader(script.String()) // stdin: Linux caps one argv string at 128 KiB
+		data, err := cmd.CombinedOutput()
 		if err != nil {
 			t.Fatalf("frame experiments failed in node: %v %s", err, data)
 		}
