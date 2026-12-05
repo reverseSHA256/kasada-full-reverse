@@ -3,12 +3,15 @@
 One file, nothing to install. It holds the solver inside. It holds **no site**:
 you name the site on every call, so it works for any Kasada site.
 
-Build it first (needs Go 1.27): `cd api && ./build-exe.sh` for this machine, `./build-exe.sh windows amd64` for Windows. Files land in `api/dist/`:
+Download it from the [Releases page](https://github.com/reverseSHA256/kasada-full-reverse/releases/latest), or build it (needs Go 1.27): `cd api && ./build-exe.sh` for this machine, `./build-exe.sh windows amd64` for Windows. Files land in `api/dist/`:
 
 | file | for |
 |---|---|
 | `solve-api-windows-amd64.exe` | Windows 64-bit |
 | `solve-api-darwin-arm64` | Mac (Apple chip) |
+| `solve-api-darwin-amd64` | Mac (Intel) |
+| `solve-api-linux-amd64` | Linux x64 |
+| `solve-api-linux-arm64` | Linux ARM64 |
 
 Build them again after a code change.
 
