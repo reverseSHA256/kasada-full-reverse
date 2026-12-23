@@ -1,3 +1,5 @@
+**⚠️ THIS REPOSITORY IS NO LONGER MAINTAINED OR UPDATED.**
+
 # Kasada Solver in Go: full reverse engineering of the Kasada SDK (`x-kpsdk-ct`, `x-kpsdk-cd`)
 
 [![CI](https://github.com/reverseSHA256/kasada-full-reverse/actions/workflows/ci.yml/badge.svg)](https://github.com/reverseSHA256/kasada-full-reverse/actions/workflows/ci.yml)
