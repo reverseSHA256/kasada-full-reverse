@@ -1,4 +1,4 @@
-**⚠️ THIS REPOSITORY IS NO LONGER MAINTAINED OR UPDATED.**
+<h1 align="center"><b>⚠️ THIS REPOSITORY IS NO LONGER MAINTAINED OR UPDATED ⚠️</b></h1>
 
 # Kasada Solver in Go: full reverse engineering of the Kasada SDK (`x-kpsdk-ct`, `x-kpsdk-cd`)
 
